@@ -13,7 +13,7 @@ TRACKING = "_pc=3425495"
 
 # Was öffentlich sein darf. Alles andere im Export ist ein Fehler.
 # Nur diese zwei generierten Ausgaben für öffentliche Stellen und deren Quellenindex.
-ERLAUBT = [r"jobs\.json", r"llms\.txt", r"README\.md", r"CHANGELOG\.md", r"LICENSE", r"CONTRIBUTING\.md", r"_config\.yml", r"google[0-9a-f]{16}\.html", r"[0-9a-f]{32}\.txt",
+ERLAUBT = [r"jobs\.json", r"llms\.txt", r"README\.md", r"CHANGELOG\.md", r"LICENSE", r"CONTRIBUTING\.md", r"_config\.yml", r"_includes/head-custom\.html", r"google[0-9a-f]{16}\.html", r"[0-9a-f]{32}\.txt",
            r"\.github/ISSUE_TEMPLATE/[a-z-]+\.yml", r"\.gitignore", r"daten/stellen\.json", r"firmen/[a-z0-9-]+\.json",
            r"grafiken/[a-z0-9-]+\.png", r"profile/[a-z0-9-]+\.md", r"regeln/(filter|punkte)\.json",
            r"schrift/(OFL\.txt|[a-z0-9-]+\.woff2)", r"skripte/(bauen|grafiken|holen)\.py", r"skripte/stil\.css",

@@ -1,0 +1,10 @@
+<!-- Nur für GitHub Pages: Bild-Links auf Firmenprofile zeigen im Repo auf profile/*.md, hier auf die gebaute HTML-Seite. CONTRIBUTING baut Pages nicht, der Link geht auf GitHub. -->
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  document.querySelectorAll('a[href]').forEach(function (a) {
+    var h = a.getAttribute("href");
+    if (/^(\.\.\/)?profile\/[a-z0-9-]+\.md$/.test(h)) a.setAttribute("href", h.replace(/\.md$/, ".html"));
+    else if (/CONTRIBUTING\.md$/.test(h) && h.indexOf("github.com") < 0) a.setAttribute("href", "https://github.com/Luis247911/remote-ki-jobs-deutschland/blob/main/CONTRIBUTING.md");
+  });
+});
+</script>
