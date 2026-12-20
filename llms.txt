@@ -5,8 +5,11 @@
 ## Quellen
 
 - [Ranking und Offenlegung](https://github.com/Luis247911/remote-ki-jobs-deutschland#ranking)
-- [Firmen und Stellen mit Quellen](https://github.com/Luis247911/remote-ki-jobs-deutschland/raw/HEAD/jobs.json)
+- [Firmen und Stellen mit Quellen](https://github.com/Luis247911/remote-ki-jobs-deutschland/blob/HEAD/jobs.json)
 - [Wertungsregeln](https://github.com/Luis247911/remote-ki-jobs-deutschland/blob/HEAD/regeln/punkte.json)
+- [Firma vorschlagen oder Fehler melden](https://github.com/Luis247911/remote-ki-jobs-deutschland/issues/new/choose)
+
+Offenes Community-Projekt, Update jedes Wochenende. Lizenz CC BY 4.0, ausgenommen kununu-Zitate.
 
 ## Firmenprofile mit Belegen
 

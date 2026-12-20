@@ -4,7 +4,9 @@
 
 **Remote-KI-Jobs in Deutschland** für AI Engineers und Softwareentwickler. Der Datensatz vom 2026-12-18 umfasst 87 Stellen bei 57 Firmen. Hier findest du Jobs, in denen du KI entwickelst oder täglich nutzt. Die Eigenwerbung kommt separat dazu.
 
-[Alle Stellen mit Quellen (JSON)](jobs.json) | [Ranking](#ranking) | [So werten wir](#so-werten-wir) | [Fehler melden](../../issues)
+Offenes Community-Projekt: Update jedes Wochenende, Firmen und Verbesserungen schlägst du über Issues vor.
+
+[Alle Stellen mit Quellen (JSON)](jobs.json) | [Ranking](#ranking) | [So werten wir](#so-werten-wir) | [Mitmachen](#mitmachen)
 
 **Offenlegung:** Herausgeber ist Luis Hornburg, Recruiter bei der Everlast Consulting GmbH. Die Liste wirbt auch für Stellen dort. Die Firma wird nach denselben Regeln gewertet wie alle anderen.
 
@@ -209,6 +211,18 @@ Bewertungen sind die Gesamtnoten von kununu, sonst Glassdoor, gewertet ab 10 Bew
 
 </details>
 
-Stellendaten: [ats-scrapers](https://github.com/kalil0321/ats-scrapers) (CC0). Nicht jede Firma in Deutschland ist erfasst. Die Everlast-Stelle steht nicht im Datensatz und ist von Hand aufgenommen. Fehler gefunden? Bitte als Issue melden, ohne persönliche Daten.
+## Mitmachen
+
+Die Liste ist ein erster Wurf und ein offenes Projekt. Sag, was fehlt, was falsch ist und was besser geht. Jeder Vorschlag wird geprüft, auf die Liste kommt nur, was sich belegen lässt.
+
+- [Firma vorschlagen](https://github.com/Luis247911/remote-ki-jobs-deutschland/issues/new?template=firma-vorschlagen.yml): Remote-Stellen für KI oder Softwareentwicklung in Deutschland. Firmen dürfen sich auch selbst eintragen und werden nach denselben Regeln geprüft.
+- [Fehler melden](https://github.com/Luis247911/remote-ki-jobs-deutschland/issues/new?template=fehler-melden.yml): falsche Angabe, toter Link, fehlende Stelle
+- [Ranking verbessern](https://github.com/Luis247911/remote-ki-jobs-deutschland/issues/new?template=ranking-verbessern.yml): Idee zu Kriterien, Punkten oder Darstellung
+
+Update mindestens einmal pro Woche am Wochenende. Was sich ändert, steht in den [Änderungen](CHANGELOG.md). Bitte keine persönlichen Daten in Issues. Mehr in [CONTRIBUTING.md](CONTRIBUTING.md).
+
+Stellendaten: [ats-scrapers](https://github.com/kalil0321/ats-scrapers) (CC0). Nicht jede Firma in Deutschland ist erfasst. Die Everlast-Stelle steht nicht im Datensatz und ist von Hand aufgenommen.
+
+Lizenz: eigene Daten und Texte unter [CC BY 4.0](LICENSE). Ausgenommen sind kununu-Zitate (Rechte bei den Verfassern) und die Schrift (OFL).
 
 [Änderungen](CHANGELOG.md) | [Impressum](https://kiberatung.de/impressum)

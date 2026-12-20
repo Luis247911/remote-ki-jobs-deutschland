@@ -4,6 +4,7 @@ Läuft bei jedem Commit (.githooks/pre-commit), bei staging.sh und live.sh.
 Schlägt ein Test fehl, kommt der Stand nicht durch. Nie einen Test abschwächen, um durchzukommen:
 Fund beheben oder die Ausnahme hier mit Grund eintragen.
 """
+import hashlib
 import json, re, subprocess, unittest
 from pathlib import Path
 
@@ -12,7 +13,8 @@ TRACKING = "_pc=3425495"
 
 # Was öffentlich sein darf. Alles andere im Export ist ein Fehler.
 # Nur diese zwei generierten Ausgaben für öffentliche Stellen und deren Quellenindex.
-ERLAUBT = [r"jobs\.json", r"llms\.txt", r"README\.md", r"CHANGELOG\.md", r"\.gitignore", r"daten/stellen\.json", r"firmen/[a-z0-9-]+\.json",
+ERLAUBT = [r"jobs\.json", r"llms\.txt", r"README\.md", r"CHANGELOG\.md", r"LICENSE", r"CONTRIBUTING\.md", r"_config\.yml", r"google[0-9a-f]{16}\.html", r"[0-9a-f]{32}\.txt",
+           r"\.github/ISSUE_TEMPLATE/[a-z-]+\.yml", r"\.gitignore", r"daten/stellen\.json", r"firmen/[a-z0-9-]+\.json",
            r"grafiken/[a-z0-9-]+\.png", r"profile/[a-z0-9-]+\.md", r"regeln/(filter|punkte)\.json",
            r"schrift/(OFL\.txt|[a-z0-9-]+\.woff2)", r"skripte/(bauen|grafiken|holen)\.py", r"skripte/stil\.css",
            r"tests/test_[a-z_]+\.py"]
@@ -33,6 +35,8 @@ GEHEIMNISSE = {
 # E-Mail-Adressen sind nur in Lizenztexten fremder Schriften erlaubt
 MAIL = r"[\w.+-]+@[\w-]+\.[A-Za-z]{2,}"
 MAIL_ERLAUBT = {"schrift/OFL.txt"}
+# Unveränderter Lizenztext CC BY 4.0 (englischer Rechtstext mit Wörtern, die sonst als intern gelten). Nur ausgenommen, solange er Wort für Wort dem Original entspricht.
+LIZENZ_SHA256 = "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
 
 
 def export_dateien():
@@ -71,7 +75,8 @@ class Sicherheit(unittest.TestCase):
         if not f.exists():
             self.skipTest("regeln/intern.json fehlt, nur lokal vorhanden")
         begriffe = json.loads(f.read_text())["begriffe"]
-        funde = [f"{p}: {b}" for p, t in texte() for b in begriffe if re.search(rf"(?i)\b{re.escape(b)}\b", t)]
+        funde = [f"{p}: {b}" for p, t in texte() if not (p == "LICENSE" and hashlib.sha256((W / p).read_bytes()).hexdigest() == LIZENZ_SHA256)
+                 for b in begriffe if re.search(rf"(?i)\b{re.escape(b)}\b", t)]
         self.assertEqual(funde, [])
 
     def test_bilder_ohne_metadaten(self):

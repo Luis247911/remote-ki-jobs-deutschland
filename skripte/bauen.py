@@ -158,8 +158,10 @@ def wegweiser(k):
     return "\n".join(["# Remote-KI-Jobs Deutschland", "",
         f"> Datenstand {k['stand']}. {k['offenlegung']}", "",
         "## Quellen", "", f"- [Ranking und Offenlegung]({REPO}#ranking)",
-        f"- [Firmen und Stellen mit Quellen]({REPO}/raw/HEAD/jobs.json)",
-        f"- [Wertungsregeln]({REPO}/blob/HEAD/regeln/punkte.json)", "",
+        f"- [Firmen und Stellen mit Quellen]({REPO}/blob/HEAD/jobs.json)",
+        f"- [Wertungsregeln]({REPO}/blob/HEAD/regeln/punkte.json)",
+        f"- [Firma vorschlagen oder Fehler melden]({REPO}/issues/new/choose)", "",
+        "Offenes Community-Projekt, Update jedes Wochenende. Lizenz CC BY 4.0, ausgenommen kununu-Zitate.", "",
         "## Firmenprofile mit Belegen", ""] +
         [f"- [{f['firma']}]({REPO}/blob/HEAD/{f['profil']})" for f in k["firmen"] if f["profil"]] + [""])
 
@@ -172,7 +174,8 @@ def seite(profile, daten, regeln):
     z = ["<!-- Erzeugt mit skripte/bauen.py, nicht von Hand ändern. -->", "",
          bild("kopf", f"Remote-KI-Jobs Deutschland. {len(daten['stellen'])} Remote-Stellen bei {firmen} Firmen für AI Engineers und Softwareentwickler. Stand {grafiken.datum(daten['stand']) if daten['stand'][:1].isdigit() else daten['stand']}."), "",
          f"**Remote-KI-Jobs in Deutschland** für AI Engineers und Softwareentwickler. Der Datensatz vom {daten['stand']} umfasst {len(daten['stellen'])} Stellen bei {firmen} Firmen. Hier findest du Jobs, in denen du KI entwickelst oder täglich nutzt. Die Eigenwerbung kommt separat dazu.", "",
-         "[Alle Stellen mit Quellen (JSON)](jobs.json) | [Ranking](#ranking) | [So werten wir](#so-werten-wir) | [Fehler melden](../../issues)", ""]
+         "Offenes Community-Projekt: Update jedes Wochenende, Firmen und Verbesserungen schlägst du über Issues vor.", "",
+         "[Alle Stellen mit Quellen (JSON)](jobs.json) | [Ranking](#ranking) | [So werten wir](#so-werten-wir) | [Mitmachen](#mitmachen)", ""]
     for p in (p for p in profile if p.get("anzeige")):
         z += [f"**Offenlegung:** Herausgeber ist Luis Hornburg, Recruiter bei der {p['name']}. Die Liste wirbt auch für Stellen dort. Die Firma wird nach denselben Regeln gewertet wie alle anderen.", ""]
         n, summe = next((n, s) for n, s, _, q in liste if q is p)
@@ -206,7 +209,15 @@ def seite(profile, daten, regeln):
           f"Was wir nicht belegen können, gibt keine Punkte. Einen Platz bekommt, wer bei mindestens {regeln['mindestens_bekannt']} Kriterien Angaben hat. Der Platz allein beschreibt keine Arbeitsbedingungen.", "",
           f"Bewertungen sind die Gesamtnoten von kununu, sonst Glassdoor, gewertet ab {regeln['kriterien']['stimmen']['mindestens_bewertungen']} Bewertungen. Die Note mit Quelle steht im Profil.", ""]
     z += klappe("Punkte je Stufe", [f"- **{r['name']}** (max. {r['max']}): " + "; ".join(f"{s.replace('_', ' ')}: {n}" for s, n in r["stufen"].items()) for r in regeln["kriterien"].values()])
-    z += ["Stellendaten: [ats-scrapers](https://github.com/kalil0321/ats-scrapers) (CC0). Nicht jede Firma in Deutschland ist erfasst. Die Everlast-Stelle steht nicht im Datensatz und ist von Hand aufgenommen. Fehler gefunden? Bitte als Issue melden, ohne persönliche Daten.", "", "[Änderungen](CHANGELOG.md) | [Impressum](https://kiberatung.de/impressum)", ""]
+    z += ["## Mitmachen", "",
+          "Die Liste ist ein erster Wurf und ein offenes Projekt. Sag, was fehlt, was falsch ist und was besser geht. Jeder Vorschlag wird geprüft, auf die Liste kommt nur, was sich belegen lässt.", "",
+          f"- [Firma vorschlagen]({REPO}/issues/new?template=firma-vorschlagen.yml): Remote-Stellen für KI oder Softwareentwicklung in Deutschland. Firmen dürfen sich auch selbst eintragen und werden nach denselben Regeln geprüft.",
+          f"- [Fehler melden]({REPO}/issues/new?template=fehler-melden.yml): falsche Angabe, toter Link, fehlende Stelle",
+          f"- [Ranking verbessern]({REPO}/issues/new?template=ranking-verbessern.yml): Idee zu Kriterien, Punkten oder Darstellung", "",
+          "Update mindestens einmal pro Woche am Wochenende. Was sich ändert, steht in den [Änderungen](CHANGELOG.md). Bitte keine persönlichen Daten in Issues. Mehr in [CONTRIBUTING.md](CONTRIBUTING.md).", ""]
+    z += ["Stellendaten: [ats-scrapers](https://github.com/kalil0321/ats-scrapers) (CC0). Nicht jede Firma in Deutschland ist erfasst. Die Everlast-Stelle steht nicht im Datensatz und ist von Hand aufgenommen.", "",
+          "Lizenz: eigene Daten und Texte unter [CC BY 4.0](LICENSE). Ausgenommen sind kununu-Zitate (Rechte bei den Verfassern) und die Schrift (OFL).", "",
+          "[Änderungen](CHANGELOG.md) | [Impressum](https://kiberatung.de/impressum)", ""]
     return "\n".join(z)
 
 

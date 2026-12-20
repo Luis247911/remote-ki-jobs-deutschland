@@ -1,0 +1,22 @@
+name: Fehler melden
+description: Falsche Angabe, toter Link oder fehlende Stelle
+title: "Fehler: "
+labels: ["fehler"]
+body:
+  - type: input
+    id: firma
+    attributes:
+      label: Welche Firma oder Seite?
+    validations:
+      required: true
+  - type: textarea
+    id: fehler
+    attributes:
+      label: Was stimmt nicht?
+    validations:
+      required: true
+  - type: input
+    id: quelle
+    attributes:
+      label: Quelle für die richtige Angabe
+      description: Link auf eine öffentliche Seite. Bitte keine persönlichen Daten.

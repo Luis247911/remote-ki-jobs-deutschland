@@ -1,0 +1,37 @@
+name: Firma vorschlagen
+description: Eine Firma mit Remote-Stellen für KI oder Softwareentwicklung in Deutschland
+title: "Firma: "
+labels: ["firma-vorschlag"]
+body:
+  - type: markdown
+    attributes:
+      value: Danke für den Tipp. Jeder Vorschlag wird geprüft. Auf die Liste kommt nur, was sich mit einer öffentlichen Quelle belegen lässt. Bitte keine persönlichen Daten.
+  - type: input
+    id: firma
+    attributes:
+      label: Firma
+    validations:
+      required: true
+  - type: input
+    id: stelle
+    attributes:
+      label: Link zur Stelle
+      description: Direkt auf die Anzeige, nicht auf die Karriereseite
+    validations:
+      required: true
+  - type: textarea
+    id: remote
+    attributes:
+      label: Wo steht, dass die Stelle remote aus Deutschland geht?
+    validations:
+      required: true
+  - type: textarea
+    id: ki
+    attributes:
+      label: Wo wird KI gebaut oder täglich genutzt?
+  - type: checkboxes
+    id: verbindung
+    attributes:
+      label: Offenlegung
+      options:
+        - label: Ich arbeite bei dieser Firma oder werde von ihr bezahlt

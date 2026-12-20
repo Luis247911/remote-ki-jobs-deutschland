@@ -1,0 +1,15 @@
+name: Ranking verbessern
+description: Idee zu Kriterien, Punkten oder Darstellung
+title: "Idee: "
+labels: ["ranking-idee"]
+body:
+  - type: textarea
+    id: idee
+    attributes:
+      label: Was würdest du ändern?
+    validations:
+      required: true
+  - type: textarea
+    id: warum
+    attributes:
+      label: Warum wird die Liste dadurch besser?

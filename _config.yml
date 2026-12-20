@@ -1,0 +1,13 @@
+title: Remote-KI-Jobs Deutschland
+description: Remote-KI-Jobs in Deutschland für AI Engineers und Softwareentwickler. Firmenvergleich mit Bewerbungsschritten, Remote-Regeln, Quellen und Datenstand. Offenes Community-Projekt, Update jedes Wochenende.
+lang: de
+url: https://luis247911.github.io
+baseurl: /remote-ki-jobs-deutschland
+plugins:
+  - jekyll-sitemap
+  - jekyll-seo-tag
+exclude:
+  - tests
+  - skripte
+include:
+  - llms.txt
