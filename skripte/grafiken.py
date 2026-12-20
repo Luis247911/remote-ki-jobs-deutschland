@@ -114,12 +114,27 @@ def ablauf(a):
     return f'<div class="ablauf"><div class="zeile"><h3>So läuft die Bewerbung</h3>{dauer}</div>{schritte(a)}</div>'
 
 
-def anzeige(p, platz, summe):
+def medien(p):
+    m = p["werbung"]["medien"]
+    summe = sum(k[2] for k in m["kanaele"])
+    zeilen = "".join(f'<li><span class="kn">{e(n)}</span><span class="kb">{e(b)}</span><b>{zahl(a)}</b></li>' for n, _, a, b in m["kanaele"])
+    return f"""<div class="medien"><div class="flag"><b>Eigenwerbung</b> Everlast vorgestellt <time>{datum(m['datum'])}</time></div>
+<div class="mkopf"><h2>{len(m['kanaele'])} YouTube-Kanäle</h2><p><strong>{zahl(summe)}</strong> Abos zusammen</p></div>
+<ol class="kanaele">{zeilen}</ol>
+<div class="netz"><div><h3>{motiv('team')}Im Gespräch</h3><p>{e(', '.join(m['gaeste']))} und viele mehr</p></div>
+<div><h3>{motiv('robotik')}Vor Ort</h3><p>{e(', '.join(m['orte']))}</p></div></div></div>"""
+
+
+def zahl(n):
+    return f"{n:,}".replace(",", ".")
+
+
+def anzeige(p, platz, summe, geteilt=False):
     w = p["werbung"]
-    zeichen = [("kununu", "stimmen"), ("End-to-End", "entwicklung"), ("Robotik", "robotik"), ("YouTube", "video"), ("Netzwerk", "team"), ("Profitabel", "zukunft")]
+    zeichen = [("kununu", "stimmen"), ("End-to-End", "entwicklung"), ("Robotik", "robotik"), ("YouTube", "video"), ("Netzwerk", "team"), ("China", "zukunft")]
     f = "".join(f"<div><h3>{motiv(next((m for k, m in zeichen if k in h), 'ki_arbeit'))}{e(h)}</h3>"
                 f"<span>{e(t)}</span></div>" for h, t, _ in w["fakten"])
-    return f"""<div class="spot"><div class="flag"><b>Eigenwerbung</b> Herausgeber arbeitet hier · Platz {platz} mit {summe} Punkten <time>{datum(w['datum'])}</time></div>
+    return f"""<div class="spot"><div class="flag"><b>Eigenwerbung</b> Herausgeber arbeitet hier · Platz {platz}{" (geteilt)" if geteilt else ""} mit {summe} Punkten <time>{datum(w['datum'])}</time></div>
 <h2>{e(w['titel'])}</h2><p class="task"><b>{e(w['art'])}</b> {e(w['aufgabe'])}</p><div class="facts">{f}</div><div class="button">Zur Stelle <i></i></div></div>"""
 
 
@@ -173,7 +188,9 @@ def alle(profile, daten, regeln, plaetze):
     for p in profile:
         platz, summe = plaetze[p["slug"]]
         if p.get("anzeige"):
-            b["anzeige"] = (anzeige(p, platz, summe), True)
+            b["anzeige"] = (anzeige(p, platz, summe, sum(x == (platz, summe) for x in plaetze.values()) > 1), True)
+            if p["werbung"].get("medien"):
+                b["medien"] = (medien(p), True)
         b[f"firma-{p['slug']}"] = (firma(p, regeln, platz, summe), True)
         if platz:
             b[f"platz-{p['slug']}"] = (rang(p, platz, summe, stelle(p, daten["stellen"])), True)

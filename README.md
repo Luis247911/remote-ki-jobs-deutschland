@@ -2,11 +2,13 @@
 
 <picture><source media="(max-width: 700px)" srcset="grafiken/kopf-schmal.png"><img src="grafiken/kopf.png" width="100%" alt="Remote-KI-Jobs Deutschland. 87 Remote-Stellen bei 57 Firmen für AI Engineers und Softwareentwickler. Stand 18. Dezember 2026."></picture>
 
-[Ranking](#ranking) | [So werten wir](#so-werten-wir) | [Fehler melden](../../issues)
+**Remote-KI-Jobs in Deutschland** für AI Engineers und Softwareentwickler. Der Datensatz vom 2026-12-18 umfasst 87 Stellen bei 57 Firmen. Hier findest du Jobs, in denen du KI entwickelst oder täglich nutzt. Die Eigenwerbung kommt separat dazu.
+
+[Alle Stellen mit Quellen (JSON)](jobs.json) | [Ranking](#ranking) | [So werten wir](#so-werten-wir) | [Fehler melden](../../issues)
 
 **Offenlegung:** Herausgeber ist Luis Hornburg, Recruiter bei der Everlast Consulting GmbH. Die Liste wirbt auch für Stellen dort. Die Firma wird nach denselben Regeln gewertet wie alle anderen.
 
-<a href="https://everlastconsulting.jobs.personio.de/job/1570267?_pc=3425495"><picture><source media="(max-width: 700px)" srcset="grafiken/anzeige-schmal.png"><img src="grafiken/anzeige.png" width="100%" alt="Eigenwerbung des Herausgebers. Platz 1 mit 100 von 100 Punkten: AI Engineer bei Everlast Consulting GmbH, Remote · Vollzeit. Du baust KI-Agenten, Automatisierungen und RAG-Systeme für Kunden, mit Claude Code und Codex im Terminal. kununu 4,9: Höchste gewertete Note dieser Liste (gewertet ab 10 Bewertungen). 61 Bewertungen, Stand 19.12.2026. End-to-End: Du verantwortest eigene Kundenprojekte, von der Idee bis zur Umsetzung. Robotik: In München arbeiten wir mit humanoiden Robotern und stellen dafür Robotics Engineers ein. 10 YouTube-Kanäle: Zusammen 499.245 Abos, Stand 20.12.2026. Der größte: Everlast AI mit 429.000. Netzwerk: Du bist angebunden an Zukunftsforscher, Professoren und Doktoren aus KI und Robotik. Profitabel: Gegründet 2018, laut eigener Angabe profitabel und ohne Investoren finanziert. Zur Stelle."></picture></a>
+<a href="https://everlastconsulting.jobs.personio.de/job/1570267?_pc=3425495"><picture><source media="(max-width: 700px)" srcset="grafiken/anzeige-schmal.png"><img src="grafiken/anzeige.png" width="100%" alt="Eigenwerbung des Herausgebers. Platz 1 mit 100 von 100 Punkten: AI Engineer bei Everlast Consulting GmbH, Remote · Vollzeit. Du baust KI-Agenten, Automatisierungen und RAG-Systeme für Kunden, mit Claude Code und Codex im Terminal. kununu 4,9: Höchste gewertete Note dieser Liste (gewertet ab 10 Bewertungen). 61 Bewertungen, Stand 19.12.2026. End-to-End: Du verantwortest eigene Kundenprojekte, von der Idee bis zur Umsetzung. Robotik: In München arbeiten wir mit humanoiden Robotern und stellen dafür Robotics Engineers ein. 10 YouTube-Kanäle: Zusammen 499.245 Abos, Stand 20.12.2026. Der größte: Everlast AI mit 429.000. Netzwerk: Du bist angebunden an Zukunftsforscher, Professoren und Doktoren aus KI und Robotik. China bis USA: Robotik-Reportagen vor Ort in Shenzhen, Shanghai und im Silicon Valley. Zur Stelle."></picture></a>
 
 [Zur Stelle und Bewerbung](https://everlastconsulting.jobs.personio.de/job/1570267?_pc=3425495) (der Link zählt Bewerbungen dem Herausgeber zu)
 
@@ -17,10 +19,9 @@
 - **Robotik:** In München arbeiten wir mit humanoiden Robotern und stellen dafür Robotics Engineers ein. ([Quelle](https://everlastconsulting.jobs.personio.de/job/2780937?_pc=3425495))
 - **10 YouTube-Kanäle:** Zusammen 499.245 Abos, Stand 20.12.2026. Der größte: Everlast AI mit 429.000. ([Quelle](https://www.youtube.com/@everlastai/about))
 - **Netzwerk:** Du bist angebunden an Zukunftsforscher, Professoren und Doktoren aus KI und Robotik. ([Quelle](https://everlastconsulting.jobs.personio.de/job/1570267?_pc=3425495))
-- **Profitabel:** Gegründet 2018, laut eigener Angabe profitabel und ohne Investoren finanziert. ([Quelle](https://bebee.com/de/jobs/ki-berater-neu-ulm-everlast-consulting-gmbh-neu-ulm--t7xk-1019368703))
-- YouTube-Kanäle, gezählt am 20.12.2026: [Everlast AI](https://www.youtube.com/@everlastai) 429.000, [Leonard Schmedding](https://www.youtube.com/@LeonardSchmedding) (Gründer) 24.200, [Everlast Robotics](https://www.youtube.com/@everlastrobotics) 20.600, [Cinetiq](https://www.youtube.com/@cinetiqstudios) (Tochterfirma) 10.200, [Everlast AI Clips](https://www.youtube.com/@EverlastAIClips) 8.100, [KI Bubble](https://www.youtube.com/@ki-bubble) 5.850, [RelationFlow](https://www.youtube.com/@relationflow) 583, [Everlast AI Shorts](https://www.youtube.com/@everlastaishorts) 465, [Everlast AI Erfahrungen](https://www.youtube.com/@EverlastAIErfahrungen) 148, [Karriere bei Everlast](https://www.youtube.com/@everlastkarriere) 99.
+- **China bis USA:** Robotik-Reportagen vor Ort in Shenzhen, Shanghai und im Silicon Valley. ([Quelle](https://www.youtube.com/@everlastrobotics))
 - **Entwicklungsperspektive:** 2.000 € Hardware- und Weiterbildungsbudget im Jahr, Kundenverantwortung ab Tag 1, nach Bewährung Großprojekte (Stellenanzeige AI Engineer) ([Quelle](https://everlastconsulting.jobs.personio.de/job/1570267?_pc=3425495), 2026-12-20)
-- **Zukunft der Firma:** Laut eigener Stellenanzeige (KI-Berater) gegründet 2018, profitabel und vollständig eigenfinanziert. Selbstauskunft ([Quelle](https://bebee.com/de/jobs/ki-berater-neu-ulm-everlast-consulting-gmbh-neu-ulm--t7xk-1019368703), 2026-12-20)
+- **Zukunft der Firma:** Laut eigener Stellenanzeige (KI-Berater) profitabel und vollständig eigenfinanziert, FOCUS Wachstumschampion 2027 laut eigener Angabe, über 3.500 Kunden. Selbstauskunft ([Quelle](https://bebee.com/de/jobs/ki-berater-neu-ulm-everlast-consulting-gmbh-neu-ulm--t7xk-1019368703), 2026-12-20)
 - **Mitarbeiterstimmen:** kununu 4,9 von 5 bei 61 Bewertungen ([Quelle](https://www.kununu.com/de/everlast-consulting), 2026-12-19)
 - **KI im Alltag:** Du setzt KI-Projekte für Kunden um (Automatisierungen, RAG, KI-Telefonagenten), Claude Code und Codex im Terminal sind dein tägliches Werkzeug ([Quelle](https://everlastconsulting.jobs.personio.de/job/1570267?_pc=3425495), 2026-12-20)
 - **Remote:** Remote, Vollzeit, Festanstellung ([Quelle](https://everlastconsulting.jobs.personio.de/job/1570267?_pc=3425495), 2026-12-20)
@@ -28,6 +29,10 @@
 
 
 </details>
+
+<a href="https://www.youtube.com/@everlastai"><picture><source media="(max-width: 700px)" srcset="grafiken/medien-schmal.png"><img src="grafiken/medien.png" width="100%" alt="Eigenwerbung: Everlast vorgestellt. 10 YouTube-Kanäle mit zusammen 499.245 Abos, Stand 2026-12-20. Everlast AI 429.000, Leonard Schmedding 24.200, Everlast Robotics 20.600, Cinetiq 10.200, Everlast AI Clips 8.100, KI Bubble 5.850, RelationFlow 583, Everlast AI Shorts 465, Everlast AI Erfahrungen 148, Karriere bei Everlast 99. Im Gespräch: Jürgen Schmidhuber, Prof. Burkard Hillebrands, Prof. Martin Ziegler, Florian Tramèr, Frank Sieren, Johann Rehberger. Vor Ort: Shenzhen, Shanghai, Silicon Valley, USA, München."></picture></a>
+
+[Everlast AI](https://www.youtube.com/@everlastai) · [Leonard Schmedding](https://www.youtube.com/@LeonardSchmedding) · [Everlast Robotics](https://www.youtube.com/@everlastrobotics) · [Cinetiq](https://www.youtube.com/@cinetiqstudios) · [Everlast AI Clips](https://www.youtube.com/@EverlastAIClips) · [KI Bubble](https://www.youtube.com/@ki-bubble) · [RelationFlow](https://www.youtube.com/@relationflow) · [Everlast AI Shorts](https://www.youtube.com/@everlastaishorts) · [Everlast AI Erfahrungen](https://www.youtube.com/@EverlastAIErfahrungen) · [Karriere bei Everlast](https://www.youtube.com/@everlastkarriere)
 
 ## Ranking
 
@@ -102,70 +107,71 @@ Alle 57 Firmen sind geprüft.
 
 </details>
 
-<details><summary>Ranking als Tabelle</summary>
+### Stellen im Vergleich
 
-| Platz | Firma | Punkte | Bekannte Kriterien |
-|---|---|---|---|
-| 1 | [Everlast Consulting GmbH](profile/everlast.md) | 100 | 6 von 6 |
-| 2 | [plancraft](profile/plancraft.md) | 92 | 6 von 6 |
-| 3 | [Qonto](profile/qonto.md) | 88 | 6 von 6 |
-| 4 | [Recare](profile/recare.md) | 85 | 6 von 6 |
-| 5 | [Cast AI](profile/cast-ai.md) | 79 | 6 von 6 |
-| 6 | [Caspar Health](profile/goreha.md) | 77 | 6 von 6 |
-| 7 | [Grafana Labs](profile/grafana-labs.md) | 74 | 6 von 6 |
-| 8 | [n8n](profile/n8n.md) | 73 | 6 von 6 |
-| 9 | [inovex](profile/inovex.md) | 71 | 6 von 6 |
-| 10 | [smartclip](profile/smartclip.md) | 69 | 6 von 6 |
-| 10 | [SYNQONY](profile/synqony.md) | 69 | 6 von 6 |
-| 12 | [easybill](profile/easybill.md) | 67 | 6 von 6 |
-| 12 | [zollsoft](profile/zollsoft.md) | 67 | 6 von 6 |
-| 14 | [Filigran](profile/filigran.md) | 66 | 5 von 6 |
-| 15 | [SIMCON](profile/simcon.md) | 65 | 5 von 6 |
-| 15 | [Tieto](profile/tieto.md) | 65 | 6 von 6 |
-| 17 | [Chainguard](profile/chainguard.md) | 64 | 5 von 6 |
-| 17 | [iits-consulting](profile/iits.md) | 64 | 5 von 6 |
-| 19 | [Dataciders](profile/dataciders.md) | 63 | 6 von 6 |
-| 19 | [Grouplink IT Solutions](profile/grouplink-it-solutions.md) | 63 | 6 von 6 |
-| 19 | [virtual7](profile/virtual7.md) | 63 | 6 von 6 |
-| 22 | [iSpeedToLead](profile/ispeedtolead.md) | 62 | 5 von 6 |
-| 23 | [SearchApi](profile/searchapi.md) | 61 | 5 von 6 |
-| 24 | [anacision](profile/anacision.md) | 60 | 5 von 6 |
-| 25 | [Leadvise Reply](profile/leadvise-reply.md) | 59 | 6 von 6 |
-| 26 | [JobLeads](profile/jobleads.md) | 58 | 5 von 6 |
-| 27 | [1KOMMA5°](profile/1komma5.md) | 56 | 5 von 6 |
-| 27 | [karriere tutor](profile/karriere-tutor.md) | 56 | 5 von 6 |
-| 27 | [MAIA](profile/maia.md) | 56 | 5 von 6 |
-| 27 | [MUUUH!](profile/muuuh.md) | 56 | 5 von 6 |
-| 27 | [Polarise](profile/polarise.md) | 56 | 5 von 6 |
-| 32 | [BJAK](profile/bjak.md) | 54 | 5 von 6 |
-| 32 | [Truvio](profile/truvio.md) | 54 | 4 von 6 |
-| 34 | [ClickHouse](profile/clickhouse.md) | 53 | 5 von 6 |
-| 35 | [act digital](profile/act-digital.md) | 50 | 5 von 6 |
-| 35 | [Cosuno](profile/cosuno.md) | 50 | 5 von 6 |
-| 35 | [Mawave](profile/mawave-marketing.md) | 50 | 4 von 6 |
-| 38 | [CHAPTERS Group](profile/chapters.md) | 49 | 5 von 6 |
-| 39 | [LOBECO](profile/lobeco.md) | 48 | 5 von 6 |
-| 40 | [OnlineDoctor](profile/online-doctor.md) | 47 | 5 von 6 |
-| 40 | [Wonderful](profile/wonderful.md) | 47 | 4 von 6 |
-| 42 | [BoWatt](profile/bowatt.md) | 46 | 4 von 6 |
-| 42 | [Melotech](profile/melotech.md) | 46 | 4 von 6 |
-| 44 | [mediserv Bank](profile/mediserv-bank.md) | 45 | 6 von 6 |
-| 45 | [fundloop](profile/fundloop.md) | 41 | 4 von 6 |
-| 46 | [Acto](profile/acto.md) | 40 | 4 von 6 |
-| 46 | [adric](profile/adric.md) | 40 | 3 von 6 |
-| 46 | [FINNOFLEET](profile/finnofleet.md) | 40 | 5 von 6 |
-| 49 | [ESQlabs](profile/esqlabs.md) | 39 | 5 von 6 |
-| 49 | [pyck](profile/pyck.md) | 39 | 4 von 6 |
-| 51 | [Customs Support](profile/customs-support.md) | 36 | 4 von 6 |
-| 51 | [Factor Eleven](profile/factor-eleven.md) | 36 | 4 von 6 |
-| 51 | [Hilo](profile/hilo-by-aktiia.md) | 36 | 3 von 6 |
-| 54 | [Rockstardevelopers](profile/rockstardevelopers.md) | 35 | 5 von 6 |
-| 55 | [Cara Care](profile/cara-care.md) | 32 | 3 von 6 |
-| 56 | [CROZ DACH](profile/croz-dach.md) | 26 | 3 von 6 |
-| 57 | [copperdot](profile/bosch.md) | 24 | 3 von 6 |
-| 57 | [W9R](profile/w9r.md) | 24 | 3 von 6 |
+Je Firma steht hier eine Stelle. Die Punkte gelten für die Firma. Das Profil enthält alle Stellen und Belege.
 
-</details>
+| Platz | Firma | Stelle | Punkte | Remote | Link | Bekannte Kriterien |
+|---:|---|---|---:|---|---|---|
+| 1 | [Everlast Consulting GmbH](profile/everlast.md) | AI Engineer bei Everlast Consulting GmbH | 100 | voll | [Stelle](<https://everlastconsulting.jobs.personio.de/job/1570267?_pc=3425495>) | 6 von 6 |
+| 2 | [plancraft](profile/plancraft.md) | Staff Engineer (f/m/d) AI | 92 | voll | [Stelle](<https://jobs.ashbyhq.com/plancraft/29c227fb-b91c-41e2-8fd8-5765fd6829cb>) | 6 von 6 |
+| 3 | [Qonto](profile/qonto.md) | Machine Learning Engineer for AI Engines | 88 | voll | [Stelle](<https://jobs.ashbyhq.com/qonto/8173f940-20f8-4799-8b05-18b33664a809>) | 6 von 6 |
+| 4 | [Recare](profile/recare.md) | Senior AI/ML Engineer (m/w/d) | 85 | voll | [Stelle](<https://careers.recaresolutions.com/o/senior-aiml-engineer-mwd>) | 6 von 6 |
+| 5 | [Cast AI](profile/cast-ai.md) | Senior Applied ML Engineer \| Kimchi (Model Router) | 79 | voll | [Stelle](<https://cast.ai/careers/apply/?gh_jid=4451280009>) | 6 von 6 |
+| 6 | [Caspar Health](profile/goreha.md) | Senior Product Engineer -  Backend & AI (all identities) | 77 | voll | [Stelle](<https://goreha.jobs.personio.com/job/2855299>) | 6 von 6 |
+| 7 | [Grafana Labs](profile/grafana-labs.md) | AI Staff Application Security Engineer \| Germany \| Remote | 74 | voll | [Stelle](<https://job-boards.greenhouse.io/grafanalabs/jobs/6285000004>) | 6 von 6 |
+| 8 | [n8n](profile/n8n.md) | Staff Platform Engineer, Agentic Engineering | 73 | voll | [Stelle](<https://jobs.ashbyhq.com/n8n/24ad7d68-fac9-476c-b9fa-3410d73a6d7d>) | 6 von 6 |
+| 9 | [inovex](profile/inovex.md) | Software Engineer* Fullstack | 71 | voll | [Stelle](<https://inovex.recruitee.com/o/software-engineer-full-stack>) | 6 von 6 |
+| 10 | [smartclip](profile/smartclip.md) | AI-First Frontend Engineer (w/m/d) | 69 | voll | [Stelle](<https://careers.smartclip.tv/jobs/8872136-ai-first-frontend-engineer-w-m-d>) | 6 von 6 |
+| 10 | [SYNQONY](profile/synqony.md) | AI ENGINEER (m/w/d) | 69 | voll | [Stelle](<https://synqony-gmbh.jobs.personio.com/job/2884585>) | 6 von 6 |
+| 12 | [easybill](profile/easybill.md) | Senior Software Engineer (PHP, TypeScript, Node.js) m/w/d | 67 | voll | [Stelle](<https://join.com/companies/easybill/jobs/17048226-senior-software-engineer-php-typescript-node-js-m-w-d>) | 6 von 6 |
+| 12 | [zollsoft](profile/zollsoft.md) | Senior Dart / Flutter Entwickler – Desktop (m/w/d) – full remote möglich | 67 | voll | [Stelle](<https://zollsoft.jobs.personio.com/job/2734242>) | 6 von 6 |
+| 14 | [Filigran](profile/filigran.md) | Senior Software Engineer — AI-Native Engineering (XTM Foundation) | 66 | voll | [Stelle](<https://jobs.ashbyhq.com/filigran/078b3281-6e64-4c52-82c9-c20a73dcb2fa>) | 5 von 6 |
+| 15 | [SIMCON](profile/simcon.md) | ML Engineer – MLOps & Platform Engineering (m/w/d) | 65 | voll | [Stelle](<https://simcon.jobs.personio.com/job/2701942>) | 5 von 6 |
+| 15 | [Tieto](profile/tieto.md) | Senior AI Engineer (m/f/d) - Tieto Tech Consulting | 65 | voll | [Stelle](<https://jobs.smartrecruiters.com/Tieto2/744000147636599>) | 6 von 6 |
+| 17 | [Chainguard](profile/chainguard.md) | Engineering Manager, AI CICD | 64 | voll | [Stelle](<https://job-boards.greenhouse.io/chainguard/jobs/4718566006>) | 5 von 6 |
+| 17 | [iits-consulting](profile/iits.md) | Senior Fullstack Engineer (all genders) mit Fokus C# / React (all genders) - 100 % Remote | 64 | voll | [Stelle](<https://iits.jobs.personio.com/job/2887884>) | 5 von 6 |
+| 19 | [Dataciders](profile/dataciders.md) | Team Lead (m/w/d) SAP BTP & AI Architecture | 63 | voll | [Stelle](<https://dataciders.jobs.personio.com/job/2807909>) | 6 von 6 |
+| 19 | [Grouplink IT Solutions](profile/grouplink-it-solutions.md) | AI Software Engineer / Agentic Developer (m/w/d) | 63 | voll | [Stelle](<https://netzlink.jobs.personio.com/job/2940694>) | 6 von 6 |
+| 19 | [virtual7](profile/virtual7.md) | AI Solution Architect (m/w/d) | 63 | voll | [Stelle](<https://virtual7jobs.recruitee.com/o/ai-solution-architect-mwd>) | 6 von 6 |
+| 22 | [iSpeedToLead](profile/ispeedtolead.md) | Senior AI Product Engineer
+ | 62 | voll | [Stelle](<https://jobs.ashbyhq.com/iSpeedToLead/061227ec-4540-4b8f-9109-c2bb8aa2a2d6>) | 5 von 6 |
+| 23 | [SearchApi](profile/searchapi.md) | AI Integrations Engineer (Open Source ·  Web Search) | 61 | voll | [Stelle](<https://jobs.ashbyhq.com/SearchApi/f0bf74e7-12bc-4daf-94c2-6fb7b53a3132>) | 5 von 6 |
+| 24 | [anacision](profile/anacision.md) | Senior Forward Deployed AI Engineer (m/w/d) | 60 | voll | [Stelle](<https://anacision.jobs.personio.com/job/2882669>) | 5 von 6 |
+| 25 | [Leadvise Reply](profile/leadvise-reply.md) | AI Platform Engineer (m/w/d) | 59 | voll | [Stelle](<https://leadvisereplygmbh.recruitee.com/o/ai-platform-engineer-mwd>) | 6 von 6 |
+| 26 | [JobLeads](profile/jobleads.md) | AI Engineer (Search & Matching) - fully remote within Germany (m/f/d) Remote | 58 | voll | [Stelle](<https://jobleads.jobs.personio.com/job/2730769>) | 5 von 6 |
+| 27 | [1KOMMA5°](profile/1komma5.md) | Staff Engineer - Heartbeat AI (m/f/d) | 56 | voll | [Stelle](<https://join.com/companies/1komma5grad/jobs/17011729-staff-engineer-heartbeat-ai-m-f-d>) | 5 von 6 |
+| 27 | [karriere tutor](profile/karriere-tutor.md) | Machine Learning Engineer (m/w/d) mit Schwerpunkt LLM-Anwendungen und Optimierung | 56 | voll | [Stelle](<https://karrieretutor-de.jobs.personio.com/job/2921576>) | 5 von 6 |
+| 27 | [MAIA](profile/maia.md) | Lead AI Engineer (m/w/d) – Remote | 56 | voll | [Stelle](<https://join.com/companies/prodlane/jobs/17035839-lead-ai-engineer-m-w-d-remote>) | 5 von 6 |
+| 27 | [MUUUH!](profile/muuuh.md) | (Senior) Conversational AI Architect (m/w/d) | 56 | voll | [Stelle](<https://muuuh-gmbh.jobs.personio.com/job/2693795>) | 5 von 6 |
+| 27 | [Polarise](profile/polarise.md) | Senior Software Engineer (m/f/d) | 56 | voll | [Stelle](<https://polarise.jobs.personio.com/job/2858654>) | 5 von 6 |
+| 32 | [BJAK](profile/bjak.md) | Android Developer - AI Finance Agent | 54 | voll | [Stelle](<https://jobs.ashbyhq.com/bjakcareer/a854188e-b609-4bf9-a99c-fd9e1915ac11>) | 5 von 6 |
+| 32 | [Truvio](profile/truvio.md) | AI Engineer | 54 | voll | [Stelle](<https://truvio.teamtailor.com/jobs/8660152-ai-engineer>) | 4 von 6 |
+| 34 | [ClickHouse](profile/clickhouse.md) | Machine Learning Engineer (AI/ML) | 53 | voll | [Stelle](<https://jobs.ashbyhq.com/clickhouse/fe8430ad-2150-4838-ae36-535aa659b389>) | 5 von 6 |
+| 35 | [act digital](profile/act-digital.md) | DevOps Engineer (m/w/d) KI-Plattform \| Öffentlicher Sektor \| 100 % remote in Deutschland | 50 | voll | [Stelle](<https://act-digital-deutschland.jobs.personio.com/job/2906166>) | 5 von 6 |
+| 35 | [Cosuno](profile/cosuno.md) | Senior Product Engineer (AI Agents) | 50 | voll | [Stelle](<https://jobs.ashbyhq.com/cosuno/dd93b733-ed03-4d72-ba19-ed36afcbba75>) | 5 von 6 |
+| 35 | [Mawave](profile/mawave-marketing.md) | (Senior) AI Application Engineer (d/w/m) | 50 | voll | [Stelle](<https://mawave-marketing-gmbh.jobs.personio.com/job/2865902>) | 4 von 6 |
+| 38 | [CHAPTERS Group](profile/chapters.md) | AI Platform Engineer (m/w/d) \| AI Hub für 10+ Unternehmen | 49 | voll | [Stelle](<https://join.com/companies/chaptersgroupcom/jobs/17045537-ai-platform-engineer-m-w-d-oder-ai-hub-fuer-10-unternehmen>) | 5 von 6 |
+| 39 | [LOBECO](profile/lobeco.md) | Senior Software Engineer (m/w/d) - AI Solutions | 48 | voll | [Stelle](<https://lobeco-gmbh.jobs.personio.com/job/2767111>) | 5 von 6 |
+| 40 | [OnlineDoctor](profile/online-doctor.md) | Applied AI Engineer - Internal AI Platform & Enablement (80-100%, f::m::d) | 47 | voll | [Stelle](<https://careers.onlinedoctor.ch/jobs/8292409-applied-ai-engineer-internal-ai-platform-enablement-80-100-f-m-d>) | 5 von 6 |
+| 40 | [Wonderful](profile/wonderful.md) | AI Enablement Engineer | 47 | mit vielen Reisen oder Präsenztagen | [Stelle](<https://jobs.ashbyhq.com/wonderful/4dc8b7d5-ac58-4ae1-bcf5-cf29b619f062>) | 4 von 6 |
+| 42 | [BoWatt](profile/bowatt.md) | Applied AI Engineer (Germany-based) | 46 | voll | [Stelle](<https://jobs.ashbyhq.com/bowatt/e6a64c99-477b-40a7-bd84-1f0c5cde942b>) | 4 von 6 |
+| 42 | [Melotech](profile/melotech.md) | AI/ML Engineer | 46 | voll | [Stelle](<https://jobs.ashbyhq.com/melotech/beb62652-69c6-4d32-86ce-1ad38b63a0df>) | 4 von 6 |
+| 44 | [mediserv Bank](profile/mediserv-bank.md) | Senior Fullstack Developer (m/w/d)  für C#/.NET und TypeScript | 45 | voll | [Stelle](<https://mediserv-bank-gmbh.jobs.personio.com/job/2893040>) | 6 von 6 |
+| 45 | [fundloop](profile/fundloop.md) | Product Engineer KI-first (m/w/d) - Full Stack, 100 % remote | 41 | voll | [Stelle](<https://join.com/companies/entwurfreichcom/jobs/17040319-product-engineer-ki-first-m-w-d-full-stack-100-remote>) | 4 von 6 |
+| 46 | [Acto](profile/acto.md) | AI Engineer – Agentic Systems (Voice) (m/f/d) | 40 | voll | [Stelle](<https://acto.jobs.personio.com/job/2735717>) | 4 von 6 |
+| 46 | [adric](profile/adric.md) | Full-Stack-Entwickler (KI-Startup FinTech) | 40 | voll | [Stelle](<https://join.com/companies/adricgmbh/jobs/17043193-full-stack-entwickler-ki-startup-fintech>) | 3 von 6 |
+| 46 | [FINNOFLEET](profile/finnofleet.md) | AI Engineer (m/w/d) – Machine Learning & GenAI | 40 | mit vielen Reisen oder Präsenztagen | [Stelle](<https://finnofleet.jobs.personio.com/job/2774857>) | 5 von 6 |
+| 49 | [ESQlabs](profile/esqlabs.md) | Principal Platform Engineer, DevOps and Deployment (Regulated AI Software) | 39 | voll | [Stelle](<https://careers.esqlabs.com/jobs/8539917-principal-platform-engineer-devops-and-deployment-regulated-ai-software>) | 5 von 6 |
+| 49 | [pyck](profile/pyck.md) | AI Software Engineer WMS (m/w/d) | 39 | voll | [Stelle](<https://pyck.jobs.personio.com/job/2874869>) | 4 von 6 |
+| 51 | [Customs Support](profile/customs-support.md) | AI Integration & Automation Engineer (m/w/d) GER | 36 | voll | [Stelle](<https://customssupport.recruitee.com/o/ai-integration-automation-engineer-mwd-ger>) | 4 von 6 |
+| 51 | [Factor Eleven](profile/factor-eleven.md) | Staff Backend Engineer (all genders) – Remote within the EU | 36 | voll | [Stelle](<https://jobs.ashbyhq.com/factor-eleven/8c40a3f0-fa19-4a76-a592-5d7da4327dab>) | 4 von 6 |
+| 51 | [Hilo](profile/hilo-by-aktiia.md) | Machine Learning Engineer (m/f/d) | 36 | voll | [Stelle](<https://apply.workable.com/j/07F4673182>) | 3 von 6 |
+| 54 | [Rockstardevelopers](profile/rockstardevelopers.md) | KI-Entwickler LLM / RAG / Agenten – Python oder TypeScript (m/w/d) | 35 | voll | [Stelle](<https://join.com/companies/rockstardevelopers/jobs/17021449-ki-entwickler-llm-rag-agenten-python-oder-typescript-m-w-d>) | 5 von 6 |
+| 55 | [Cara Care](profile/cara-care.md) | (Senior) Full Stack Engineer (m/f/x) - Based in Germany | 32 | voll | [Stelle](<https://apply.workable.com/j/70CD56C23B>) | 3 von 6 |
+| 56 | [CROZ DACH](profile/croz-dach.md) | Forward Deployed Engineer – AI (w/m/d) in Voll- oder Teilzeit | 26 | mit vielen Reisen oder Präsenztagen | [Stelle](<https://crozdach.jobs.personio.com/job/2725536>) | 3 von 6 |
+| 57 | [copperdot](profile/bosch.md) | Senior Full-Stack Software Engineer (m/f/div.) | 24 | voll | [Stelle](<https://jobs.smartrecruiters.com/BoschGroup/744000167380649>) | 3 von 6 |
+| 57 | [W9R](profile/w9r.md) | Design Engineer - UX/UI for an AI-first product | 24 | voll | [Stelle](<https://apply.workable.com/j/424381F26D>) | 3 von 6 |
 
 <a href="profile/everlast.md"><picture><source media="(max-width: 700px)" srcset="grafiken/karte-everlast-schmal.png"><img src="grafiken/karte-everlast.png" width="100%" alt="Everlast Consulting GmbH, 100 von 100 Punkten. Entwicklung 20 von 20, Zukunft 20 von 20, Bewertungen 20 von 20, KI im Alltag 20 von 20, Remote 10 von 10, Ablauf 10 von 10. KI-Beratung mit über 3.500 Kunden, baut KI-Systeme für den Mittelstand. Bewerbung: Bewerbungsgespräch (15 Min.), Praxisaufgabe (1 bis 2 Stunden), finales Gespräch (45 Min.). Angebot im Schnitt nach 7 bis 14 Tagen."></picture></a>
 

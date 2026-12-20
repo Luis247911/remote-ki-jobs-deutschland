@@ -81,5 +81,37 @@ class Anzeigenaussagen(unittest.TestCase):
         for w in werbend:
             self.assertTrue(all(n < noten[w] for k, n in noten.items() if k != w), f"{w}: Aussage höchste Note stimmt nicht mehr")
 
+class Ausgabe(unittest.TestCase):
+    def test_katalog(self):
+        import bauen
+        regeln, daten, profile = bauen.laden()
+        k = bauen.katalog(bauen.rangliste(profile, regeln), daten)
+        jobs = [s for f in k["firmen"] for s in f["stellen"]]
+        self.assertCountEqual([s["titel"] for s in jobs if not s.get("eigenwerbung")],
+                              [s["titel"] for s in daten["stellen"]])
+        self.assertTrue(all(s["quelle"].startswith("https://") and s["stand"] for s in jobs))
+        self.assertEqual(k["stand"], daten["stand"])
+        self.assertEqual(len(k["firmen"]), len(profile) + sum(not f["profil"] for f in k["firmen"]))
+        for f in k["firmen"]:
+            if f["profil"]:
+                self.assertIn(f["profil"], bauen.wegweiser(k))
+        if (W / "regeln/ausschluss.json").exists():
+            self.assertEqual(k, json.loads((W / "jobs.json").read_text()))
+            self.assertEqual(bauen.wegweiser(k), (W / "llms.txt").read_text())
+
+    def test_umzug_und_ungepruefte_firma(self):
+        import bauen
+        p = firma("A", 5, neue_urls={"alt": "https://example.org/neu"})
+        daten = {"stand": "2026-12-18", "stellen": [
+            dict(firma=name, titel="AI | Engineer", url="alt", art="ki") for name in ("A", "B")]}
+        a, b = bauen.katalog(bauen.rangliste([p], P), daten)["firmen"]
+        self.assertIsNone(b["platz"])
+        self.assertIsNone(b["remote"])
+        t = seite([p], daten, P)
+        self.assertIn(r"AI \| Engineer", t)
+        self.assertIn("https://example.org/neu", t)
+        self.assertIn("| Platz | Firma | Stelle | Punkte | Remote | Link |", t)
+
+
 if __name__ == "__main__":
     unittest.main()

@@ -1,4 +1,4 @@
-"""Prüft die Firmenprofile, rechnet die Punkte nach regeln/punkte.json und schreibt README.md und die Grafiken. Mit --ohne-bilder nur README.md."""
+"""Prüft die Firmenprofile, rechnet die Punkte nach regeln/punkte.json und schreibt README.md und die Grafiken. Mit --ohne-bilder nur Textdateien."""
 import json
 import sys
 from html import escape
@@ -106,6 +106,64 @@ def rangliste(profile, regeln):
     return [(1 + sum(w > s for w in werte) if b >= regeln["mindestens_bekannt"] else None, s, b, p) for s, b, p in x]
 
 
+REPO = "https://github.com/Luis247911/remote-ki-jobs-deutschland"
+
+
+def katalog(liste, daten):
+    gruppen = {}
+    for stelle in daten["stellen"]:
+        gruppen.setdefault(stelle["firma"].lower(), []).append(stelle)
+    firmen = []
+    for n, punktezahl, bekannt, p in liste:
+        eigene = gruppen.pop(p.get("datenname", p["name"]).lower(), [])
+        eigene.sort(key=lambda s: s["art"] != "ki")
+        urls = p.get("neue_urls", {})
+        jobs = [{"titel": s["titel"], "quelle": urls.get(s["url"], s["url"]),
+                 "stand": daten["stand"]} for s in eigene]
+        if p.get("anzeige"):
+            jobs.insert(0, {"titel": p["werbung"]["titel"], "quelle": p["link"]["url"],
+                            "stand": p["werbung"]["datum"], "eigenwerbung": True})
+        remote = p["kriterien"].get("remote")
+        firmen.append({"firma": p["name"], "platz": n, "punkte": punktezahl,
+                       "bekannt": bekannt, "profil": f"profile/{p['slug']}.md",
+                       "remote": remote["stufe"].replace("_", " ") if remote else None,
+                       "stellen": jobs})
+    for eigene in gruppen.values():
+        firmen.append({"firma": eigene[0]["firma"], "platz": None, "punkte": None,
+                       "bekannt": None, "profil": None, "remote": None,
+                       "stellen": [{"titel": s["titel"], "quelle": s["url"],
+                                    "stand": daten["stand"]} for s in eigene]})
+    return {"stand": daten["stand"],
+            "offenlegung": "Luis Hornburg ist Recruiter bei der Everlast Consulting GmbH. Die Liste enthält Eigenwerbung.",
+            "wertung": "regeln/punkte.json", "firmen": firmen}
+
+
+def tabelle(firmen, gesamt):
+    z = ["### Stellen im Vergleich", "",
+         "Je Firma steht hier eine Stelle. Die Punkte gelten für die Firma. Das Profil enthält alle Stellen und Belege.", "",
+         "| Platz | Firma | Stelle | Punkte | Remote | Link | Bekannte Kriterien |",
+         "|---:|---|---|---:|---|---|---|"]
+    for f in firmen:
+        if not f["platz"]:
+            continue
+        job = next(iter(f["stellen"]), None)
+        titel = job["titel"].replace("|", r"\|") if job else "nicht bekannt"
+        link = f"[Stelle](<{job['quelle']}>)" if job else "–"
+        z.append(f"| {f['platz']} | [{f['firma']}]({f['profil']}) | {titel} | {f['punkte']} | "
+                 f"{f['remote'] or 'nicht bekannt'} | {link} | {f['bekannt']} von {gesamt} |")
+    return z + [""]
+
+
+def wegweiser(k):
+    return "\n".join(["# Remote-KI-Jobs Deutschland", "",
+        f"> Datenstand {k['stand']}. {k['offenlegung']}", "",
+        "## Quellen", "", f"- [Ranking und Offenlegung]({REPO}#ranking)",
+        f"- [Firmen und Stellen mit Quellen]({REPO}/raw/HEAD/jobs.json)",
+        f"- [Wertungsregeln]({REPO}/blob/HEAD/regeln/punkte.json)", "",
+        "## Firmenprofile mit Belegen", ""] +
+        [f"- [{f['firma']}]({REPO}/blob/HEAD/{f['profil']})" for f in k["firmen"] if f["profil"]] + [""])
+
+
 def seite(profile, daten, regeln):
     liste, gesamt = rangliste(profile, regeln), len(regeln["kriterien"])
     rang = [x for x in liste if x[0]]
@@ -113,13 +171,19 @@ def seite(profile, daten, regeln):
     stand = f"Alle {firmen} Firmen sind geprüft." if len(liste) >= firmen else f"{len(liste)} von {firmen} Firmen sind bisher geprüft, nur sie stehen im Vergleich."
     z = ["<!-- Erzeugt mit skripte/bauen.py, nicht von Hand ändern. -->", "",
          bild("kopf", f"Remote-KI-Jobs Deutschland. {len(daten['stellen'])} Remote-Stellen bei {firmen} Firmen für AI Engineers und Softwareentwickler. Stand {grafiken.datum(daten['stand']) if daten['stand'][:1].isdigit() else daten['stand']}."), "",
-         "[Ranking](#ranking) | [So werten wir](#so-werten-wir) | [Fehler melden](../../issues)", ""]
+         f"**Remote-KI-Jobs in Deutschland** für AI Engineers und Softwareentwickler. Der Datensatz vom {daten['stand']} umfasst {len(daten['stellen'])} Stellen bei {firmen} Firmen. Hier findest du Jobs, in denen du KI entwickelst oder täglich nutzt. Die Eigenwerbung kommt separat dazu.", "",
+         "[Alle Stellen mit Quellen (JSON)](jobs.json) | [Ranking](#ranking) | [So werten wir](#so-werten-wir) | [Fehler melden](../../issues)", ""]
     for p in (p for p in profile if p.get("anzeige")):
         z += [f"**Offenlegung:** Herausgeber ist Luis Hornburg, Recruiter bei der {p['name']}. Die Liste wirbt auch für Stellen dort. Die Firma wird nach denselben Regeln gewertet wie alle anderen.", ""]
         n, summe = next((n, s) for n, s, _, q in liste if q is p)
-        z += [bild("anzeige", f"Eigenwerbung des Herausgebers. Platz {n} mit {summe} von 100 Punkten: {p['werbung']['titel']}, {p['werbung']['art']}. {p['werbung']['aufgabe']} " + " ".join(f"{h}: {t}" for h, t, _ in p["werbung"]["fakten"]) + " Zur Stelle.", p["link"]["url"]), "",
+        z += [bild("anzeige", f"Eigenwerbung des Herausgebers. Platz {n}{' (geteilt)' if sum(x[0] == n for x in liste) > 1 else ''} mit {summe} von 100 Punkten: {p['werbung']['titel']}, {p['werbung']['art']}. {p['werbung']['aufgabe']} " + " ".join(f"{h}: {t}" for h, t, _ in p["werbung"]["fakten"]) + " Zur Stelle.", p["link"]["url"]), "",
               f"[Zur Stelle und Bewerbung]({p['link']['url']}) (der Link zählt Bewerbungen dem Herausgeber zu)", ""]
-        z += klappe(f"Alle Angaben zur {p['name']}", [f"- **{h}:** {t} ([Quelle]({q}))" for h, t, q in p["werbung"]["fakten"]] + [f"- {x}" for x in p["werbung"].get("belege", [])] + angaben(p, regeln))
+        z += klappe(f"Alle Angaben zur {p['name']}", [f"- **{h}:** {t} ([Quelle]({q}))" for h, t, q in p["werbung"]["fakten"]] + angaben(p, regeln))
+        m = p["werbung"].get("medien")
+        if m:
+            summe_abos = grafiken.zahl(sum(k[2] for k in m["kanaele"]))
+            z += [bild("medien", f"Eigenwerbung: Everlast vorgestellt. {len(m['kanaele'])} YouTube-Kanäle mit zusammen {summe_abos} Abos, Stand {m['datum']}. " + ", ".join(f"{n} {grafiken.zahl(a)}" for n, _, a, _ in m["kanaele"]) + ". Im Gespräch: " + ", ".join(m["gaeste"]) + ". Vor Ort: " + ", ".join(m["orte"]) + ".", "https://www.youtube.com/@everlastai"), "",
+                  " · ".join(f"[{n}](https://www.youtube.com/@{h})" for n, h, _, _ in m["kanaele"]), ""]
     zeilen = []
     for n, s, _, p in rang:
         r, note = grafiken.stelle(p, daten["stellen"]), grafiken.note(p)
@@ -128,7 +192,7 @@ def seite(profile, daten, regeln):
     z += ["## Ranking", "", stand, "", "<p>", bild("rangkopf", "Firmenvergleich, Punkte von 100. Jede Zeile öffnet das Firmenprofil."), *zeilen[:5], "</p>", ""]
     if zeilen[5:]:
         z += klappe(f"<b>Weitere {len(zeilen) - 5} Firmen</b>", ["<p>", *zeilen[5:], "</p>"])
-    z += klappe("Ranking als Tabelle", ["| Platz | Firma | Punkte | Bekannte Kriterien |", "|---|---|---|---|"] + [f"| {n} | [{p['name']}](profile/{p['slug']}.md) | {s} | {b} von {gesamt} |" for n, s, b, p in rang])
+    z += tabelle(katalog(liste, daten)["firmen"], gesamt)
     duenn = [x for x in liste if not x[0]]
     if duenn:
         z += ["Noch ohne Platz, weil zu wenig bekannt ist: " + ", ".join(f"[{p['name']}](profile/{p['slug']}.md)" for *_, p in duenn) + ".", ""]
@@ -164,6 +228,9 @@ def main():
     fehler = [f"{p['name']}: {e}" for p in profile for e in pruefen(p, regeln)]
     if fehler:
         raise SystemExit("\n".join(fehler))
+    k = katalog(rangliste(profile, regeln), daten)
+    (W / "jobs.json").write_text(json.dumps(k, ensure_ascii=False, indent=2) + "\n")
+    (W / "llms.txt").write_text(wegweiser(k))
     (W / "README.md").write_text(seite(profile, daten, regeln))
     ziel = W / "profile"
     ziel.mkdir(exist_ok=True)

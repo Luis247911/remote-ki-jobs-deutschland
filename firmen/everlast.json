@@ -15,7 +15,7 @@
   },
   "zukunft": {
    "stufe": "profitabel",
-   "text": "Laut eigener Stellenanzeige (KI-Berater) gegründet 2018, profitabel und vollständig eigenfinanziert. Selbstauskunft",
+   "text": "Laut eigener Stellenanzeige (KI-Berater) profitabel und vollständig eigenfinanziert, FOCUS Wachstumschampion 2027 laut eigener Angabe, über 3.500 Kunden. Selbstauskunft",
    "quelle": "https://bebee.com/de/jobs/ki-berater-neu-ulm-everlast-consulting-gmbh-neu-ulm--t7xk-1019368703",
    "datum": "2026-12-20"
   },
@@ -94,13 +94,90 @@
     "https://everlastconsulting.jobs.personio.de/job/1570267?_pc=3425495"
    ],
    [
-    "Profitabel",
-    "Gegründet 2018, laut eigener Angabe profitabel und ohne Investoren finanziert.",
-    "https://bebee.com/de/jobs/ki-berater-neu-ulm-everlast-consulting-gmbh-neu-ulm--t7xk-1019368703"
+    "China bis USA",
+    "Robotik-Reportagen vor Ort in Shenzhen, Shanghai und im Silicon Valley.",
+    "https://www.youtube.com/@everlastrobotics"
    ]
   ],
-  "belege": [
-   "YouTube-Kanäle, gezählt am 20.12.2026: [Everlast AI](https://www.youtube.com/@everlastai) 429.000, [Leonard Schmedding](https://www.youtube.com/@LeonardSchmedding) (Gründer) 24.200, [Everlast Robotics](https://www.youtube.com/@everlastrobotics) 20.600, [Cinetiq](https://www.youtube.com/@cinetiqstudios) (Tochterfirma) 10.200, [Everlast AI Clips](https://www.youtube.com/@EverlastAIClips) 8.100, [KI Bubble](https://www.youtube.com/@ki-bubble) 5.850, [RelationFlow](https://www.youtube.com/@relationflow) 583, [Everlast AI Shorts](https://www.youtube.com/@everlastaishorts) 465, [Everlast AI Erfahrungen](https://www.youtube.com/@EverlastAIErfahrungen) 148, [Karriere bei Everlast](https://www.youtube.com/@everlastkarriere) 99."
-  ]
+  "medien": {
+   "datum": "2026-12-20",
+   "kanaele": [
+    [
+     "Everlast AI",
+     "everlastai",
+     429000,
+     "KI-News, Tutorials, Interviews"
+    ],
+    [
+     "Leonard Schmedding",
+     "LeonardSchmedding",
+     24200,
+     "Gründer, hinter den Kulissen"
+    ],
+    [
+     "Everlast Robotics",
+     "everlastrobotics",
+     20600,
+     "Humanoide Roboter, Reportagen"
+    ],
+    [
+     "Cinetiq",
+     "cinetiqstudios",
+     10200,
+     "Tochterfirma, KI-Video"
+    ],
+    [
+     "Everlast AI Clips",
+     "EverlastAIClips",
+     8100,
+     "Ausschnitte aus Interviews"
+    ],
+    [
+     "KI Bubble",
+     "ki-bubble",
+     5850,
+     "Forscher und Gründer im Gespräch"
+    ],
+    [
+     "RelationFlow",
+     "relationflow",
+     583,
+     "Eigene KI-Plattform"
+    ],
+    [
+     "Everlast AI Shorts",
+     "everlastaishorts",
+     465,
+     "Kurzvideos"
+    ],
+    [
+     "Everlast AI Erfahrungen",
+     "EverlastAIErfahrungen",
+     148,
+     "Kunden berichten"
+    ],
+    [
+     "Karriere bei Everlast",
+     "everlastkarriere",
+     99,
+     "Karrierekanal"
+    ]
+   ],
+   "gaeste": [
+    "Jürgen Schmidhuber",
+    "Prof. Burkard Hillebrands",
+    "Prof. Martin Ziegler",
+    "Florian Tramèr",
+    "Frank Sieren",
+    "Johann Rehberger"
+   ],
+   "orte": [
+    "Shenzhen",
+    "Shanghai",
+    "Silicon Valley",
+    "USA",
+    "München"
+   ]
+  }
  }
 }

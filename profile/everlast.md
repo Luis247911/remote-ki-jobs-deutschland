@@ -10,7 +10,7 @@
 ## Alle Angaben mit Quellen
 
 - **Entwicklungsperspektive:** 2.000 € Hardware- und Weiterbildungsbudget im Jahr, Kundenverantwortung ab Tag 1, nach Bewährung Großprojekte (Stellenanzeige AI Engineer) ([Quelle](https://everlastconsulting.jobs.personio.de/job/1570267?_pc=3425495), 2026-12-20)
-- **Zukunft der Firma:** Laut eigener Stellenanzeige (KI-Berater) gegründet 2018, profitabel und vollständig eigenfinanziert. Selbstauskunft ([Quelle](https://bebee.com/de/jobs/ki-berater-neu-ulm-everlast-consulting-gmbh-neu-ulm--t7xk-1019368703), 2026-12-20)
+- **Zukunft der Firma:** Laut eigener Stellenanzeige (KI-Berater) profitabel und vollständig eigenfinanziert, FOCUS Wachstumschampion 2027 laut eigener Angabe, über 3.500 Kunden. Selbstauskunft ([Quelle](https://bebee.com/de/jobs/ki-berater-neu-ulm-everlast-consulting-gmbh-neu-ulm--t7xk-1019368703), 2026-12-20)
 - **Mitarbeiterstimmen:** kununu 4,9 von 5 bei 61 Bewertungen ([Quelle](https://www.kununu.com/de/everlast-consulting), 2026-12-19)
 - **KI im Alltag:** Du setzt KI-Projekte für Kunden um (Automatisierungen, RAG, KI-Telefonagenten), Claude Code und Codex im Terminal sind dein tägliches Werkzeug ([Quelle](https://everlastconsulting.jobs.personio.de/job/1570267?_pc=3425495), 2026-12-20)
 - **Remote:** Remote, Vollzeit, Festanstellung ([Quelle](https://everlastconsulting.jobs.personio.de/job/1570267?_pc=3425495), 2026-12-20)
