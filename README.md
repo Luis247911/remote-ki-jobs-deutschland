@@ -205,4 +205,4 @@ Bewertungen sind die Gesamtnoten von kununu, sonst Glassdoor, gewertet ab 10 Bew
 
 Stellendaten: [ats-scrapers](https://github.com/kalil0321/ats-scrapers) (CC0). Nicht jede Firma in Deutschland ist erfasst. Die Everlast-Stelle steht nicht im Datensatz und ist von Hand aufgenommen. Fehler gefunden? Bitte als Issue melden, ohne persönliche Daten.
 
-[Impressum](https://kiberatung.de/impressum)
+[Änderungen](CHANGELOG.md) | [Impressum](https://kiberatung.de/impressum)

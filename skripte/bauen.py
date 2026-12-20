@@ -33,7 +33,8 @@ def stimmen(p, regeln):
     if not s or s["anzahl"] < r["mindestens_bewertungen"]:
         return None
     stufe = list(r["stufen"])[sum(s["note"] < grenze for grenze in (4.5, 4.0, 3.5, 3.0))]
-    return {"stufe": stufe, "text": notentext(s), "quelle": s["quelle"], "datum": s["datum"]}
+    zitat = f". Zitat: „{s['zitat']}“" if s.get("zitat") else ""
+    return {"stufe": stufe, "text": notentext(s) + zitat, "quelle": s["quelle"], "datum": s["datum"]}
 
 
 def notentext(s):
@@ -141,7 +142,7 @@ def seite(profile, daten, regeln):
           f"Was wir nicht belegen können, gibt keine Punkte. Einen Platz bekommt, wer bei mindestens {regeln['mindestens_bekannt']} Kriterien Angaben hat. Der Platz allein beschreibt keine Arbeitsbedingungen.", "",
           f"Bewertungen sind die Gesamtnoten von kununu, sonst Glassdoor, gewertet ab {regeln['kriterien']['stimmen']['mindestens_bewertungen']} Bewertungen. Die Note mit Quelle steht im Profil.", ""]
     z += klappe("Punkte je Stufe", [f"- **{r['name']}** (max. {r['max']}): " + "; ".join(f"{s.replace('_', ' ')}: {n}" for s, n in r["stufen"].items()) for r in regeln["kriterien"].values()])
-    z += ["Stellendaten: [ats-scrapers](https://github.com/kalil0321/ats-scrapers) (CC0). Nicht jede Firma in Deutschland ist erfasst. Die Everlast-Stelle steht nicht im Datensatz und ist von Hand aufgenommen. Fehler gefunden? Bitte als Issue melden, ohne persönliche Daten.", "", "[Impressum](https://kiberatung.de/impressum)", ""]
+    z += ["Stellendaten: [ats-scrapers](https://github.com/kalil0321/ats-scrapers) (CC0). Nicht jede Firma in Deutschland ist erfasst. Die Everlast-Stelle steht nicht im Datensatz und ist von Hand aufgenommen. Fehler gefunden? Bitte als Issue melden, ohne persönliche Daten.", "", "[Änderungen](CHANGELOG.md) | [Impressum](https://kiberatung.de/impressum)", ""]
     return "\n".join(z)
 
 
