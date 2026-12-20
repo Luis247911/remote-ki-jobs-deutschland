@@ -6,6 +6,14 @@ Versionen nach dem Muster vX.Y.Z:
 - **Y** steigt bei neuen Daten: neue Stellen, neue oder entfernte Firmen, neue Noten.
 - **Z** steigt bei Korrekturen an Texten, Belegen oder Gestaltung ohne neue Daten.
 
+## v1.2.0 (20.12.2026)
+
+- Drei Artikel unter `artikel/`, aus denselben Daten erzeugt: Überblick, Bewerbungsablauf, KI im Alltag. Verlinkt in README und `llms.txt`.
+- Herausgeber als HR Manager bei der Everlast Consulting GmbH bezeichnet.
+- Everlast: Bewerbungsablauf wie auf der Karriereseite (Kennenlern-Gespräch, je nach Rolle Praxisaufgabe, Karriere-Gespräch), Quelle genannt. „Profitabel“ belegt durch Angabe des Herausgebers statt eines Jobportals.
+- Zählung praktischer Aufgaben korrigiert („ohne Hausaufgabe“ zählt nicht, Fallstudie zählt).
+- Lizenzhinweis: Noten und Zitate von kununu und Glassdoor ausgenommen.
+
 ## v1.1.2 (20.12.2026)
 
 - GitHub Pages: Die Bilder im Ranking öffnen das Firmenprofil als Seite statt als rohes Markdown. Der Link auf `CONTRIBUTING.md` führt auf GitHub.

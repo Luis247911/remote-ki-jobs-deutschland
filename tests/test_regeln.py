@@ -40,7 +40,7 @@ class Regeln(unittest.TestCase):
     def test_herausgeber_wird_gleich_gewertet_und_offengelegt(self):
         s = seite([firma("Wir", 6, anzeige=True, werbung={"titel": "T", "art": "A", "aufgabe": "B", "datum": "2026-12-19", "fakten": [["F", "G", "https://example.org"]]}), firma("B", 4), firma("Duenn", 2)], {"stand": "x", "stellen": []}, P)
         self.assertIn("Offenlegung:", s)
-        self.assertIn("Recruiter bei der Wir", s)
+        self.assertIn("HR Manager bei der Wir", s)
         self.assertIn("| 1 | [Wir](profile/wir.md) |", s)
         self.assertIn("| 2 | [B](profile/b.md) |", s)
         self.assertNotIn("| [Duenn]", s)

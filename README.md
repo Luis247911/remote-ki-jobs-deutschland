@@ -8,7 +8,7 @@ Offenes Community-Projekt: Update jedes Wochenende, Firmen und Verbesserungen sc
 
 [Alle Stellen mit Quellen (JSON)](jobs.json) | [Ranking](#ranking) | [So werten wir](#so-werten-wir) | [Mitmachen](#mitmachen)
 
-**Offenlegung:** Herausgeber ist Luis Hornburg, Recruiter bei der Everlast Consulting GmbH. Die Liste wirbt auch für Stellen dort. Die Firma wird nach denselben Regeln gewertet wie alle anderen.
+**Offenlegung:** Herausgeber ist Luis Hornburg, HR Manager bei der Everlast Consulting GmbH. Die Liste wirbt auch für Stellen dort. Die Firma wird nach denselben Regeln gewertet wie alle anderen.
 
 <a href="https://everlastconsulting.jobs.personio.de/job/1570267?_pc=3425495"><picture><source media="(max-width: 700px)" srcset="grafiken/anzeige-schmal.png"><img src="grafiken/anzeige.png" width="100%" alt="Eigenwerbung des Herausgebers. Platz 1 mit 100 von 100 Punkten: AI Engineer bei Everlast Consulting GmbH, Remote · Vollzeit. Du baust KI-Agenten, Automatisierungen und RAG-Systeme für Kunden, mit Claude Code und Codex im Terminal. kununu 4,9: Höchste gewertete Note dieser Liste (gewertet ab 10 Bewertungen). 61 Bewertungen, Stand 19.12.2026. End-to-End: Du verantwortest eigene Kundenprojekte, von der Idee bis zur Umsetzung. Robotik: In München arbeiten wir mit humanoiden Robotern und stellen dafür Robotics Engineers ein. 10 YouTube-Kanäle: Zusammen 499.245 Abos, Stand 20.12.2026. Der größte: Everlast AI mit 429.000. Netzwerk: Du bist angebunden an Zukunftsforscher, Professoren und Doktoren aus KI und Robotik. China bis USA: Robotik-Reportagen vor Ort in Shenzhen, Shanghai und im Silicon Valley. Zur Stelle."></picture></a>
 
@@ -23,11 +23,11 @@ Offenes Community-Projekt: Update jedes Wochenende, Firmen und Verbesserungen sc
 - **Netzwerk:** Du bist angebunden an Zukunftsforscher, Professoren und Doktoren aus KI und Robotik. ([Quelle](https://everlastconsulting.jobs.personio.de/job/1570267?_pc=3425495))
 - **China bis USA:** Robotik-Reportagen vor Ort in Shenzhen, Shanghai und im Silicon Valley. ([Quelle](https://www.youtube.com/@everlastrobotics))
 - **Entwicklungsperspektive:** 2.000 € Hardware- und Weiterbildungsbudget im Jahr, Kundenverantwortung ab Tag 1, nach Bewährung Großprojekte (Stellenanzeige AI Engineer) ([Quelle](https://everlastconsulting.jobs.personio.de/job/1570267?_pc=3425495), 2026-12-20)
-- **Zukunft der Firma:** Laut eigener Stellenanzeige (KI-Berater) profitabel und vollständig eigenfinanziert, FOCUS Wachstumschampion 2027 laut eigener Angabe, über 3.500 Kunden. Selbstauskunft ([Quelle](https://bebee.com/de/jobs/ki-berater-neu-ulm-everlast-consulting-gmbh-neu-ulm--t7xk-1019368703), 2026-12-20)
+- **Zukunft der Firma:** Laut Everlast profitabel und vollständig eigenfinanziert (Angabe des Herausgebers Luis Hornburg, HR Manager, 20.12.2026). FOCUS Wachstumschampion 2027 und über 3.500 Kunden laut eigener Website. Selbstauskunft (Quelle: Everlast-Website (kiberatung.de), 2026-12-20)
 - **Mitarbeiterstimmen:** kununu 4,9 von 5 bei 61 Bewertungen ([Quelle](https://www.kununu.com/de/everlast-consulting), 2026-12-19)
 - **KI im Alltag:** Du setzt KI-Projekte für Kunden um (Automatisierungen, RAG, KI-Telefonagenten), Claude Code und Codex im Terminal sind dein tägliches Werkzeug ([Quelle](https://everlastconsulting.jobs.personio.de/job/1570267?_pc=3425495), 2026-12-20)
 - **Remote:** Remote, Vollzeit, Festanstellung ([Quelle](https://everlastconsulting.jobs.personio.de/job/1570267?_pc=3425495), 2026-12-20)
-- **Bewerbungsablauf:** Bewerbungsgespräch (15 Min.), Praxisaufgabe (1 bis 2 Stunden), finales Gespräch (45 Min.). Angebot im Schnitt nach 7 bis 14 Tagen (Quelle: Everlast-Karriereseite KI-Manager, 2026-12-19)
+- **Bewerbungsablauf:** Kennenlern-Gespräch (15 Min.), je nach Rolle Praxisaufgabe (1 bis 2 Stunden), Karriere-Gespräch (45 Min.). Angebot im Schnitt nach 7 bis 14 Tagen (Quelle: Everlast-Karriereseite (career.kiberatung.de/ki-manager-v2), 2026-12-20)
 
 
 </details>
@@ -175,7 +175,7 @@ Je Firma steht hier eine Stelle. Die Punkte gelten für die Firma. Das Profil en
 | 57 | [copperdot](profile/bosch.md) | Senior Full-Stack Software Engineer (m/f/div.) | 24 | voll | [Stelle](<https://jobs.smartrecruiters.com/BoschGroup/744000167380649>) | 3 von 6 |
 | 57 | [W9R](profile/w9r.md) | Design Engineer - UX/UI for an AI-first product | 24 | voll | [Stelle](<https://apply.workable.com/j/424381F26D>) | 3 von 6 |
 
-<a href="profile/everlast.md"><picture><source media="(max-width: 700px)" srcset="grafiken/karte-everlast-schmal.png"><img src="grafiken/karte-everlast.png" width="100%" alt="Everlast Consulting GmbH, 100 von 100 Punkten. Entwicklung 20 von 20, Zukunft 20 von 20, Bewertungen 20 von 20, KI im Alltag 20 von 20, Remote 10 von 10, Ablauf 10 von 10. KI-Beratung mit über 3.500 Kunden, baut KI-Systeme für den Mittelstand. Bewerbung: Bewerbungsgespräch (15 Min.), Praxisaufgabe (1 bis 2 Stunden), finales Gespräch (45 Min.). Angebot im Schnitt nach 7 bis 14 Tagen."></picture></a>
+<a href="profile/everlast.md"><picture><source media="(max-width: 700px)" srcset="grafiken/karte-everlast-schmal.png"><img src="grafiken/karte-everlast.png" width="100%" alt="Everlast Consulting GmbH, 100 von 100 Punkten. Entwicklung 20 von 20, Zukunft 20 von 20, Bewertungen 20 von 20, KI im Alltag 20 von 20, Remote 10 von 10, Ablauf 10 von 10. KI-Beratung mit über 3.500 Kunden, baut KI-Systeme für den Mittelstand. Bewerbung: Kennenlern-Gespräch (15 Min.), je nach Rolle Praxisaufgabe (1 bis 2 Stunden), Karriere-Gespräch (45 Min.). Angebot im Schnitt nach 7 bis 14 Tagen."></picture></a>
 
 <details><summary><b>Plätze 2 bis 5 im Detail</b></summary>
 
@@ -211,6 +211,12 @@ Bewertungen sind die Gesamtnoten von kununu, sonst Glassdoor, gewertet ab 10 Bew
 
 </details>
 
+## Artikel
+
+- [Remote-Jobs als AI Engineer in Deutschland: Firmen im Vergleich](artikel/remote-ai-engineer-jobs-deutschland.md)
+- [Bewerbung als AI Engineer: So laufen die Bewerbungsprozesse ab](artikel/bewerbung-ai-engineer-ablauf.md)
+- [KI im Alltag: Wo Entwickler remote mit KI arbeiten](artikel/ki-im-alltag-entwickler.md)
+
 ## Mitmachen
 
 Die Liste ist ein erster Wurf und ein offenes Projekt. Sag, was fehlt, was falsch ist und was besser geht. Jeder Vorschlag wird geprüft, auf die Liste kommt nur, was sich belegen lässt.
@@ -223,6 +229,6 @@ Update mindestens einmal pro Woche am Wochenende. Was sich ändert, steht in den
 
 Stellendaten: [ats-scrapers](https://github.com/kalil0321/ats-scrapers) (CC0). Nicht jede Firma in Deutschland ist erfasst. Die Everlast-Stelle steht nicht im Datensatz und ist von Hand aufgenommen.
 
-Lizenz: eigene Daten und Texte unter [CC BY 4.0](LICENSE). Ausgenommen sind kununu-Zitate (Rechte bei den Verfassern) und die Schrift (OFL).
+Lizenz: eigene Daten und Texte unter [CC BY 4.0](LICENSE). Ausgenommen sind Noten und Zitate von kununu und Glassdoor (Rechte bei den Portalen und Verfassern) und die Schrift (OFL).
 
 [Änderungen](CHANGELOG.md) | [Impressum](https://kiberatung.de/impressum)

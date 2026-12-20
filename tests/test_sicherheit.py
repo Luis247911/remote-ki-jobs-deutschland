@@ -15,7 +15,7 @@ TRACKING = "_pc=3425495"
 # Nur diese zwei generierten Ausgaben für öffentliche Stellen und deren Quellenindex.
 ERLAUBT = [r"jobs\.json", r"llms\.txt", r"README\.md", r"CHANGELOG\.md", r"LICENSE", r"CONTRIBUTING\.md", r"_config\.yml", r"_includes/head-custom\.html", r"google[0-9a-f]{16}\.html", r"[0-9a-f]{32}\.txt",
            r"\.github/ISSUE_TEMPLATE/[a-z-]+\.yml", r"\.gitignore", r"daten/stellen\.json", r"firmen/[a-z0-9-]+\.json",
-           r"grafiken/[a-z0-9-]+\.png", r"profile/[a-z0-9-]+\.md", r"regeln/(filter|punkte)\.json",
+           r"grafiken/[a-z0-9-]+\.png", r"profile/[a-z0-9-]+\.md", r"artikel/[a-z0-9-]+\.md", r"skripte/artikel\.py", r"regeln/(filter|punkte)\.json",
            r"schrift/(OFL\.txt|[a-z0-9-]+\.woff2)", r"skripte/(bauen|grafiken|holen)\.py", r"skripte/stil\.css",
            r"tests/test_[a-z_]+\.py"]
 MAX_BYTES = 1_500_000
@@ -104,6 +104,12 @@ class Sicherheit(unittest.TestCase):
         self.assertIn("**Offenlegung:**", kopf)
         self.assertLess(r.find("**Offenlegung:**"), r.find("grafiken/anzeige.png"), "Offenlegung muss vor dem Everlast-Block stehen")
         self.assertIn("(https://kiberatung.de/impressum)", r)
+
+    def test_offenlegung_in_jedem_artikel(self):
+        for f in (W / "artikel").glob("*.md"):
+            t = f.read_text()
+            self.assertIn("**Offenlegung:**", t[: t.find("## ")], f.name)
+            self.assertIn("(https://kiberatung.de/impressum)", t, f.name)
 
     def test_kein_gehalt_auf_der_seite(self):
         funde = [p for p, t in texte() if (p.endswith(".md") or p in {"jobs.json", "llms.txt"}) and re.search(r"(?i)\b(gehalt|vergütung|brutto|€\s*/\s*(monat|jahr))", t)]

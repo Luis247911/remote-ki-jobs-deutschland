@@ -15,8 +15,8 @@
   },
   "zukunft": {
    "stufe": "profitabel",
-   "text": "Laut eigener Stellenanzeige (KI-Berater) profitabel und vollständig eigenfinanziert, FOCUS Wachstumschampion 2027 laut eigener Angabe, über 3.500 Kunden. Selbstauskunft",
-   "quelle": "https://bebee.com/de/jobs/ki-berater-neu-ulm-everlast-consulting-gmbh-neu-ulm--t7xk-1019368703",
+   "text": "Laut Everlast profitabel und vollständig eigenfinanziert (Angabe des Herausgebers Luis Hornburg, HR Manager, 20.12.2026). FOCUS Wachstumschampion 2027 und über 3.500 Kunden laut eigener Website. Selbstauskunft",
+   "quelle": "https://kiberatung.de",
    "datum": "2026-12-20"
   },
   "ki_arbeit": {
@@ -33,20 +33,20 @@
   },
   "ablauf": {
    "stufe": "Schritte_und_Dauer_beschrieben",
-   "text": "Bewerbungsgespräch (15 Min.), Praxisaufgabe (1 bis 2 Stunden), finales Gespräch (45 Min.). Angebot im Schnitt nach 7 bis 14 Tagen",
+   "text": "Kennenlern-Gespräch (15 Min.), je nach Rolle Praxisaufgabe (1 bis 2 Stunden), Karriere-Gespräch (45 Min.). Angebot im Schnitt nach 7 bis 14 Tagen",
    "quelle": "https://career.kiberatung.de/ki-manager-v2",
-   "datum": "2026-12-19",
+   "datum": "2026-12-20",
    "schritte": [
     [
-     "Bewerbungsgespräch",
+     "Kennenlern-Gespräch",
      "15 Min."
     ],
     [
-     "Praxisaufgabe",
+     "Praxisaufgabe (je nach Rolle)",
      "1 bis 2 Stunden"
     ],
     [
-     "Finales Gespräch",
+     "Karriere-Gespräch",
      "45 Min."
     ]
    ],

@@ -1,6 +1,6 @@
 # Remote-KI-Jobs Deutschland
 
-> Datenstand 2026-12-18. Luis Hornburg ist Recruiter bei der Everlast Consulting GmbH. Die Liste enthält Eigenwerbung.
+> Datenstand 2026-12-18. Luis Hornburg ist HR Manager bei der Everlast Consulting GmbH. Die Liste enthält Eigenwerbung.
 
 ## Quellen
 
@@ -71,3 +71,9 @@ Offenes Community-Projekt, Update jedes Wochenende. Lizenz CC BY 4.0, ausgenomme
 - [CROZ DACH](https://github.com/Luis247911/remote-ki-jobs-deutschland/blob/HEAD/profile/croz-dach.md)
 - [copperdot](https://github.com/Luis247911/remote-ki-jobs-deutschland/blob/HEAD/profile/bosch.md)
 - [W9R](https://github.com/Luis247911/remote-ki-jobs-deutschland/blob/HEAD/profile/w9r.md)
+
+## Artikel
+
+- [Remote-Jobs als AI Engineer in Deutschland: Firmen im Vergleich](https://github.com/Luis247911/remote-ki-jobs-deutschland/blob/HEAD/artikel/remote-ai-engineer-jobs-deutschland.md)
+- [Bewerbung als AI Engineer: So laufen die Bewerbungsprozesse ab](https://github.com/Luis247911/remote-ki-jobs-deutschland/blob/HEAD/artikel/bewerbung-ai-engineer-ablauf.md)
+- [KI im Alltag: Wo Entwickler remote mit KI arbeiten](https://github.com/Luis247911/remote-ki-jobs-deutschland/blob/HEAD/artikel/ki-im-alltag-entwickler.md)

@@ -4,6 +4,7 @@ import sys
 from html import escape
 from pathlib import Path
 
+import artikel
 import grafiken
 
 W = Path(__file__).resolve().parent.parent
@@ -56,7 +57,7 @@ def bild(name, alt, link=None, schmal=True, pfad=""):
 
 def quelle(a):
     """Everlast-Karriereseite ohne Link: Everlast-Links laufen nur über den Tracking-Link."""
-    return "Quelle: Everlast-Karriereseite KI-Manager" if "kiberatung.de" in a["quelle"] else f"[Quelle]({a['quelle']})"
+    return "Quelle: Everlast-Karriereseite (career.kiberatung.de/ki-manager-v2)" if "career.kiberatung.de" in a["quelle"] else "Quelle: Everlast-Website (kiberatung.de)" if "kiberatung.de" in a["quelle"] else f"[Quelle]({a['quelle']})"
 
 
 def angaben(p, regeln):
@@ -134,7 +135,7 @@ def katalog(liste, daten):
                        "stellen": [{"titel": s["titel"], "quelle": s["url"],
                                     "stand": daten["stand"]} for s in eigene]})
     return {"stand": daten["stand"],
-            "offenlegung": "Luis Hornburg ist Recruiter bei der Everlast Consulting GmbH. Die Liste enthält Eigenwerbung.",
+            "offenlegung": "Luis Hornburg ist HR Manager bei der Everlast Consulting GmbH. Die Liste enthält Eigenwerbung.",
             "wertung": "regeln/punkte.json", "firmen": firmen}
 
 
@@ -163,7 +164,8 @@ def wegweiser(k):
         f"- [Firma vorschlagen oder Fehler melden]({REPO}/issues/new/choose)", "",
         "Offenes Community-Projekt, Update jedes Wochenende. Lizenz CC BY 4.0, ausgenommen kununu-Zitate.", "",
         "## Firmenprofile mit Belegen", ""] +
-        [f"- [{f['firma']}]({REPO}/blob/HEAD/{f['profil']})" for f in k["firmen"] if f["profil"]] + [""])
+        [f"- [{f['firma']}]({REPO}/blob/HEAD/{f['profil']})" for f in k["firmen"] if f["profil"]] + ["",
+        "## Artikel", ""] + [f"- [{t}]({REPO}/blob/HEAD/artikel/{n})" for n, t in artikel.TITEL.items()] + [""])
 
 
 def seite(profile, daten, regeln):
@@ -177,7 +179,7 @@ def seite(profile, daten, regeln):
          "Offenes Community-Projekt: Update jedes Wochenende, Firmen und Verbesserungen schlägst du über Issues vor.", "",
          "[Alle Stellen mit Quellen (JSON)](jobs.json) | [Ranking](#ranking) | [So werten wir](#so-werten-wir) | [Mitmachen](#mitmachen)", ""]
     for p in (p for p in profile if p.get("anzeige")):
-        z += [f"**Offenlegung:** Herausgeber ist Luis Hornburg, Recruiter bei der {p['name']}. Die Liste wirbt auch für Stellen dort. Die Firma wird nach denselben Regeln gewertet wie alle anderen.", ""]
+        z += [f"**Offenlegung:** Herausgeber ist Luis Hornburg, HR Manager bei der {p['name']}. Die Liste wirbt auch für Stellen dort. Die Firma wird nach denselben Regeln gewertet wie alle anderen.", ""]
         n, summe = next((n, s) for n, s, _, q in liste if q is p)
         z += [bild("anzeige", f"Eigenwerbung des Herausgebers. Platz {n}{' (geteilt)' if sum(x[0] == n for x in liste) > 1 else ''} mit {summe} von 100 Punkten: {p['werbung']['titel']}, {p['werbung']['art']}. {p['werbung']['aufgabe']} " + " ".join(f"{h}: {t}" for h, t, _ in p["werbung"]["fakten"]) + " Zur Stelle.", p["link"]["url"]), "",
               f"[Zur Stelle und Bewerbung]({p['link']['url']}) (der Link zählt Bewerbungen dem Herausgeber zu)", ""]
@@ -216,7 +218,7 @@ def seite(profile, daten, regeln):
           f"- [Ranking verbessern]({REPO}/issues/new?template=ranking-verbessern.yml): Idee zu Kriterien, Punkten oder Darstellung", "",
           "Update mindestens einmal pro Woche am Wochenende. Was sich ändert, steht in den [Änderungen](CHANGELOG.md). Bitte keine persönlichen Daten in Issues. Mehr in [CONTRIBUTING.md](CONTRIBUTING.md).", ""]
     z += ["Stellendaten: [ats-scrapers](https://github.com/kalil0321/ats-scrapers) (CC0). Nicht jede Firma in Deutschland ist erfasst. Die Everlast-Stelle steht nicht im Datensatz und ist von Hand aufgenommen.", "",
-          "Lizenz: eigene Daten und Texte unter [CC BY 4.0](LICENSE). Ausgenommen sind kununu-Zitate (Rechte bei den Verfassern) und die Schrift (OFL).", "",
+          "Lizenz: eigene Daten und Texte unter [CC BY 4.0](LICENSE). Ausgenommen sind Noten und Zitate von kununu und Glassdoor (Rechte bei den Portalen und Verfassern) und die Schrift (OFL).", "",
           "[Änderungen](CHANGELOG.md) | [Impressum](https://kiberatung.de/impressum)", ""]
     return "\n".join(z)
 
@@ -241,8 +243,17 @@ def main():
         raise SystemExit("\n".join(fehler))
     k = katalog(rangliste(profile, regeln), daten)
     (W / "jobs.json").write_text(json.dumps(k, ensure_ascii=False, indent=2) + "\n")
+    texte = artikel.alle(rangliste(profile, regeln), daten, regeln)
+    liste = [f"- [{artikel.TITEL[n]}](artikel/{n})" for n in texte]
     (W / "llms.txt").write_text(wegweiser(k))
-    (W / "README.md").write_text(seite(profile, daten, regeln))
+    readme = seite(profile, daten, regeln)
+    (W / "README.md").write_text(readme.replace("## Mitmachen", "\n".join(["## Artikel", ""] + liste + ["", "## Mitmachen"]), 1))
+    ordner = W / "artikel"
+    ordner.mkdir(exist_ok=True)
+    for alt in ordner.glob("*.md"):
+        alt.unlink()
+    for n, t in texte.items():
+        (ordner / n).write_text(t)
     ziel = W / "profile"
     ziel.mkdir(exist_ok=True)
     for alt in ziel.glob("*.md"):
