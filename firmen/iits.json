@@ -1,0 +1,41 @@
+{
+  "name": "iits-consulting",
+  "datenname": "iits.jobs.personio.com",
+  "kurz": "Softwarehaus für individuelle Kundenlösungen, remote-first, über 160 Beschäftigte.",
+  "kriterien": {
+    "entwicklung": {
+      "stufe": "Budget_oder_Karrierepfad",
+      "text": "Freie Bildungstage und individuelle Fortbildungen, ohne Angaben zum Budget",
+      "quelle": "https://iits.jobs.personio.com/job/2887884",
+      "datum": "2026-12-19"
+    },
+    "zukunft": {
+      "stufe": "Investoren_oder_Umsatz_belegt",
+      "text": "Seit 2023 nach eigenen Angaben über 10 Millionen Euro Jahresumsatz",
+      "quelle": "https://iits-consulting.de/en/about-us",
+      "datum": "2026-12-19"
+    },
+    "ki_arbeit": {
+      "stufe": "tägliches_Werkzeug",
+      "text": "Agentic Coding mit Claude Code ist fester Bestandteil der Entwicklung",
+      "quelle": "https://iits.jobs.personio.com/job/2887884",
+      "datum": "2026-12-19"
+    },
+    "remote": {
+      "stufe": "voll",
+      "text": "100 % remote aus ganz Deutschland",
+      "quelle": "https://iits.jobs.personio.com/job/2887884",
+      "datum": "2026-12-19"
+    },
+    "ablauf": null
+  },
+  "passt_fuer": "Erfahrene Full-Stack-Entwickler für C# und React, die gern direkt mit Kunden arbeiten",
+  "passt_nicht_fuer": "Leute mit weniger als C1 in Deutsch oder ohne Lust auf Kundenkontakt",
+  "stimmen": {
+    "portal": "kununu",
+    "note": 4.7,
+    "anzahl": 63,
+    "quelle": "https://www.kununu.com/de/iits-consulting",
+    "datum": "2026-12-19"
+  }
+}

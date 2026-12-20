@@ -1,0 +1,63 @@
+{
+  "name": "ESQlabs",
+  "datenname": "ESQlabs GmbH",
+  "kurz": "Forschungsdienstleister aus Saterland mit Software für Modellrechnungen in der Arzneimittelentwicklung.",
+  "kriterien": {
+    "entwicklung": {
+      "stufe": "allgemein_zugesagt",
+      "text": "Karriereperspektive zugesagt, ohne Angaben zu Budget, Lernzeit oder Karrierestufen",
+      "quelle": "https://careers.esqlabs.com/jobs/8539917-principal-platform-engineer-devops-and-deployment-regulated-ai-software",
+      "datum": "2026-12-19"
+    },
+    "zukunft": {
+      "stufe": "allgemein_beschrieben",
+      "text": "Nennt Sponsoren für die offene Software und Forschungsförderung, ohne Namen oder Zahlen",
+      "quelle": "https://careers.esqlabs.com/jobs/8539917-principal-platform-engineer-devops-and-deployment-regulated-ai-software",
+      "datum": "2026-12-19"
+    },
+    "ki_arbeit": {
+      "stufe": "Kern_der_Stelle",
+      "text": "Rechenkern und Betrieb einer Plattform bauen, auf der KI-Agenten regulierte Analysen aufsetzen",
+      "quelle": "https://careers.esqlabs.com/jobs/8539917-principal-platform-engineer-devops-and-deployment-regulated-ai-software",
+      "datum": "2026-12-19"
+    },
+    "remote": {
+      "stufe": "voll",
+      "text": "100 % Homeoffice in der EU oder Großbritannien, dazu regelmäßige Treffen vor Ort",
+      "quelle": "https://careers.esqlabs.com/jobs/8539917-principal-platform-engineer-devops-and-deployment-regulated-ai-software",
+      "datum": "2026-12-19"
+    },
+    "ablauf": {
+      "stufe": "Schritte_beschrieben",
+      "text": "Bewerbung, Kennenlerngespräch, Teaminterview, je nach Rolle Aufgabe, Gespräch mit dem CEO, Entscheidung",
+      "quelle": "https://careers.esqlabs.com/pages/process",
+      "datum": "2026-12-19",
+      "schritte": [
+        [
+          "Bewerbung",
+          ""
+        ],
+        [
+          "Kennenlernen",
+          ""
+        ],
+        [
+          "Teaminterview",
+          ""
+        ],
+        [
+          "Aufgabe",
+          "je nach Rolle"
+        ],
+        [
+          "CEO-Gespräch",
+          ""
+        ]
+      ],
+      "dauer": ""
+    }
+  },
+  "passt_fuer": "Erfahrene Plattform-Entwickler, die reproduzierbare und prüfbare Systeme verantworten wollen",
+  "passt_nicht_fuer": "Leute ohne Arbeitserlaubnis für die EU oder ohne Interesse an regulierter Software",
+  "stimmen": null
+}

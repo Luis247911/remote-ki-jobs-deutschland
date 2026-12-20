@@ -1,0 +1,35 @@
+{
+  "name": "Wonderful",
+  "kurz": "Plattform für KI-Agenten in Unternehmen mit Sitz in Amsterdam, in über 30 Ländern.",
+  "kriterien": {
+    "entwicklung": null,
+    "zukunft": {
+      "stufe": "Investoren_oder_Umsatz_belegt",
+      "text": "150 Mio. $ Series B im März 2026, angeführt von Insight Partners",
+      "quelle": "https://www.insightpartners.com/ideas/wonderful-raises-150m-series-b-to-accelerate-enterprise-ai-adoption-in-30-markets/",
+      "datum": "2026-12-19"
+    },
+    "ki_arbeit": {
+      "stufe": "Kern_der_Stelle",
+      "text": "KI-Agenten in Kundenprojekten bauen und anderen das Bauen beibringen",
+      "quelle": "https://jobs.ashbyhq.com/wonderful/4dc8b7d5-ac58-4ae1-bcf5-cf29b619f062",
+      "datum": "2026-12-19"
+    },
+    "remote": {
+      "stufe": "mit_vielen_Reisen_oder_Präsenztagen",
+      "text": "Mischung aus Homeoffice und Reisen zu Kunden",
+      "quelle": "https://jobs.ashbyhq.com/wonderful/4dc8b7d5-ac58-4ae1-bcf5-cf29b619f062",
+      "datum": "2026-12-19"
+    },
+    "ablauf": null
+  },
+  "passt_fuer": "Erfahrene Trainer mit solider KI-Entwicklungspraxis, fließend in Deutsch und Englisch",
+  "passt_nicht_fuer": "Leute, die vor allem selbst entwickeln und wenig schulen oder reisen wollen",
+  "stimmen": {
+    "portal": "Glassdoor",
+    "note": 4.3,
+    "anzahl": 54,
+    "quelle": "https://www.glassdoor.com/Reviews/Wonderful-Reviews-E10999007.htm",
+    "datum": "2026-12-19"
+  }
+}

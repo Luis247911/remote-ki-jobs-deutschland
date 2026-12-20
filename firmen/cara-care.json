@@ -1,0 +1,35 @@
+{
+  "name": "Cara Care",
+  "kurz": "Digitale Therapien für Verdauungsbeschwerden per App, seit 2025 Teil des Bayer-Konzerns.",
+  "kriterien": {
+    "entwicklung": null,
+    "zukunft": {
+      "stufe": "Investoren_oder_Umsatz_belegt",
+      "text": "Gehört seit 2025 zum Bayer-Konzern",
+      "quelle": "https://cara.care/about",
+      "datum": "2026-12-19"
+    },
+    "ki_arbeit": {
+      "stufe": "tägliches_Werkzeug",
+      "text": "KI-Coding-Agenten für Funktionen, Umbauten und Tests nutzen und über MCP an Werkzeuge anbinden",
+      "quelle": "https://apply.workable.com/cara-care/j/70CD56C23B",
+      "datum": "2026-12-19"
+    },
+    "remote": {
+      "stufe": "voll",
+      "text": "Remote-first mit verteiltem Team, Wohnsitz in Deutschland nötig, Büro in Berlin freiwillig",
+      "quelle": "https://apply.workable.com/cara-care/j/70CD56C23B",
+      "datum": "2026-12-19"
+    },
+    "ablauf": null
+  },
+  "passt_fuer": "Erfahrene Backend-Entwickler, die auch in React Native arbeiten und Coding-Agenten sicher einsetzen",
+  "passt_nicht_fuer": "Leute ohne Wohnsitz in Deutschland oder ohne Lust auf regulierte Medizinsoftware",
+  "stimmen": {
+    "portal": "kununu",
+    "note": 4.6,
+    "anzahl": 5,
+    "quelle": "https://www.kununu.com/de/cara-care",
+    "datum": "2026-12-19"
+  }
+}

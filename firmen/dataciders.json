@@ -1,0 +1,65 @@
+{
+ "name": "Dataciders",
+ "datenname": "Dataciders SE",
+ "kurz": "Beratungsgruppe für Daten und KI aus Dortmund mit rund 1.000 Beschäftigten.",
+ "kriterien": {
+  "entwicklung": {
+   "stufe": "allgemein_zugesagt",
+   "text": "Verschiedene Karrierewege und Weiterbildung in der eigenen Academy zugesagt, ohne Budget",
+   "quelle": "https://dataciders.jobs.personio.com/job/2807909",
+   "datum": "2026-12-19"
+  },
+  "zukunft": {
+   "stufe": "Investoren_oder_Umsatz_belegt",
+   "text": "Nennt über 100 Mio. € Umsatz und rund 1.000 Beschäftigte",
+   "quelle": "https://dataciders.com/ueber-uns/",
+   "datum": "2026-12-19"
+  },
+  "ki_arbeit": {
+   "stufe": "Kern_der_Stelle",
+   "text": "KI-Lösungen auf der SAP-Plattform für Kunden entwerfen und umsetzen",
+   "quelle": "https://dataciders.jobs.personio.com/job/2807909",
+   "datum": "2026-12-19"
+  },
+  "remote": {
+   "stufe": "voll",
+   "text": "Arbeitsort ist laut Anzeige remote, Arbeit eng mit Kunden",
+   "quelle": "https://dataciders.jobs.personio.com/job/2807909",
+   "datum": "2026-12-19"
+  },
+  "ablauf": {
+   "stufe": "Schritte_beschrieben",
+   "text": "Bewerbung, Kennenlernen per Telefon oder Teams, Fachgespräch, Vertragsangebot",
+   "quelle": "https://dataciders.com/karrierehub/",
+   "datum": "2026-12-19",
+   "schritte": [
+    [
+     "Bewerbung",
+     "Online-Portal"
+    ],
+    [
+     "Kennenlernen",
+     "Telefon oder Teams"
+    ],
+    [
+     "Fachgespräch",
+     ""
+    ],
+    [
+     "Vertragsangebot",
+     ""
+    ]
+   ],
+   "dauer": ""
+  }
+ },
+ "passt_fuer": "Erfahrene SAP-Architekten, die ein Team führen und KI-Lösungen zum Kunden bringen wollen",
+ "passt_nicht_fuer": "Leute ohne SAP-Erfahrung oder ohne Freude an Kundenprojekten",
+ "stimmen": {
+  "portal": "kununu",
+  "note": 4.1,
+  "anzahl": 384,
+  "quelle": "https://www.kununu.com/de/dataciders",
+  "datum": "2026-12-19"
+ }
+}

@@ -1,0 +1,68 @@
+{
+  "name": "Tieto",
+  "kurz": "Börsennotierter IT-Konzern aus Finnland, rund 13.000 Beschäftigte.",
+  "kriterien": {
+    "entwicklung": {
+      "stufe": "allgemein_zugesagt",
+      "text": "Allgemein zugesagte berufliche Weiterentwicklung",
+      "quelle": "https://jobs.smartrecruiters.com/Tieto2/744000147636599",
+      "datum": "2026-12-19"
+    },
+    "zukunft": {
+      "stufe": "profitabel",
+      "text": "2025 rund 1,85 Milliarden Euro Umsatz bei 13,8 Prozent bereinigter operativer Marge",
+      "quelle": "https://www.inderes.fi/releases/tietos-interim-report-42025-strong-profitability-execution-of-new-strategic-priorities-progressing",
+      "datum": "2026-12-19"
+    },
+    "ki_arbeit": {
+      "stufe": "Kern_der_Stelle",
+      "text": "KI-Agenten und Abläufe für Kunden entwerfen, bauen und betreiben",
+      "quelle": "https://jobs.smartrecruiters.com/Tieto2/744000147636599",
+      "datum": "2026-12-19"
+    },
+    "remote": {
+      "stufe": "voll",
+      "text": "Remote in Deutschland ausgeschrieben, dazu ein flexibles Hybridmodell",
+      "quelle": "https://jobs.smartrecruiters.com/Tieto2/744000147636599",
+      "datum": "2026-12-19"
+    },
+    "ablauf": {
+      "stufe": "Schritte_beschrieben",
+      "text": "Bewerbung, Kennenlernen, Denkweise zeigen, Hintergrundprüfung, Angebot",
+      "quelle": "https://careers.tieto.com/our-hiring-process",
+      "datum": "2026-12-19",
+      "schritte": [
+        [
+          "Bewerbung",
+          ""
+        ],
+        [
+          "Kennenlernen",
+          ""
+        ],
+        [
+          "Denkweise zeigen",
+          ""
+        ],
+        [
+          "Prüfung",
+          "Hintergrund"
+        ],
+        [
+          "Angebot",
+          ""
+        ]
+      ],
+      "dauer": ""
+    }
+  },
+  "passt_fuer": "KI-Entwickler mit Python, Cloud-Erfahrung sowie Deutsch und Englisch für Beratungsprojekte",
+  "passt_nicht_fuer": "Leute, die keine Kundenberatung oder Schulungen machen wollen",
+  "stimmen": {
+    "portal": "Glassdoor",
+    "note": 3.8,
+    "anzahl": 4552,
+    "quelle": "https://www.glassdoor.com/Reviews/Tieto-Reviews-E315536.htm",
+    "datum": "2026-12-19"
+  }
+}

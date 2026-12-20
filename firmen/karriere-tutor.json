@@ -1,0 +1,41 @@
+{
+  "name": "karriere tutor",
+  "datenname": "Karriere Tutor GmbH",
+  "kurz": "Anbieter geförderter Online-Weiterbildungen seit 2015, rund 150 Beschäftigte.",
+  "kriterien": {
+    "entwicklung": {
+      "stufe": "allgemein_zugesagt",
+      "text": "Interne Lernformate und individuelle Förderung, kein Betrag genannt",
+      "quelle": "https://www.karrieretutor.de/ueber-uns/karriere/",
+      "datum": "2026-12-19"
+    },
+    "zukunft": {
+      "stufe": "Investoren_oder_Umsatz_belegt",
+      "text": "Seit 2022 ist der Investor Trill Impact beteiligt",
+      "quelle": "https://www.trillimpact.com/portfolio-companies/karriere-tutor",
+      "datum": "2026-12-19"
+    },
+    "ki_arbeit": {
+      "stufe": "Kern_der_Stelle_und_tägliches_Werkzeug",
+      "text": "KI-Tutoren mit Retrieval und Gemini bauen, täglich mit Coding-Agenten arbeiten",
+      "quelle": "https://karrieretutor-de.jobs.personio.com/job/2921576",
+      "datum": "2026-12-19"
+    },
+    "remote": {
+      "stufe": "voll",
+      "text": "100 % remote in Deutschland, bis zu 6 Wochen im Jahr aus dem EU-Ausland",
+      "quelle": "https://karrieretutor-de.jobs.personio.com/job/2921576",
+      "datum": "2026-12-19"
+    },
+    "ablauf": null
+  },
+  "passt_fuer": "ML-Entwickler mit LLM-Praxis und Erfahrung in Planungsoptimierung, sehr gutes Deutsch",
+  "passt_nicht_fuer": "Leute ohne produktive LLM-Anwendung oder ohne Erfahrung mit Optimierungsmodellen",
+  "stimmen": {
+    "portal": "kununu",
+    "note": 3.5,
+    "anzahl": 145,
+    "quelle": "https://www.kununu.com/de/karriere-tutor",
+    "datum": "2026-12-19"
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "name": "smartclip",
+  "datenname": "smartclip Europe GmbH",
+  "kurz": "Werbetechnik-Firma der RTL Group für TV und Online, über 120 Beschäftigte.",
+  "kriterien": {
+    "entwicklung": {
+      "stufe": "allgemein_zugesagt",
+      "text": "Expertenrunden, Hackathons, Online-Kurse und Coaching, ohne Angaben zu Budget oder festen Lerntagen",
+      "quelle": "https://smartclip.tv/jobs/",
+      "datum": "2026-12-19"
+    },
+    "zukunft": {
+      "stufe": "Investoren_oder_Umsatz_belegt",
+      "text": "Gehört zur RTL Group",
+      "quelle": "https://smartclip.tv/",
+      "datum": "2026-12-19"
+    },
+    "ki_arbeit": {
+      "stufe": "Kern_der_Stelle_und_tägliches_Werkzeug",
+      "text": "Oberflächen für KI-Agenten bauen und mit Coding-Agenten entwickeln",
+      "quelle": "https://careers.smartclip.tv/jobs/8872136-ai-first-frontend-engineer-w-m-d",
+      "datum": "2026-12-19"
+    },
+    "remote": {
+      "stufe": "voll",
+      "text": "Überwiegend remote, gelegentliche abgestimmte Treffen im Büro in Berlin",
+      "quelle": "https://careers.smartclip.tv/jobs/8872136-ai-first-frontend-engineer-w-m-d",
+      "datum": "2026-12-19"
+    },
+    "ablauf": {
+      "stufe": "Schritte_beschrieben",
+      "text": "Kontakt, Prüfung mit möglichem Erstgespräch, Interview remote, Abschlussgespräch vor Ort mit Aufgabe, Entscheidung",
+      "quelle": "https://smartclip.tv/jobs/",
+      "datum": "2026-12-19",
+      "schritte": [
+        [
+          "Kontakt",
+          ""
+        ],
+        [
+          "Prüfung",
+          "ggf. Erstgespräch"
+        ],
+        [
+          "Interview",
+          "remote"
+        ],
+        [
+          "Finale mit Aufgabe",
+          "vor Ort"
+        ],
+        [
+          "Entscheidung",
+          ""
+        ]
+      ],
+      "dauer": ""
+    }
+  },
+  "passt_fuer": "Erfahrene React-Entwickler mit eigenem Arbeitsablauf rund um Coding-Agenten",
+  "passt_nicht_fuer": "Leute am Berufseinstieg oder ohne Praxis mit Coding-Agenten",
+  "stimmen": {
+    "portal": "kununu",
+    "note": 4.3,
+    "anzahl": 56,
+    "quelle": "https://www.kununu.com/de/smartclip-holding",
+    "datum": "2026-12-19"
+  }
+}

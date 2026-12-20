@@ -1,0 +1,54 @@
+{
+ "name": "MAIA",
+ "kurz": "KI-Plattform für Unternehmenswissen und Agenten, entwickelt seit 2021 in Leipzig.",
+ "kriterien": {
+  "entwicklung": {
+   "stufe": "allgemein_zugesagt",
+   "text": "Unterstützung bei Weiterbildungen, auch zu Führung, kein Betrag genannt",
+   "quelle": "https://join.com/companies/prodlane/jobs/17035839-lead-ai-engineer-m-w-d-remote",
+   "datum": "2026-12-19"
+  },
+  "zukunft": {
+   "stufe": "Investoren_oder_Umsatz_belegt",
+   "text": "Finanzierungsrunde 2026, Industriekunden seit Jahren",
+   "quelle": "https://join.com/companies/prodlane/jobs/17035839-lead-ai-engineer-m-w-d-remote",
+   "datum": "2026-12-19"
+  },
+  "ki_arbeit": {
+   "stufe": "Kern_der_Stelle_und_tägliches_Werkzeug",
+   "text": "Agenten- und RAG-Systeme bauen, mit aktuellen Modellen und Coding-Agenten",
+   "quelle": "https://join.com/companies/prodlane/jobs/17035839-lead-ai-engineer-m-w-d-remote",
+   "datum": "2026-12-19"
+  },
+  "remote": {
+   "stufe": "voll",
+   "text": "Remote in ganz Deutschland, zwei Teamtreffen im Jahr und einzelne Teamtage in Leipzig",
+   "quelle": "https://join.com/companies/prodlane/jobs/17035839-lead-ai-engineer-m-w-d-remote",
+   "datum": "2026-12-19"
+  },
+  "ablauf": {
+   "stufe": "Schritte_und_Dauer_beschrieben",
+   "text": "Kennenlernen (30 Min.), Interview zu Technik und Führung (90 Min.), Abschlussgespräch. Entscheidung nach rund 3 Wochen",
+   "quelle": "https://join.com/companies/prodlane/jobs/17035839-lead-ai-engineer-m-w-d-remote",
+   "datum": "2026-12-19",
+   "schritte": [
+    [
+     "Kennenlernen",
+     "30 Min."
+    ],
+    [
+     "Interview",
+     "Technik und Führung, 90 Min."
+    ],
+    [
+     "Abschluss",
+     ""
+    ]
+   ],
+   "dauer": "rund 3 Wochen"
+  }
+ },
+ "passt_fuer": "AI Engineers, die ein Team fachlich führen und weiter selbst entwickeln",
+ "passt_nicht_fuer": "Leute ohne Erfahrung als technische Leitung",
+ "stimmen": null
+}

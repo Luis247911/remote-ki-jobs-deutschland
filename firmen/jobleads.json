@@ -1,0 +1,40 @@
+{
+  "name": "JobLeads",
+  "kurz": "Jobplattform, die Bewerbern in über 40 Ländern passende Stellen vorschlägt.",
+  "kriterien": {
+    "entwicklung": {
+      "stufe": "allgemein_zugesagt",
+      "text": "Zugesagt: Kollegen helfen, in der Rolle zu wachsen",
+      "quelle": "https://jobleads.jobs.personio.com/job/2730769",
+      "datum": "2026-12-19"
+    },
+    "zukunft": {
+      "stufe": "allgemein_beschrieben",
+      "text": "Nach eigenen Angaben Millionen Nutzer in über 40 Ländern",
+      "quelle": "https://jobleads.jobs.personio.com/job/2730769",
+      "datum": "2026-12-19"
+    },
+    "ki_arbeit": {
+      "stufe": "Kern_der_Stelle_und_tägliches_Werkzeug",
+      "text": "Suche und Matching mit LLMs bauen, Claude Code und weitere KI-Werkzeuge nutzen",
+      "quelle": "https://jobleads.jobs.personio.com/job/2730769",
+      "datum": "2026-12-19"
+    },
+    "remote": {
+      "stufe": "voll",
+      "text": "Vollständig remote innerhalb Deutschlands",
+      "quelle": "https://jobleads.jobs.personio.com/job/2730769",
+      "datum": "2026-12-19"
+    },
+    "ablauf": null
+  },
+  "passt_fuer": "ML-Entwickler mit Informatik- oder KI-Studium, die Suche wissenschaftlich messen und verbessern wollen",
+  "passt_nicht_fuer": "Quereinsteiger ohne einschlägiges Studium oder Erfahrung mit ML-Systemen",
+  "stimmen": {
+    "portal": "kununu",
+    "note": 4.6,
+    "anzahl": 59,
+    "quelle": "https://www.kununu.com/de/jobleads",
+    "datum": "2026-12-19"
+  }
+}

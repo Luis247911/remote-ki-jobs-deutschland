@@ -1,0 +1,34 @@
+{
+  "name": "Truvio",
+  "kurz": "Software für Finanz- und Geschäftsprozesse in Microsoft Dynamics 365, rund 450 Beschäftigte.",
+  "kriterien": {
+    "entwicklung": {
+      "stufe": "Budget_oder_Karrierepfad",
+      "text": "Lernbudget wird ausdrücklich genannt, ohne Betrag",
+      "quelle": "https://truvio.teamtailor.com/jobs/8660152-ai-engineer",
+      "datum": "2026-12-19"
+    },
+    "zukunft": {
+      "stufe": "Investoren_oder_Umsatz_belegt",
+      "text": "Der Investor Insight Partners führt Truvio im Portfolio",
+      "quelle": "https://www.insightpartners.com/portfolio/truvio/",
+      "datum": "2026-12-19"
+    },
+    "ki_arbeit": {
+      "stufe": "Kern_der_Stelle_und_tägliches_Werkzeug",
+      "text": "KI-Agenten für Finanzabläufe bauen, mit KI-Coding-Assistenten",
+      "quelle": "https://truvio.teamtailor.com/jobs/8660152-ai-engineer",
+      "datum": "2026-12-19"
+    },
+    "remote": {
+      "stufe": "voll",
+      "text": "Remote zuerst in Europa, mit regelmäßiger Zeit an den Standorten",
+      "quelle": "https://truvio.teamtailor.com/jobs/8660152-ai-engineer",
+      "datum": "2026-12-19"
+    },
+    "ablauf": null
+  },
+  "passt_fuer": "Entwickler mit mehreren Jahren Praxis und ausgelieferten LLM-Funktionen",
+  "passt_nicht_fuer": "Leute ohne LLM-Erfahrung im Produktivbetrieb",
+  "stimmen": null
+}

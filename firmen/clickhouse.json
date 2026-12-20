@@ -1,0 +1,63 @@
+{
+  "name": "ClickHouse",
+  "kurz": "Anbieter einer Datenbank für Echtzeitanalysen, über 3.000 Kunden, Beschäftigte in mehr als 25 Ländern.",
+  "kriterien": {
+    "entwicklung": null,
+    "zukunft": {
+      "stufe": "Investoren_oder_Umsatz_belegt",
+      "text": "Finanzierungsrunde Series D über 400 Millionen Dollar",
+      "quelle": "https://jobs.ashbyhq.com/clickhouse/fe8430ad-2150-4838-ae36-535aa659b389",
+      "datum": "2026-12-19"
+    },
+    "ki_arbeit": {
+      "stufe": "Kern_der_Stelle",
+      "text": "KI-Funktionen, Agentenprodukte und Anbindungen an das KI-Ökosystem entwickeln",
+      "quelle": "https://jobs.ashbyhq.com/clickhouse/fe8430ad-2150-4838-ae36-535aa659b389",
+      "datum": "2026-12-19"
+    },
+    "remote": {
+      "stufe": "voll",
+      "text": "Global verteilte Firma, remote-freundlich; die Stellen sind für Deutschland als Remote ausgeschrieben",
+      "quelle": "https://jobs.ashbyhq.com/clickhouse/fe8430ad-2150-4838-ae36-535aa659b389",
+      "datum": "2026-12-19"
+    },
+    "ablauf": {
+      "stufe": "Schritte_beschrieben",
+      "text": "Bewerbung, Recruiter, Führungskraft, Team, Leitung, Angebot mit Referenzprüfung",
+      "quelle": "https://clickhouse.com/company/careers",
+      "datum": "2026-12-19",
+      "schritte": [
+        [
+          "Recruiter",
+          "Kennenlernen"
+        ],
+        [
+          "Führungskraft",
+          "Rolle und Erfahrung"
+        ],
+        [
+          "Teamgespräch",
+          "Projekte und Können"
+        ],
+        [
+          "Leitung",
+          "Ziele des Teams"
+        ],
+        [
+          "Angebot",
+          "mit Referenzprüfung"
+        ]
+      ],
+      "dauer": ""
+    }
+  },
+  "passt_fuer": "Erfahrene Software- und ML-Entwickler mit Produktionserfahrung in Python und gutem Englisch",
+  "passt_nicht_fuer": "Berufseinsteiger ohne Erfahrung mit KI-Systemen im Produktivbetrieb",
+  "stimmen": {
+    "portal": "Glassdoor",
+    "note": 3.9,
+    "anzahl": 31,
+    "quelle": "https://www.glassdoor.com/Reviews/ClickHouse-Reviews-E6022924.htm",
+    "datum": "2026-12-19"
+  }
+}

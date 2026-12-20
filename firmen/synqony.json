@@ -1,0 +1,61 @@
+{
+  "name": "SYNQONY",
+  "datenname": "SYNQONY GmbH",
+  "kurz": "Softwaregruppe für Abfall- und Umweltmanagement aus Erftstadt, über 130 Mitarbeitende.",
+  "kriterien": {
+    "entwicklung": {
+      "stufe": "allgemein_zugesagt",
+      "text": "Individuelle Weiterbildung zugesagt, ohne Budget",
+      "quelle": "https://synqony-gmbh.jobs.personio.com/job/2884585",
+      "datum": "2026-12-19"
+    },
+    "zukunft": {
+      "stufe": "Investoren_oder_Umsatz_belegt",
+      "text": "Der Investor LEA Partners hat 2023 die Mehrheit an S&F übernommen, das heute zur Gruppe gehört",
+      "quelle": "https://www.ebnerstolz.de/de/unser-angebot/leistungen/consulting/transaction-advisory-services/dealmeldungen/technologie-media-und-telekommunikation/ebner-stolz-begleitet-lea-partners-beim-erwerb-der-s-f-14458.html",
+      "datum": "2026-12-19"
+    },
+    "ki_arbeit": {
+      "stufe": "Kern_der_Stelle_und_tägliches_Werkzeug",
+      "text": "KI-Anwendungen und Voicebot bauen, produktive Arbeit mit Coding-Assistenten verlangt",
+      "quelle": "https://synqony-gmbh.jobs.personio.com/job/2884585",
+      "datum": "2026-12-19"
+    },
+    "remote": {
+      "stufe": "voll",
+      "text": "Komplett remote mit flexiblen Arbeitszeiten",
+      "quelle": "https://synqony-gmbh.jobs.personio.com/job/2884585",
+      "datum": "2026-12-19"
+    },
+    "ablauf": {
+      "stufe": "Schritte_beschrieben",
+      "text": "Bewerbung, Telefoninterview, Bewerbungsgespräch, Angebot, Onboarding",
+      "quelle": "https://karriere.synqony.com/",
+      "datum": "2026-12-19",
+      "schritte": [
+        [
+          "Telefoninterview",
+          ""
+        ],
+        [
+          "Gespräch",
+          ""
+        ],
+        [
+          "Angebot",
+          ""
+        ]
+      ],
+      "dauer": ""
+    }
+  },
+  "passt_fuer": "Python-Entwickler mit mindestens 3 Jahren Praxis und Erfahrung mit Sprachmodellen",
+  "passt_nicht_fuer": "Berufsanfänger und Leute ohne sehr gute Deutschkenntnisse",
+  "stimmen": {
+    "portal": "kununu",
+    "note": 4.1,
+    "anzahl": 72,
+    "quelle": "https://www.kununu.com/de/synqony",
+    "datum": "2026-12-19"
+  }
+}

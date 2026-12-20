@@ -1,0 +1,41 @@
+{
+  "name": "MUUUH!",
+  "datenname": "MUUUH! GmbH",
+  "kurz": "Agentur aus Osnabrück für Kundenservice und Conversational AI, über 350 Mitarbeitende.",
+  "kriterien": {
+    "entwicklung": {
+      "stufe": "Budget_oder_Karrierepfad",
+      "text": "Individuelle Schulungs- und Entwicklungsbudgets für Konferenzen und Kurse",
+      "quelle": "https://muuuh-gmbh.jobs.personio.com/job/2693795",
+      "datum": "2026-12-19"
+    },
+    "zukunft": {
+      "stufe": "allgemein_beschrieben",
+      "text": "Gegründet 2016, nach eigenen Angaben über 500 Kunden",
+      "quelle": "https://www.muuuh.de/de/markdown",
+      "datum": "2026-12-19"
+    },
+    "ki_arbeit": {
+      "stufe": "Kern_der_Stelle",
+      "text": "Sprach- und Chatbots für Kunden entwickeln, auch mit LLM-Agenten",
+      "quelle": "https://muuuh-gmbh.jobs.personio.com/job/2693795",
+      "datum": "2026-12-19"
+    },
+    "remote": {
+      "stufe": "voll",
+      "text": "Fully Remote möglich, etwa einmal im Monat 1 bis 2 Tage in Osnabrück oder Berlin",
+      "quelle": "https://muuuh-gmbh.jobs.personio.com/job/2693795",
+      "datum": "2026-12-19"
+    },
+    "ablauf": null
+  },
+  "passt_fuer": "Erfahrene Projektleiter oder Product Owner aus dem Bereich Conversational AI, Deutsch und Englisch sicher",
+  "passt_nicht_fuer": "Leute, die vor allem programmieren wollen, oder mit wenig Projekterfahrung",
+  "stimmen": {
+    "portal": "kununu",
+    "note": 4.1,
+    "anzahl": 124,
+    "quelle": "https://www.kununu.com/de/muuuh-group1",
+    "datum": "2026-12-19"
+  }
+}

@@ -1,0 +1,51 @@
+{
+ "name": "CROZ DACH",
+ "kurz": "Beratung, die Geschäft und Softwareentwicklung verbindet, Schwesterteam in Zagreb.",
+ "datenname": "CROZ DACH GmbH",
+ "kriterien": {
+  "entwicklung": null,
+  "zukunft": null,
+  "ki_arbeit": {
+   "stufe": "Kern_der_Stelle",
+   "text": "KI-Systeme mit Agenten beim Kunden einführen und verantworten",
+   "quelle": "https://crozdach.jobs.personio.com/job/2725536",
+   "datum": "2026-12-19"
+  },
+  "remote": {
+   "stufe": "mit_vielen_Reisen_oder_Präsenztagen",
+   "text": "Remote-first, je nach Projekt aber 60 bis 100 Reisetage im Jahr",
+   "quelle": "https://crozdach.jobs.personio.com/job/2725536",
+   "datum": "2026-12-19"
+  },
+  "ablauf": {
+   "stufe": "Schritte_beschrieben",
+   "text": "Erstgespräch, gemeinsame Fallstudie mit Rollenspiel, Treffen mit dem Team und Kollegen in Zagreb",
+   "quelle": "https://crozdach.jobs.personio.com/job/2725536",
+   "datum": "2026-12-19",
+   "schritte": [
+    [
+     "Erstgespräch",
+     ""
+    ],
+    [
+     "Fallstudie",
+     "gemeinsam, mit Rollenspiel"
+    ],
+    [
+     "Team",
+     "und Kollegen in Zagreb"
+    ]
+   ],
+   "dauer": ""
+  }
+ },
+ "passt_fuer": "Entwickler mit Freude am Kundenkontakt, Deutsch und Englisch ab C1",
+ "passt_nicht_fuer": "Leute, die nicht reisen oder keine Sicherheitsüberprüfung wollen",
+ "stimmen": {
+  "portal": "kununu",
+  "note": 5.0,
+  "anzahl": 4,
+  "quelle": "https://www.kununu.com/de/croz-dach",
+  "datum": "2026-12-19"
+ }
+}

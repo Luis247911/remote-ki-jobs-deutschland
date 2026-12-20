@@ -1,0 +1,58 @@
+{
+ "name": "BoWatt",
+ "kurz": "Junges Startup, baut Agenten für die Produktentwicklung in der Industrie.",
+ "datenname": "BoWatt GmbH",
+ "kriterien": {
+  "entwicklung": null,
+  "zukunft": {
+   "stufe": "Investoren_oder_Umsatz_belegt",
+   "text": "Über 500.000 € wiederkehrender Jahresumsatz vor der ersten Finanzierung, danach Investoren wie Prequel Ventures",
+   "quelle": "https://jobs.ashbyhq.com/bowatt/e6a64c99-477b-40a7-bd84-1f0c5cde942b",
+   "datum": "2026-12-19"
+  },
+  "ki_arbeit": {
+   "stufe": "Kern_der_Stelle",
+   "text": "Mehrstufige Agenten für technische Anforderungen und Systemdaten",
+   "quelle": "https://jobs.ashbyhq.com/bowatt/e6a64c99-477b-40a7-bd84-1f0c5cde942b",
+   "datum": "2026-12-19"
+  },
+  "remote": {
+   "stufe": "voll",
+   "text": "Remote, hybrid oder vor Ort frei wählbar, Wohnsitz in Deutschland",
+   "quelle": "https://jobs.ashbyhq.com/bowatt/e6a64c99-477b-40a7-bd84-1f0c5cde942b",
+   "datum": "2026-12-19"
+  },
+  "ablauf": {
+   "stufe": "Schritte_und_Dauer_beschrieben",
+   "text": "Kennenlernen (20 Min.), Aufgabe zu Hause, technisches Gespräch (90 Min.), Kulturgespräch (60 Min.), Referenzen. Ziel: 14 Tage",
+   "quelle": "https://jobs.ashbyhq.com/bowatt/e6a64c99-477b-40a7-bd84-1f0c5cde942b",
+   "datum": "2026-12-19",
+   "schritte": [
+    [
+     "Kennenlernen",
+     "20 Min."
+    ],
+    [
+     "Aufgabe",
+     "zu Hause"
+    ],
+    [
+     "Technik",
+     "90 Min."
+    ],
+    [
+     "Kultur",
+     "60 Min."
+    ],
+    [
+     "Referenzen",
+     ""
+    ]
+   ],
+   "dauer": "Ziel: 14 Tage"
+  }
+ },
+ "passt_fuer": "Entwickler ab drei Jahren Erfahrung, davon eins mit Sprachmodellen",
+ "passt_nicht_fuer": "Leute, die feste Strukturen einer großen Firma suchen",
+ "stimmen": null
+}

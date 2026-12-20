@@ -1,0 +1,53 @@
+{
+  "name": "Rockstardevelopers",
+  "datenname": "Rockstardevelopers GmbH",
+  "kurz": "Softwaredienstleister seit 2015 mit Büros in Mannheim, Stuttgart und München.",
+  "kriterien": {
+    "entwicklung": {
+      "stufe": "allgemein_zugesagt",
+      "text": "Schulungen, Konferenzen und Zertifizierungen werden genannt, ohne Betrag",
+      "quelle": "https://rockstardevelopers.de/karriere/",
+      "datum": "2026-12-19"
+    },
+    "zukunft": {
+      "stufe": "allgemein_beschrieben",
+      "text": "Seit 2015 hunderte Projekte für Konzerne und Mittelstand, ohne Finanzzahlen",
+      "quelle": "https://join.com/companies/rockstardevelopers/17053992-ki-entwickler-llm-rag-agenten-python-oder-typescript-m-w-d",
+      "datum": "2026-12-19"
+    },
+    "ki_arbeit": {
+      "stufe": "Kern_der_Stelle",
+      "text": "KI-Stelle baut RAG-Systeme und Agenten, die beim Kunden produktiv laufen",
+      "quelle": "https://join.com/companies/rockstardevelopers/17053992-ki-entwickler-llm-rag-agenten-python-oder-typescript-m-w-d",
+      "datum": "2026-12-19"
+    },
+    "remote": {
+      "stufe": "voll",
+      "text": "Remote zuerst, gelegentlich vor Ort, Kundentermine meist in Frankfurt",
+      "quelle": "https://join.com/companies/rockstardevelopers/17053992-ki-entwickler-llm-rag-agenten-python-oder-typescript-m-w-d",
+      "datum": "2026-12-19"
+    },
+    "ablauf": {
+      "stufe": "nur_teilweise_beschrieben",
+      "text": "Kurze Video-Fragerunde, danach Rückmeldung innerhalb weniger Tage",
+      "quelle": "https://join.com/companies/rockstardevelopers/17023544-fullstack-entwickler-typescript-node-js-angular-oder-react-aws-m-w-d",
+      "datum": "2026-12-19",
+      "schritte": [
+        [
+          "Video-Fragen",
+          "2×90 Sekunden"
+        ]
+      ],
+      "dauer": "Rückmeldung in wenigen Tagen"
+    }
+  },
+  "passt_fuer": "Erfahrene Entwickler mit sehr gutem Deutsch, die in Kundenteams arbeiten wollen",
+  "passt_nicht_fuer": "Einsteiger und Leute, die an einem eigenen Produkt arbeiten möchten",
+  "stimmen": {
+    "portal": "kununu",
+    "note": 3.8,
+    "anzahl": 4,
+    "quelle": "https://www.kununu.com/de/rockstardevelopers",
+    "datum": "2026-12-19"
+  }
+}

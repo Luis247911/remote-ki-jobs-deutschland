@@ -1,0 +1,68 @@
+{
+ "name": "virtual7",
+ "datenname": "virtual7 GmbH",
+ "kurz": "IT-Beratung und Softwarefirma für den öffentlichen Sektor aus Karlsruhe, über 200 Beschäftigte.",
+ "kriterien": {
+  "entwicklung": {
+   "stufe": "Budget_oder_Karrierepfad",
+   "text": "Individuelles Weiterbildungsbudget, Inhalt und Zeitpunkt selbst wählbar",
+   "quelle": "https://virtual7jobs.recruitee.com/o/ai-solution-architect-mwd",
+   "datum": "2026-12-19"
+  },
+  "zukunft": {
+   "stufe": "allgemein_beschrieben",
+   "text": "Seit 1996, Team 2025 auf 200 Personen gewachsen",
+   "quelle": "https://virtual7.de/unternehmen/ueber-uns/",
+   "datum": "2026-12-19"
+  },
+  "ki_arbeit": {
+   "stufe": "Kern_der_Stelle",
+   "text": "KI- und ML-Architekturen auf Azure entwerfen und Teams technisch führen",
+   "quelle": "https://virtual7jobs.recruitee.com/o/ai-solution-architect-mwd",
+   "datum": "2026-12-19"
+  },
+  "remote": {
+   "stufe": "voll",
+   "text": "Remote Work laut Anzeige selbstverständlich, als Homeoffice oder Hybrid ausgeschrieben",
+   "quelle": "https://virtual7jobs.recruitee.com/o/ai-solution-architect-mwd",
+   "datum": "2026-12-19"
+  },
+  "ablauf": {
+   "stufe": "Schritte_beschrieben",
+   "text": "Videointerview (1 Std.), Kennenlerngespräch remote oder vor Ort, Vertragsangebot, jeweils mit zeitnaher Rückmeldung",
+   "quelle": "https://virtual7.de/unternehmen/festanstellungen/",
+   "datum": "2026-12-19",
+   "schritte": [
+    [
+     "Bewerbung",
+     ""
+    ],
+    [
+     "Videointerview",
+     "remote, 1 Std."
+    ],
+    [
+     "Kennenlernen",
+     "remote oder vor Ort"
+    ],
+    [
+     "Vertragsangebot",
+     ""
+    ]
+   ],
+   "dauer": ""
+  }
+ },
+ "passt_fuer": "Erfahrene KI-Architekten mit Azure-Kenntnissen und Deutsch auf C2-Niveau",
+ "passt_nicht_fuer": "Einsteiger oder Leute ohne Interesse an Beratung und Projektleitung",
+ "neue_urls": {
+  "https://virtual7.de/o/ai-solution-architect-mwd": "https://virtual7jobs.recruitee.com/o/ai-solution-architect-mwd"
+ },
+ "stimmen": {
+  "portal": "kununu",
+  "note": 4.4,
+  "anzahl": 95,
+  "quelle": "https://www.kununu.com/de/virtual74",
+  "datum": "2026-12-19"
+ }
+}

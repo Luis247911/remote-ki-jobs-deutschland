@@ -1,0 +1,44 @@
+{
+ "name": "adric",
+ "kurz": "Startup mit KI-Plattform zur Prüfung komplexer Rechnungen.",
+ "kriterien": {
+  "entwicklung": null,
+  "zukunft": null,
+  "ki_arbeit": {
+   "stufe": "Kern_der_Stelle_und_tägliches_Werkzeug",
+   "text": "KI-Pipelines bauen und KI täglich selbst nutzen. Im Praxis-Case sind KI-Tools ausdrücklich erwünscht",
+   "quelle": "https://join.com/companies/adricgmbh/jobs/17043193-full-stack-entwickler-ki-startup-fintech",
+   "datum": "2026-12-19"
+  },
+  "remote": {
+   "stufe": "voll",
+   "text": "100 % remote oder hybrid in Stuttgart",
+   "quelle": "https://join.com/companies/adricgmbh/jobs/17043193-full-stack-entwickler-ki-startup-fintech",
+   "datum": "2026-12-19"
+  },
+  "ablauf": {
+   "stufe": "Schritte_und_Dauer_beschrieben",
+   "text": "Kennenlernen (15 Min.), Praxis-Case (60 Min.), Gespräch mit dem Gründerteam (45 Min.), Rückmeldung in 24 Stunden",
+   "quelle": "https://join.com/companies/adricgmbh/jobs/17043193-full-stack-entwickler-ki-startup-fintech",
+   "datum": "2026-12-19",
+   "schritte": [
+    [
+     "Kennenlernen",
+     "15 Min."
+    ],
+    [
+     "Praxis-Case",
+     "60 Min."
+    ],
+    [
+     "Gründerteam",
+     "45 Min."
+    ]
+   ],
+   "dauer": "Rückmeldung in 24 Stunden"
+  }
+ },
+ "passt_fuer": "Pragmatische Full-Stack-Entwickler, auch mit ungeradem Lebenslauf",
+ "passt_nicht_fuer": "Leute, die ein großes Entwicklerteam um sich brauchen",
+ "stimmen": null
+}

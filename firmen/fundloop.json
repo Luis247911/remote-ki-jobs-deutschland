@@ -1,0 +1,50 @@
+{
+  "name": "fundloop",
+  "datenname": "Fundloop",
+  "kurz": "Berät den Mittelstand zur Forschungszulage und betreibt dafür ein eigenes Portal, Sitz in Düsseldorf.",
+  "kriterien": {
+    "entwicklung": null,
+    "zukunft": {
+      "stufe": "allgemein_beschrieben",
+      "text": "Erfahrung aus über 300 Entwicklungsprojekten, keine Angaben zu Umsatz oder Finanzierung",
+      "quelle": "https://fundloop.de/de",
+      "datum": "2026-12-19"
+    },
+    "ki_arbeit": {
+      "stufe": "Kern_der_Stelle_und_tägliches_Werkzeug",
+      "text": "KI-gestützten Antragsablauf mit Prompts und Agenten weiterbauen, Coding-Agenten als erstes Werkzeug",
+      "quelle": "https://join.com/companies/entwurfreichcom/17040319-product-engineer-ki-first-m-w-d-full-stack-100-remote",
+      "datum": "2026-12-19"
+    },
+    "remote": {
+      "stufe": "voll",
+      "text": "100 % remote innerhalb Deutschlands, nur gelegentlich Treffen in Düsseldorf",
+      "quelle": "https://join.com/companies/entwurfreichcom/17040319-product-engineer-ki-first-m-w-d-full-stack-100-remote",
+      "datum": "2026-12-19"
+    },
+    "ablauf": {
+      "stufe": "Schritte_beschrieben",
+      "text": "Rückmeldung in wenigen Tagen, Gespräch mit der Geschäftsführung, Übungsaufgabe mit eigenen Werkzeugen, dann Entscheidung",
+      "quelle": "https://join.com/companies/entwurfreichcom/17040319-product-engineer-ki-first-m-w-d-full-stack-100-remote",
+      "datum": "2026-12-19",
+      "schritte": [
+        [
+          "Erstes Gespräch",
+          "mit Geschäftsführung"
+        ],
+        [
+          "Übungsaufgabe",
+          "eigene Werkzeuge"
+        ],
+        [
+          "Entscheidung",
+          ""
+        ]
+      ],
+      "dauer": ""
+    }
+  },
+  "passt_fuer": "Full-Stack-Entwickler, die eine Anwendung samt Betrieb allein verantworten wollen",
+  "passt_nicht_fuer": "Leute, die in einem Entwicklerteam arbeiten wollen oder wenig Deutsch sprechen",
+  "stimmen": null
+}

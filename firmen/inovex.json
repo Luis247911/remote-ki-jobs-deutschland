@@ -1,0 +1,65 @@
+{
+  "name": "inovex",
+  "datenname": "inovex GmbH",
+  "kurz": "IT-Projekthaus aus Deutschland für Software, Daten und Infrastruktur, über 500 Beschäftigte.",
+  "kriterien": {
+    "entwicklung": {
+      "stufe": "Budget_oder_Karrierepfad",
+      "text": "Jährliches Weiterbildungsbudget für Festangestellte, dazu Mentoring und interne Lernformate",
+      "quelle": "https://www.inovex.de/de/karriere/das-inovex-package-fuer-mitarbeiterinnen/",
+      "datum": "2026-12-19"
+    },
+    "zukunft": {
+      "stufe": "Investoren_oder_Umsatz_belegt",
+      "text": "45 Mio. € Umsatz im Jahr 2022",
+      "quelle": "https://www.inovex.de/de/wissen-events/pressebereich/",
+      "datum": "2026-12-19"
+    },
+    "ki_arbeit": {
+      "stufe": "tägliches_Werkzeug",
+      "text": "Full-Stack-Projekte mit KI-Assistenten wie Claude Code und agentischem Programmieren",
+      "quelle": "https://inovex.recruitee.com/o/software-engineer-full-stack",
+      "datum": "2026-12-19"
+    },
+    "remote": {
+      "stufe": "voll",
+      "text": "Arbeitsort täglich wählbar, abhängig von Projekt und Einsätzen beim Kunden",
+      "quelle": "https://www.inovex.de/de/karriere/das-inovex-package-fuer-mitarbeiterinnen/",
+      "datum": "2026-12-19"
+    },
+    "ablauf": {
+      "stufe": "Schritte_beschrieben",
+      "text": "Sichtung der Unterlagen (innerhalb einer Woche), Erstgespräch per Video, Zweitgespräch mit Fachteil, Angebot",
+      "quelle": "https://www.inovex.de/de/karriere/stellenangebote/",
+      "datum": "2026-12-19",
+      "schritte": [
+        [
+          "Sichtung",
+          "innerhalb 1 Woche"
+        ],
+        [
+          "Erstgespräch",
+          "Video"
+        ],
+        [
+          "Zweitgespräch",
+          "fachlich"
+        ],
+        [
+          "Angebot",
+          ""
+        ]
+      ],
+      "dauer": ""
+    }
+  },
+  "passt_fuer": "Erfahrene Full-Stack-Entwickler mit sehr gutem Deutsch und Freude an Kundenprojekten",
+  "passt_nicht_fuer": "Leute, die an einem einzigen Produkt ohne Kundenkontakt arbeiten wollen",
+  "stimmen": {
+    "portal": "kununu",
+    "note": 4.7,
+    "anzahl": 232,
+    "quelle": "https://www.kununu.com/de/inovex1",
+    "datum": "2026-12-19"
+  }
+}

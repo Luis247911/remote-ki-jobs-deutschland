@@ -1,0 +1,29 @@
+{
+  "name": "W9R",
+  "kurz": "Junges KI-Versicherungsunternehmen mit kleinem, erfahrenem Team und Produkt im Betrieb.",
+  "kriterien": {
+    "entwicklung": null,
+    "zukunft": {
+      "stufe": "allgemein_beschrieben",
+      "text": "Nach eigenen Angaben von einem großen, nicht genannten Versicherer getragen, Produkt ist live",
+      "quelle": "https://apply.workable.com/j/424381F26D",
+      "datum": "2026-12-19"
+    },
+    "ki_arbeit": {
+      "stufe": "tägliches_Werkzeug",
+      "text": "Oberflächen für ein KI-Produkt gestalten und programmieren, gebaut wird alles mit Claude Code",
+      "quelle": "https://apply.workable.com/j/424381F26D",
+      "datum": "2026-12-19"
+    },
+    "remote": {
+      "stufe": "voll",
+      "text": "Remote mit Überschneidung zur mitteleuropäischen Zeit",
+      "quelle": "https://apply.workable.com/j/424381F26D",
+      "datum": "2026-12-19"
+    },
+    "ablauf": null
+  },
+  "passt_fuer": "Leute, die Oberflächen entwerfen und selbst programmieren und schon eigene Werkzeuge gebaut haben",
+  "passt_nicht_fuer": "Leute, die vor allem in Figma arbeiten oder feste Briefings und Prüfschleifen brauchen",
+  "stimmen": null
+}

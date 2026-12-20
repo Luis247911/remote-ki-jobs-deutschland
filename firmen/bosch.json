@@ -1,0 +1,30 @@
+{
+  "name": "copperdot",
+  "datenname": "Bosch Group",
+  "kurz": "Aus Bosch Business Innovations entstandenes Startup mit KI-gestützter Plattform zur Beschaffung von Leiterplatten.",
+  "kriterien": {
+    "entwicklung": null,
+    "zukunft": {
+      "stufe": "allgemein_beschrieben",
+      "text": "Beschreibt sich als inzwischen unabhängiges, kleines und wachsendes Team",
+      "quelle": "https://jobs.smartrecruiters.com/BoschGroup/744000167380829",
+      "datum": "2026-12-19"
+    },
+    "ki_arbeit": {
+      "stufe": "tägliches_Werkzeug",
+      "text": "Entwicklung durchgehend mit Codex oder vergleichbaren Coding-Agenten, inklusive Steuerung und Prüfung der Ergebnisse",
+      "quelle": "https://jobs.smartrecruiters.com/BoschGroup/744000167380829",
+      "datum": "2026-12-19"
+    },
+    "remote": {
+      "stufe": "voll",
+      "text": "Vollständig remote, ausgeschrieben in Ludwigsburg. Gelegentliche Treffen mit einer Person in Berlin sind willkommen",
+      "quelle": "https://jobs.smartrecruiters.com/BoschGroup/744000167380829",
+      "datum": "2026-12-19"
+    },
+    "ablauf": null
+  },
+  "passt_fuer": "Erfahrene Full-Stack-Entwickler mit Architekturblick, die mit Coding-Agenten arbeiten und Deutsch und Englisch sprechen",
+  "passt_nicht_fuer": "Leute, die lieber ohne KI-Agenten programmieren oder nur eine Schicht betreuen wollen",
+  "stimmen": null
+}

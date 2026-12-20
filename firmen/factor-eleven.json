@@ -1,0 +1,40 @@
+{
+  "name": "Factor Eleven",
+  "kurz": "Werbetechnik-Plattform für Handel und Marken, gegründet 2014, über 120 Beschäftigte.",
+  "kriterien": {
+    "entwicklung": {
+      "stufe": "Budget_oder_Karrierepfad",
+      "text": "Karrierekonzept, das nächste Entwicklungsschritte langfristig planbar machen soll",
+      "quelle": "https://www.factor-eleven.com/careers",
+      "datum": "2026-12-19"
+    },
+    "zukunft": {
+      "stufe": "allgemein_beschrieben",
+      "text": "Seit 2014 am Markt, Team von über 120 Leuten, baut Märkte weiter aus",
+      "quelle": "https://www.factor-eleven.com/careers",
+      "datum": "2026-12-19"
+    },
+    "ki_arbeit": {
+      "stufe": "tägliches_Werkzeug",
+      "text": "Mitgestalten, wie das Team KI-Werkzeuge in der Entwicklung einsetzt",
+      "quelle": "https://jobs.ashbyhq.com/factor-eleven/8c40a3f0-fa19-4a76-a592-5d7da4327dab",
+      "datum": "2026-12-19"
+    },
+    "remote": {
+      "stufe": "voll",
+      "text": "Vollständig remote innerhalb der EU, Off-Sites mit dem Team",
+      "quelle": "https://www.factor-eleven.com/careers",
+      "datum": "2026-12-19"
+    },
+    "ablauf": null
+  },
+  "passt_fuer": "Sehr erfahrene Backend-Entwickler mit Node.js, Kafka und Architekturverantwortung",
+  "passt_nicht_fuer": "Leute, die selbst KI-Modelle entwickeln wollen oder wenig Backend-Erfahrung haben",
+  "stimmen": {
+    "portal": "kununu",
+    "note": 3.9,
+    "anzahl": 8,
+    "quelle": "https://www.kununu.com/de/factor-eleven",
+    "datum": "2026-12-19"
+  }
+}

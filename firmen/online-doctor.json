@@ -1,0 +1,65 @@
+{
+  "name": "OnlineDoctor",
+  "datenname": "Online Doctor AG",
+  "kurz": "Telemedizin für Hautprobleme, 2016 in St. Gallen gegründet, rund 50 Beschäftigte.",
+  "kriterien": {
+    "entwicklung": {
+      "stufe": "allgemein_zugesagt",
+      "text": "Regelmäßige Lernformate und Fortbildungen",
+      "quelle": "https://careers.onlinedoctor.ch/jobs/8292409-applied-ai-engineer-internal-ai-platform-enablement-80-100-f-m-d",
+      "datum": "2026-12-19"
+    },
+    "zukunft": {
+      "stufe": "Investoren_oder_Umsatz_belegt",
+      "text": "Series-A-Finanzierung 2021",
+      "quelle": "https://careers.onlinedoctor.ch/pages/about",
+      "datum": "2026-12-19"
+    },
+    "ki_arbeit": {
+      "stufe": "Kern_der_Stelle",
+      "text": "Interne KI-Assistenten, Agenten und Automatisierungen bauen, messen und betreiben",
+      "quelle": "https://careers.onlinedoctor.ch/jobs/8292409-applied-ai-engineer-internal-ai-platform-enablement-80-100-f-m-d",
+      "datum": "2026-12-19"
+    },
+    "remote": {
+      "stufe": "voll",
+      "text": "Remote oder im Büro nach Wahl. Wohnsitz in Deutschland oder der Schweiz nötig",
+      "quelle": "https://careers.onlinedoctor.ch/jobs/8292409-applied-ai-engineer-internal-ai-platform-enablement-80-100-f-m-d",
+      "datum": "2026-12-19"
+    },
+    "ablauf": {
+      "stufe": "Schritte_beschrieben",
+      "text": "Bewerbung, kurzes Erstgespräch, etwa einstündige zweite Runde mit Programmieraufgabe, Entscheidung. Alles digital",
+      "quelle": "https://careers.onlinedoctor.ch/pages/hiring-process-way-of-working",
+      "datum": "2026-12-19",
+      "schritte": [
+        [
+          "Bewerbung",
+          "GitHub, falls da"
+        ],
+        [
+          "Erstgespräch",
+          "kurz"
+        ],
+        [
+          "Zweite Runde",
+          "ca. 1 Std., Coding"
+        ],
+        [
+          "Entscheidung",
+          ""
+        ]
+      ],
+      "dauer": ""
+    }
+  },
+  "passt_fuer": "Entwickler mit mindestens 3 Jahren Praxis und produktiven LLM-Systemen, die Fachteams beraten wollen",
+  "passt_nicht_fuer": "Leute, die nur Modelle trainieren oder am Medizinprodukt selbst arbeiten wollen",
+  "stimmen": {
+    "portal": "kununu",
+    "note": 4.7,
+    "anzahl": 3,
+    "quelle": "https://www.kununu.com/ch/onlinedoctor1",
+    "datum": "2026-12-19"
+  }
+}

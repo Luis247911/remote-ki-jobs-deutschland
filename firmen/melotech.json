@@ -1,0 +1,57 @@
+{
+  "name": "Melotech",
+  "kurz": "Junges Medienunternehmen, das Unterhaltung wie Musik und Videos mit Technik erzeugt.",
+  "kriterien": {
+    "entwicklung": null,
+    "zukunft": {
+      "stufe": "Investoren_oder_Umsatz_belegt",
+      "text": "Über 16 Millionen Dollar von Drive Capital, Cherry Ventures, Speedinvest und Global Founders Capital",
+      "quelle": "https://jobs.ashbyhq.com/melotech/beb62652-69c6-4d32-86ce-1ad38b63a0df",
+      "datum": "2026-12-19"
+    },
+    "ki_arbeit": {
+      "stufe": "Kern_der_Stelle",
+      "text": "ML-Modelle für Inhalte trainieren, betreiben und in Produkte einbauen",
+      "quelle": "https://jobs.ashbyhq.com/melotech/beb62652-69c6-4d32-86ce-1ad38b63a0df",
+      "datum": "2026-12-19"
+    },
+    "remote": {
+      "stufe": "voll",
+      "text": "Remote-Arbeit mit regelmäßigen weltweiten Team-Treffen",
+      "quelle": "https://jobs.ashbyhq.com/melotech/beb62652-69c6-4d32-86ce-1ad38b63a0df",
+      "datum": "2026-12-19"
+    },
+    "ablauf": {
+      "stufe": "Schritte_und_Dauer_beschrieben",
+      "text": "Fallstudie, Fallgespräch, Online-Test, Gründer- und Teamgespräch. Bis zum Angebot innerhalb einer Woche möglich",
+      "quelle": "https://jobs.ashbyhq.com/melotech/beb62652-69c6-4d32-86ce-1ad38b63a0df",
+      "datum": "2026-12-19",
+      "schritte": [
+        [
+          "Fallstudie",
+          "zu Hause"
+        ],
+        [
+          "Fallgespräch",
+          "90 Min."
+        ],
+        [
+          "Online-Test",
+          "Motivation, Eignung"
+        ],
+        [
+          "Gründergespräch",
+          "90 Min."
+        ],
+        [
+          "Teamgespräch",
+          "je nach Stelle"
+        ]
+      ],
+      "dauer": "ab einer Woche möglich"
+    }
+  },
+  "passt_fuer": "ML-Entwickler mit mindestens 3 Jahren Produktionserfahrung und Lust auf Musik, Video oder Social Media",
+  "passt_nicht_fuer": "Leute, die vor der Bewerbung das Geschäft genau kennen oder ein ruhiges Umfeld wollen",
+  "stimmen": null
+}

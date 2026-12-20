@@ -1,0 +1,40 @@
+{
+  "name": "Acto",
+  "kurz": "Vertriebs-KI für den Großhandel aus Deutschland, laut eigener Seite 34 Mitarbeitende.",
+  "kriterien": {
+    "entwicklung": {
+      "stufe": "allgemein_zugesagt",
+      "text": "Steile Entwicklungsmöglichkeiten ohne starre Hierarchien zugesagt",
+      "quelle": "https://acto.jobs.personio.com/job/2735717",
+      "datum": "2026-12-19"
+    },
+    "zukunft": {
+      "stufe": "Investoren_oder_Umsatz_belegt",
+      "text": "Seed-Runde über 3,7 Mio. € im März 2024, angeführt von 468 Capital und Cusp Capital",
+      "quelle": "https://heyacto.com/blog-posts/acto-raises-eur-3-7m-seed-to-build-the-gold-standard-for-active-decision-intelligence-starting-in-b2b-sales",
+      "datum": "2026-12-19"
+    },
+    "ki_arbeit": {
+      "stufe": "Kern_der_Stelle",
+      "text": "KI-Agenten für Chat, Gesprächsvorbereitung, Empfehlungen und Sprache bauen und produktiv betreiben",
+      "quelle": "https://acto.jobs.personio.com/job/2735717",
+      "datum": "2026-12-19"
+    },
+    "remote": {
+      "stufe": "voll",
+      "text": "Remote aufgestellt, Büro in Berlin kann genutzt werden",
+      "quelle": "https://acto.jobs.personio.com/job/2735717",
+      "datum": "2026-12-19"
+    },
+    "ablauf": null
+  },
+  "passt_fuer": "Erfahrene KI-Entwickler, die bereits Sprachagenten produktiv gebaut haben",
+  "passt_nicht_fuer": "Leute ohne Praxis mit Sprachagenten, Spracherkennung oder Sprachausgabe",
+  "stimmen": {
+    "portal": "kununu",
+    "note": 3.7,
+    "anzahl": 7,
+    "quelle": "https://www.kununu.com/de/acto2",
+    "datum": "2026-12-19"
+  }
+}

@@ -1,0 +1,58 @@
+{
+ "name": "SearchApi",
+ "kurz": "Kleines Team mit einer Schnittstelle für Suchdaten aus über 100 Quellen, Kunden sind vor allem KI-Firmen.",
+ "kriterien": {
+  "entwicklung": {
+   "stufe": "allgemein_zugesagt",
+   "text": "Direktes Lernen vom Gründer, kein Budget genannt",
+   "quelle": "https://jobs.ashbyhq.com/SearchApi/f0bf74e7-12bc-4daf-94c2-6fb7b53a3132",
+   "datum": "2026-12-19"
+  },
+  "zukunft": {
+   "stufe": "profitabel",
+   "text": "Laut Firma profitabel und ohne Investoren aufgebaut",
+   "quelle": "https://jobs.ashbyhq.com/SearchApi/f0bf74e7-12bc-4daf-94c2-6fb7b53a3132",
+   "datum": "2026-12-19"
+  },
+  "ki_arbeit": {
+   "stufe": "Kern_der_Stelle_und_tägliches_Werkzeug",
+   "text": "Integrationen und MCP-Server für KI-Agenten. KI-Werkzeuge im Alltag sind Pflicht",
+   "quelle": "https://jobs.ashbyhq.com/SearchApi/f0bf74e7-12bc-4daf-94c2-6fb7b53a3132",
+   "datum": "2026-12-19"
+  },
+  "remote": {
+   "stufe": "voll",
+   "text": "Arbeiten von überall, jährliches Teamtreffen",
+   "quelle": "https://jobs.ashbyhq.com/SearchApi/f0bf74e7-12bc-4daf-94c2-6fb7b53a3132",
+   "datum": "2026-12-19"
+  },
+  "ablauf": {
+   "stufe": "Schritte_beschrieben",
+   "text": "Gespräch mit dem CEO (45 Min.), Aufgabe zu Hause, Besprechung der Lösung, Referenzen und Angebot",
+   "quelle": "https://jobs.ashbyhq.com/SearchApi/f0bf74e7-12bc-4daf-94c2-6fb7b53a3132",
+   "datum": "2026-12-19",
+   "schritte": [
+    [
+     "CEO-Gespräch",
+     "45 Min."
+    ],
+    [
+     "Aufgabe",
+     "zu Hause"
+    ],
+    [
+     "Besprechung",
+     "der Lösung"
+    ],
+    [
+     "Referenzen",
+     "danach Angebot"
+    ]
+   ],
+   "dauer": ""
+  }
+ },
+ "passt_fuer": "Selbstständige Entwickler mit eigenen Open-Source-Beiträgen",
+ "passt_nicht_fuer": "Leute, die feste Aufgabenlisten brauchen",
+ "stimmen": null
+}

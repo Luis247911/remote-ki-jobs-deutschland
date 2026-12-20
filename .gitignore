@@ -1,0 +1,6 @@
+daten/roh/
+__pycache__/
+.DS_Store
+.env
+rohdaten/
+.env*

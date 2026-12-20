@@ -1,0 +1,68 @@
+{
+ "name": "Cast AI",
+ "kurz": "Optimiert Cloud- und KI-Infrastruktur, Team in 34 Ländern.",
+ "kriterien": {
+  "entwicklung": {
+   "stufe": "Budget_plus_Lernzeit_oder_Karrierepfad",
+   "text": "10 % der Arbeitszeit für eigene Projekte oder Lernen, dazu Lernbudget mit Konferenzen und Kursen",
+   "quelle": "https://cast.ai/careers/apply/?gh_jid=4451243009",
+   "datum": "2026-12-19"
+  },
+  "zukunft": {
+   "stufe": "Investoren_oder_Umsatz_belegt",
+   "text": "Seit Januar 2026 mit über 1 Mrd. $ bewertet",
+   "quelle": "https://cast.ai/careers/apply/?gh_jid=4451243009",
+   "datum": "2026-12-19"
+  },
+  "ki_arbeit": {
+   "stufe": "Kern_der_Stelle",
+   "text": "Große Sprachmodelle schnell und günstig auf eigenen GPUs betreiben",
+   "quelle": "https://cast.ai/careers/apply/?gh_jid=4451243009",
+   "datum": "2026-12-19"
+  },
+  "remote": {
+   "stufe": "voll",
+   "text": "Remote-first, Deutschland ist als Standort genannt",
+   "quelle": "https://cast.ai/careers/apply/?gh_jid=4451243009",
+   "datum": "2026-12-19"
+  },
+  "ablauf": {
+   "stufe": "Schritte_beschrieben",
+   "text": "Recruiter, Führungskraft, Systemdesign, Live-Coding, Kulturgespräch mit der Geschäftsleitung",
+   "quelle": "https://cast.ai/careers/apply/?gh_jid=4451243009",
+   "datum": "2026-12-19",
+   "schritte": [
+    [
+     "Recruiter",
+     ""
+    ],
+    [
+     "Führungskraft",
+     ""
+    ],
+    [
+     "Systemdesign",
+     ""
+    ],
+    [
+     "Live-Coding",
+     ""
+    ],
+    [
+     "Kultur",
+     "mit der Geschäftsleitung"
+    ]
+   ],
+   "dauer": ""
+  }
+ },
+ "passt_fuer": "Spezialisten für den Betrieb von KI-Modellen mit über fünf Jahren Erfahrung",
+ "passt_nicht_fuer": "Entwickler, die KI bisher nur über fertige Schnittstellen nutzen",
+ "stimmen": {
+  "portal": "Glassdoor",
+  "note": 4.0,
+  "anzahl": 61,
+  "quelle": "https://www.glassdoor.com/Reviews/CAST-AI-Reviews-E3133117.htm",
+  "datum": "2026-12-19"
+ }
+}

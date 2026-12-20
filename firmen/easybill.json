@@ -1,0 +1,65 @@
+{
+  "name": "easybill",
+  "datenname": "easybill GmbH",
+  "kurz": "Rechnungssoftware für kleine und mittlere Unternehmen aus Kaarst, laut Anzeige über 22.000 Kunden.",
+  "kriterien": {
+    "entwicklung": {
+      "stufe": "Budget_oder_Karrierepfad",
+      "text": "Schulungen und Weiterbildung im Wert von bis zu 1.500 € pro Jahr",
+      "quelle": "https://join.com/companies/easybill/jobs/17048226-senior-software-engineer-php-typescript-node-js-m-w-d",
+      "datum": "2026-12-19"
+    },
+    "zukunft": {
+      "stufe": "Investoren_oder_Umsatz_belegt",
+      "text": "Der Investor LEA Partners ist 2024 eingestiegen",
+      "quelle": "https://www.easybill.de/presse/",
+      "datum": "2026-12-19"
+    },
+    "ki_arbeit": {
+      "stufe": "tägliches_Werkzeug",
+      "text": "Claude Code gehört zum Entwicklungsalltag, intensive Nutzung wird erwartet",
+      "quelle": "https://join.com/companies/easybill/jobs/17048226-senior-software-engineer-php-typescript-node-js-m-w-d",
+      "datum": "2026-12-19"
+    },
+    "remote": {
+      "stufe": "voll",
+      "text": "Remote-first deutschlandweit, ohne Bindung an einen Standort",
+      "quelle": "https://join.com/companies/easybill/jobs/17048226-senior-software-engineer-php-typescript-node-js-m-w-d",
+      "datum": "2026-12-19"
+    },
+    "ablauf": {
+      "stufe": "Schritte_beschrieben",
+      "text": "Bewerbung, kurzer Video-Call, fachliches Gespräch mit Fall oder Aufgabe, Treffen mit dem Team, alles remote",
+      "quelle": "https://www.easybill.de/jobs/",
+      "datum": "2026-12-19",
+      "schritte": [
+        [
+          "Bewerbung",
+          ""
+        ],
+        [
+          "Kennenlernen",
+          "kurzer Video-Call"
+        ],
+        [
+          "Fachgespräch",
+          "Fall oder Aufgabe"
+        ],
+        [
+          "Team und Zusage",
+          ""
+        ]
+      ],
+      "dauer": ""
+    }
+  },
+  "passt_fuer": "Senior-Entwickler mit tiefer PHP- und Symfony-Erfahrung und fließendem Deutsch",
+  "passt_nicht_fuer": "Berufseinsteiger oder Leute, die nur neue Systeme ohne Altbestand bauen wollen",
+  "stimmen": {
+    "portal": "kununu",
+    "note": 4.1,
+    "anzahl": 17,
+    "quelle": "https://www.kununu.com/de/easybill1",
+    "datum": "2026-12-19"
+  }
+}

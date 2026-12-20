@@ -1,0 +1,69 @@
+{
+  "name": "Polarise",
+  "datenname": "polarise.jobs.personio.com",
+  "kurz": "Anbieter einer europäischen KI-Cloud mit eigenen Rechenzentren.",
+  "kriterien": {
+    "entwicklung": {
+      "stufe": "allgemein_zugesagt",
+      "text": "Zugang zu Kursen, Konferenzen und Mentoring, ohne Angaben zu Budget oder Lernzeit",
+      "quelle": "https://polarise.eu/career",
+      "datum": "2026-12-19"
+    },
+    "zukunft": {
+      "stufe": "Investoren_oder_Umsatz_belegt",
+      "text": "Investor SWI Group übernimmt die Mehrheit und sagt 1 Milliarde Euro für den Ausbau zu",
+      "quelle": "https://polarise.eu/newsroom/swi-group-acquires-majority-stake-in-polarise-february-2026",
+      "datum": "2026-12-19"
+    },
+    "ki_arbeit": {
+      "stufe": "Kern_der_Stelle_und_tägliches_Werkzeug",
+      "text": "Gateway für Sprachmodelle und KI-Chatplattform bauen, KI-Werkzeuge wie Claude Code im Alltag",
+      "quelle": "https://polarise.jobs.personio.com/job/2858654",
+      "datum": "2026-12-19"
+    },
+    "remote": {
+      "stufe": "voll",
+      "text": "Als Remote-Stelle in Deutschland geführt, gelegentlich Reisen zu Team-Workshops",
+      "quelle": "https://polarise.jobs.personio.com/job/2858654",
+      "datum": "2026-12-19"
+    },
+    "ablauf": {
+      "stufe": "Schritte_und_Dauer_beschrieben",
+      "text": "Prüfung, Vorauswahl, Kurzgespräch (ca. 30 Min.), weitere Gespräche, Entscheidung. Antwort möglichst binnen 7 Tagen",
+      "quelle": "https://polarise.eu/career",
+      "datum": "2026-12-19",
+      "schritte": [
+        [
+          "Prüfung",
+          "People-Team"
+        ],
+        [
+          "Vorauswahl",
+          ""
+        ],
+        [
+          "Kurzgespräch",
+          "ca. 30 Min."
+        ],
+        [
+          "Weitere Gespräche",
+          "je nach Rolle"
+        ],
+        [
+          "Entscheidung",
+          ""
+        ]
+      ],
+      "dauer": "Antwort möglichst in 7 Tagen"
+    }
+  },
+  "passt_fuer": "Backend-Entwickler mit API-Erfahrung, die an einer KI-Plattform bauen wollen",
+  "passt_nicht_fuer": "Leute, die keine Rufbereitschaft übernehmen wollen",
+  "stimmen": {
+    "portal": "kununu",
+    "note": 4.8,
+    "anzahl": 2,
+    "quelle": "https://www.kununu.com/de/polarise",
+    "datum": "2026-12-19"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "name": "Hilo",
+  "datenname": "Hilo By Aktiia",
+  "kurz": "Schweizer Medizintechnikfirma mit Armband zur Blutdruckmessung ohne Manschette, in 12 Ländern erhältlich.",
+  "kriterien": {
+    "entwicklung": null,
+    "zukunft": {
+      "stufe": "Investoren_oder_Umsatz_belegt",
+      "text": "Wagniskapitalfinanziert, 96 Millionen US-Dollar eingesammelt",
+      "quelle": "https://apply.workable.com/j/07F4673182",
+      "datum": "2026-12-19"
+    },
+    "ki_arbeit": {
+      "stufe": "Kern_der_Stelle",
+      "text": "Modelle für die Blutdrucküberwachung entwickeln, prüfen und produktiv betreiben",
+      "quelle": "https://apply.workable.com/j/07F4673182",
+      "datum": "2026-12-19"
+    },
+    "remote": {
+      "stufe": "voll",
+      "text": "Remote-first, Stelle auch für Deutschland ausgeschrieben. Arbeitserlaubnis muss vorhanden sein",
+      "quelle": "https://apply.workable.com/j/07F4673182",
+      "datum": "2026-12-19"
+    },
+    "ablauf": null
+  },
+  "passt_fuer": "Erfahrene ML-Entwickler mit Master oder Promotion und Kenntnissen in Signalverarbeitung",
+  "passt_nicht_fuer": "Einsteiger oder Leute, die vor allem mit Sprachmodellen arbeiten wollen",
+  "stimmen": null
+}

@@ -1,0 +1,47 @@
+{
+  "name": "CHAPTERS Group",
+  "datenname": "CHAPTERS Group AG",
+  "kurz": "Börsennotierte Holding aus Hamburg, die Softwarefirmen kauft und hält, über 60 Unternehmen.",
+  "kriterien": {
+    "entwicklung": {
+      "stufe": "allgemein_zugesagt",
+      "text": "Talentgespräche, Events und Konferenzen zugesagt, ohne Budget",
+      "quelle": "https://join.com/companies/chaptersgroupcom/jobs/17045537-ai-platform-engineer-m-w-d-oder-ai-hub-fuer-10-unternehmen",
+      "datum": "2026-12-19"
+    },
+    "zukunft": {
+      "stufe": "Investoren_oder_Umsatz_belegt",
+      "text": "2025 rund 193 Mio. € Umsatz (pro forma) und 49 Mio. € bereinigtes operatives EBITDA",
+      "quelle": "https://www.boerse-online.de/dpa-afx/eqs-news-veroeffentlichung-der-vorlaeufigen-ergebnisse-2025-und-ausblick-2026-deutsch-509101.html",
+      "datum": "2026-12-19"
+    },
+    "ki_arbeit": {
+      "stufe": "Kern_der_Stelle_und_tägliches_Werkzeug",
+      "text": "KI-Plattform für über 10 Firmen betreiben und anbinden, Sprachmodelle ernsthaft im eigenen Arbeitsalltag nutzen",
+      "quelle": "https://join.com/companies/chaptersgroupcom/jobs/17045537-ai-platform-engineer-m-w-d-oder-ai-hub-fuer-10-unternehmen",
+      "datum": "2026-12-19"
+    },
+    "remote": {
+      "stufe": "voll",
+      "text": "Remote zuerst, gelegentliche Präsenztermine",
+      "quelle": "https://join.com/companies/chaptersgroupcom/jobs/17045537-ai-platform-engineer-m-w-d-oder-ai-hub-fuer-10-unternehmen",
+      "datum": "2026-12-19"
+    },
+    "ablauf": {
+      "stufe": "nur_teilweise_beschrieben",
+      "text": "Lebenslauf und Antwort auf eine Frage auf Deutsch (höchstens 200 Wörter), kein Anschreiben",
+      "quelle": "https://join.com/companies/chaptersgroupcom/jobs/17045537-ai-platform-engineer-m-w-d-oder-ai-hub-fuer-10-unternehmen",
+      "datum": "2026-12-19",
+      "schritte": [
+        [
+          "Bewerbung",
+          "Lebenslauf, 1 Frage"
+        ]
+      ],
+      "dauer": ""
+    }
+  },
+  "passt_fuer": "Betriebserfahrene Entwickler, die gern mit nicht technischen Teams auf Deutsch arbeiten",
+  "passt_nicht_fuer": "Leute, die neue KI-Produkte von Grund auf bauen oder Modelle trainieren wollen",
+  "stimmen": null
+}

@@ -1,0 +1,40 @@
+{
+  "name": "Cosuno",
+  "kurz": "Plattform für Ausschreibungen und Vergabe am Bau aus Berlin, über 100 Beschäftigte.",
+  "kriterien": {
+    "entwicklung": {
+      "stufe": "allgemein_zugesagt",
+      "text": "Raum für laufendes Lernen und persönliche Entwicklung",
+      "quelle": "https://www.cosuno.com/web/en/company",
+      "datum": "2026-12-19"
+    },
+    "zukunft": {
+      "stufe": "Investoren_oder_Umsatz_belegt",
+      "text": "Finanzierungsrunde über 30 Millionen US-Dollar, 2022 verkündet",
+      "quelle": "https://www.cosuno.com/web/en/press",
+      "datum": "2026-12-19"
+    },
+    "ki_arbeit": {
+      "stufe": "Kern_der_Stelle",
+      "text": "LLM- und Agentensysteme für Ausschreibungen bauen, vom Modell bis zur Oberfläche",
+      "quelle": "https://jobs.ashbyhq.com/cosuno/dd93b733-ed03-4d72-ba19-ed36afcbba75",
+      "datum": "2026-12-19"
+    },
+    "remote": {
+      "stufe": "voll",
+      "text": "Wahlweise 100 % remote oder im Büro in Berlin",
+      "quelle": "https://jobs.ashbyhq.com/cosuno/dd93b733-ed03-4d72-ba19-ed36afcbba75",
+      "datum": "2026-12-19"
+    },
+    "ablauf": null
+  },
+  "passt_fuer": "Erfahrene Produktentwickler mit TypeScript, Python und produktiver LLM-Erfahrung",
+  "passt_nicht_fuer": "Reine Modellforscher oder Leute ohne Erfahrung in Webanwendungen",
+  "stimmen": {
+    "portal": "kununu",
+    "note": 3.9,
+    "anzahl": 106,
+    "quelle": "https://www.kununu.com/de/cosuno",
+    "datum": "2026-12-19"
+  }
+}

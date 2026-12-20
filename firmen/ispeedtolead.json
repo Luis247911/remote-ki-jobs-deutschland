@@ -1,0 +1,40 @@
+{
+  "name": "iSpeedToLead",
+  "kurz": "US-Marktplatz für Kundenanfragen, nach eigenen Angaben über 40.000 Mitglieder.",
+  "kriterien": {
+    "entwicklung": {
+      "stufe": "Budget_oder_Karrierepfad",
+      "text": "Unbegrenztes Lernen: bezahlte Kurse, Bücher und Lernmaterial",
+      "quelle": "https://jobs.ashbyhq.com/iSpeedToLead/061227ec-4540-4b8f-9109-c2bb8aa2a2d6",
+      "datum": "2026-12-19"
+    },
+    "zukunft": {
+      "stufe": "allgemein_beschrieben",
+      "text": "Nach eigenen Angaben führender Marktplatz in den USA, Ausbau in weitere Branchen",
+      "quelle": "https://jobs.ashbyhq.com/iSpeedToLead/061227ec-4540-4b8f-9109-c2bb8aa2a2d6",
+      "datum": "2026-12-19"
+    },
+    "ki_arbeit": {
+      "stufe": "Kern_der_Stelle_und_tägliches_Werkzeug",
+      "text": "KI-Produkte und Agenten bauen, tägliche Arbeit mit Coding-Agenten wie Claude Code verlangt",
+      "quelle": "https://jobs.ashbyhq.com/iSpeedToLead/061227ec-4540-4b8f-9109-c2bb8aa2a2d6",
+      "datum": "2026-12-19"
+    },
+    "remote": {
+      "stufe": "voll",
+      "text": "Remote, mindestens 4 Stunden Überschneidung mit der Zeitzone Dubai",
+      "quelle": "https://jobs.ashbyhq.com/iSpeedToLead/061227ec-4540-4b8f-9109-c2bb8aa2a2d6",
+      "datum": "2026-12-19"
+    },
+    "ablauf": null
+  },
+  "passt_fuer": "Erfahrene Produktentwickler, die allein vom Problem bis zum Betrieb liefern, mit sehr gutem Englisch",
+  "passt_nicht_fuer": "Leute, die eine fertige Spezifikation oder lange Einarbeitung brauchen",
+  "stimmen": {
+    "portal": "Glassdoor",
+    "note": 4.0,
+    "anzahl": 15,
+    "quelle": "https://www.glassdoor.com/Reviews/iSpeedToLead-Reviews-E5885148.htm",
+    "datum": "2026-12-19"
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "name": "zollsoft",
+  "datenname": "zollsoft GmbH",
+  "kurz": "Familiengeführter Hersteller der Praxissoftware tomedo aus Jena, rund 800 Beschäftigte.",
+  "kriterien": {
+    "entwicklung": {
+      "stufe": "Budget_oder_Karrierepfad",
+      "text": "Genannte Wege: technische Verantwortung, Produktmanagement oder Senior-Fachlaufbahn",
+      "quelle": "https://zollsoft.jobs.personio.com/job/2734242",
+      "datum": "2026-12-19"
+    },
+    "zukunft": {
+      "stufe": "Investoren_oder_Umsatz_belegt",
+      "text": "Rund 50 Millionen Euro Jahresumsatz 2025",
+      "quelle": "https://zollsoft.de/wp-content/uploads/factsheet-zollsoft-gmbh.pdf",
+      "datum": "2026-12-19"
+    },
+    "ki_arbeit": {
+      "stufe": "tägliches_Werkzeug",
+      "text": "Programmieren mit KI-Werkzeugen wie Claude Code oder Codex gehört zum Alltag",
+      "quelle": "https://zollsoft.jobs.personio.com/job/2734242",
+      "datum": "2026-12-19"
+    },
+    "remote": {
+      "stufe": "voll",
+      "text": "100 Prozent Homeoffice aus Deutschland",
+      "quelle": "https://zollsoft.jobs.personio.com/job/2734242",
+      "datum": "2026-12-19"
+    },
+    "ablauf": {
+      "stufe": "Schritte_beschrieben",
+      "text": "Sichtung der Unterlagen, Videogespräch, Probearbeit, Konditionsgespräch, Vertrag",
+      "quelle": "https://zollsoft.de/karriere/",
+      "datum": "2026-12-19",
+      "schritte": [
+        [
+          "Unterlagen",
+          "Sichtung"
+        ],
+        [
+          "Videogespräch",
+          "Kennenlernen"
+        ],
+        [
+          "Probearbeit",
+          "Jena oder remote"
+        ],
+        [
+          "Konditionen",
+          "telefonisch"
+        ],
+        [
+          "Vertrag",
+          "digital"
+        ]
+      ],
+      "dauer": ""
+    }
+  },
+  "passt_fuer": "Erfahrene Flutter-Entwickler mit fließendem Deutsch und Interesse an Desktop-Software",
+  "passt_nicht_fuer": "Leute ohne Flutter-Praxis oder ohne sehr gutes Deutsch",
+  "stimmen": {
+    "portal": "kununu",
+    "note": 4.4,
+    "anzahl": 171,
+    "quelle": "https://www.kununu.com/de/zollsoft1",
+    "datum": "2026-12-19"
+  }
+}

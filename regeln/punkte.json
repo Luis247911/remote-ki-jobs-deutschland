@@ -1,0 +1,61 @@
+{
+  "mindestens_bekannt": 3,
+  "kriterien": {
+    "entwicklung": {
+      "name": "Entwicklungsperspektive",
+      "max": 20,
+      "stufen": {
+        "Budget_plus_Lernzeit_oder_Karrierepfad": 20,
+        "Budget_oder_Karrierepfad": 12,
+        "allgemein_zugesagt": 4
+      }
+    },
+    "zukunft": {
+      "name": "Zukunft der Firma",
+      "max": 20,
+      "stufen": {
+        "profitabel": 20,
+        "Investoren_oder_Umsatz_belegt": 12,
+        "allgemein_beschrieben": 4
+      }
+    },
+    "stimmen": {
+      "name": "Mitarbeiterstimmen",
+      "max": 20,
+      "mindestens_bewertungen": 10,
+      "stufen": {
+        "Note_ab_4,5": 20,
+        "Note_ab_4,0": 16,
+        "Note_ab_3,5": 10,
+        "Note_ab_3,0": 5,
+        "Note_unter_3,0": 0
+      }
+    },
+    "ki_arbeit": {
+      "name": "KI im Alltag",
+      "max": 20,
+      "stufen": {
+        "Kern_der_Stelle_und_tägliches_Werkzeug": 20,
+        "Kern_der_Stelle": 14,
+        "tägliches_Werkzeug": 10
+      }
+    },
+    "remote": {
+      "name": "Remote",
+      "max": 10,
+      "stufen": {
+        "voll": 10,
+        "mit_vielen_Reisen_oder_Präsenztagen": 5
+      }
+    },
+    "ablauf": {
+      "name": "Bewerbungsablauf",
+      "max": 10,
+      "stufen": {
+        "Schritte_und_Dauer_beschrieben": 10,
+        "Schritte_beschrieben": 7,
+        "nur_teilweise_beschrieben": 3
+      }
+    }
+  }
+}

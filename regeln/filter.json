@@ -1,0 +1,30 @@
+{
+  "manifest": "https://storage.stapply.ai/jobs/v1/manifest.json",
+  "quellen": [
+    "personio",
+    "softgarden",
+    "join_com",
+    "ashby",
+    "greenhouse",
+    "lever",
+    "recruitee",
+    "teamtailor",
+    "workable",
+    "smartrecruiters",
+    "dvinci",
+    "coveto",
+    "bite"
+  ],
+  "max_alter_tage": 180,
+  "ki_im_titel": "\\b(AI|KI|LLM|GenAI|ML|Machine Learning|Agentic|Künstliche Intelligenz)\\b",
+  "technik_im_titel": "engineer|developer|entwickl|architect|architekt|programmier",
+  "entwicklung_im_titel": "software|developer|entwickler|full.?stack|backend|frontend",
+  "ki_werkzeug_im_text": "claude code|\\bcursor\\b|copilot|\\bcodex\\b|ai[- ]assisted|ki[- ]gestützt",
+  "remote_im_text": "100 ?% ?(remote|homeoffice|home office)|(full|fully|voll|vollständig|komplett|rein)[- ]?remote|remote[- ]first|remote (innerhalb|in|aus|within|from|across) (ganz )?(deutschland|germany|europa|europe|der eu|the eu)|deutschlandweit remote|remote deutschlandweit|\\(remote\\)",
+  "titel_ausschliessen": "sales|vertrieb|marketing|partner manager|trainer|dozent|praktik|intern\\b|internship|working student|werkstudent|talent pool|initiativ|ausbildung|consultant|recruit|business development|freelance",
+  "firma_ausschliessen": "jobgether|recruit|personalberatung|projekt 3t|hubside|10x team|anyone ai|upwork|gramian|workidentity|it studio rech|^kimchi$",
+  "remote_bestaetigt": "remote|homeoffice|home office|work from (home|anywhere)",
+  "hybrid_im_text": "hybrid|tage?( pro| die| /|/)? ?woche im (büro|office)|days? (per|a) week (in|at) (the|our) office",
+  "voll_remote_im_text": "100 ?% ?(remote|homeoffice|home office)|(full|fully|voll|vollständig|komplett|rein)[- ]?remote|remote[- ]first|remote (innerhalb|in|aus|within|from|across) (ganz )?(deutschland|germany|europa|europe|der eu|the eu)|deutschlandweit remote|remote deutschlandweit|\\(remote\\)|remote or hybrid|remote, hybrid|remote oder hybrid|work from anywhere|100% remote company",
+  "vermittler_im_text": "unser mandant|für unseren (kunden|mandanten)|im auftrag unseres|on behalf of our client|our client is"
+}

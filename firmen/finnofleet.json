@@ -1,0 +1,51 @@
+{
+  "name": "FINNOFLEET",
+  "datenname": "FINNOFLEET GmbH",
+  "kurz": "Software für Kreditprozesse von Banken und Finanzdienstleistern, laut Firma über 400 Fachleute und 500 Kunden.",
+  "kriterien": {
+    "entwicklung": {
+      "stufe": "allgemein_zugesagt",
+      "text": "Trainings, Workshops und individuelle Weiterbildungsangebote",
+      "quelle": "https://finnofleet.com/karriere/",
+      "datum": "2026-12-19"
+    },
+    "zukunft": {
+      "stufe": "allgemein_beschrieben",
+      "text": "Nennt über 30 Jahre Erfahrung und mehr als 500 Kunden",
+      "quelle": "https://finnofleet.com/karriere/",
+      "datum": "2026-12-19"
+    },
+    "ki_arbeit": {
+      "stufe": "Kern_der_Stelle_und_tägliches_Werkzeug",
+      "text": "GenAI- und Agentenlösungen für Kreditprozesse bauen. Vertrautheit mit KI-gestütztem Programmieren gefordert",
+      "quelle": "https://finnofleet.jobs.personio.com/job/2774857",
+      "datum": "2026-12-19"
+    },
+    "remote": {
+      "stufe": "mit_vielen_Reisen_oder_Präsenztagen",
+      "text": "Anzeige nennt Berlin Hybrid und an anderer Stelle hybrides oder remote Arbeiten. Umfang der Präsenz offen",
+      "quelle": "https://finnofleet.jobs.personio.com/job/2774857",
+      "datum": "2026-12-19"
+    },
+    "ablauf": {
+      "stufe": "Schritte_beschrieben",
+      "text": "Kennenlerngespräch remote oder vor Ort, danach Gespräch mit den fachlich Verantwortlichen",
+      "quelle": "https://finnofleet.com/karriere/",
+      "datum": "2026-12-19",
+      "schritte": [
+        [
+          "Kennenlernen",
+          "remote oder vor Ort"
+        ],
+        [
+          "Fachbereich",
+          "Rolle und Aufgaben"
+        ]
+      ],
+      "dauer": ""
+    }
+  },
+  "passt_fuer": "Python-Entwickler mit produktiver GenAI-Erfahrung und Deutsch ab B2",
+  "passt_nicht_fuer": "Leute, die garantiert vollständig remote arbeiten wollen",
+  "stimmen": null
+}

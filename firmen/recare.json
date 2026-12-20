@@ -1,0 +1,65 @@
+{
+  "name": "Recare",
+  "datenname": "Recare Deutschland GmbH",
+  "kurz": "Berliner Plattform für die Versorgungskoordination von Kliniken und Pflege, über 100 Beschäftigte.",
+  "kriterien": {
+    "entwicklung": {
+      "stufe": "Budget_plus_Lernzeit_oder_Karrierepfad",
+      "text": "Eigenes Lernbudget, regelmäßiges Feedback und klare Entwicklungspfade",
+      "quelle": "https://recareai.com/karriere",
+      "datum": "2026-12-19"
+    },
+    "zukunft": {
+      "stufe": "Investoren_oder_Umsatz_belegt",
+      "text": "Finanzierungsrunde über 37 Millionen Euro mit DNV als Lead-Investor",
+      "quelle": "https://recareai.com/ueber-uns",
+      "datum": "2026-12-19"
+    },
+    "ki_arbeit": {
+      "stufe": "Kern_der_Stelle_und_tägliches_Werkzeug",
+      "text": "Agentensysteme für Kliniken bauen; KI gehört laut Karriereseite zum Arbeitsalltag",
+      "quelle": "https://recareai.com/karriere",
+      "datum": "2026-12-19"
+    },
+    "remote": {
+      "stufe": "voll",
+      "text": "Vollständig remote in europäischer Zeitzone, auch aus Deutschland",
+      "quelle": "https://careers.recaresolutions.com/o/senior-aiml-engineer-mwd",
+      "datum": "2026-12-19"
+    },
+    "ablauf": {
+      "stufe": "Schritte_beschrieben",
+      "text": "Bewerbung, Gespräche mit Teammitgliedern, für manche Rollen eine kurze Aufgabe",
+      "quelle": "https://recareai.com/karriere",
+      "datum": "2026-12-19",
+      "schritte": [
+        [
+          "Bewerbung",
+          ""
+        ],
+        [
+          "Kennenlernen",
+          "Team und Führung"
+        ],
+        [
+          "Arbeitsprobe",
+          "je nach Rolle"
+        ],
+        [
+          "Entscheidung",
+          "mit Rückmeldung"
+        ]
+      ],
+      "dauer": ""
+    }
+  },
+  "passt_fuer": "Sehr erfahrene KI-Entwickler mit LLM-Produkten im Betrieb, die Teamkollegen anleiten wollen",
+  "passt_nicht_fuer": "Leute mit reiner Forschungs- oder Prototypenerfahrung",
+  "stimmen": {
+    "portal": "kununu",
+    "note": 4.3,
+    "anzahl": 35,
+    "quelle": "https://www.kununu.com/de/recare-deutschland",
+    "datum": "2026-12-19"
+  }
+}

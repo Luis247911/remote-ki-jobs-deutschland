@@ -1,0 +1,36 @@
+{
+  "name": "Customs Support",
+  "datenname": "Customs Support Group",
+  "kurz": "Europäischer Zolldienstleister, laut Anzeige in 15 Ländern aktiv.",
+  "kriterien": {
+    "entwicklung": null,
+    "zukunft": {
+      "stufe": "Investoren_oder_Umsatz_belegt",
+      "text": "Im Portfolio des Finanzinvestors Castik Capital",
+      "quelle": "https://www.castik.com/portfolio",
+      "datum": "2026-12-19"
+    },
+    "ki_arbeit": {
+      "stufe": "Kern_der_Stelle",
+      "text": "Agentenbasierte KI-Lösungen bauen und Sprachmodelle in bestehende Systeme integrieren",
+      "quelle": "https://customssupport.recruitee.com/o/ai-integration-automation-engineer-mwd-ger",
+      "datum": "2026-12-19"
+    },
+    "remote": {
+      "stufe": "voll",
+      "text": "Als Remote-Stelle geführt, mobiles Arbeiten und flexible Zeiten, Reisebereitschaft verlangt",
+      "quelle": "https://customssupport.recruitee.com/o/ai-integration-automation-engineer-mwd-ger",
+      "datum": "2026-12-19"
+    },
+    "ablauf": null
+  },
+  "passt_fuer": "Backend-Entwickler mit Studium, die KI-Automatisierung bis in den Betrieb bringen wollen",
+  "passt_nicht_fuer": "Leute ohne sehr gute Deutschkenntnisse oder ohne Reisebereitschaft",
+  "stimmen": {
+    "portal": "kununu",
+    "note": 2.6,
+    "anzahl": 21,
+    "quelle": "https://www.kununu.com/de/customs-support-deutschland4",
+    "datum": "2026-12-19"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "name": "Filigran",
+  "kurz": "Open-Source-Software für Cybersicherheit aus Frankreich, genutzt von über 6.000 Organisationen.",
+  "kriterien": {
+    "entwicklung": {
+      "stufe": "allgemein_zugesagt",
+      "text": "Unterstützung für Entwicklungsbedarf wird mit dem Ausbau der Programme ergänzt",
+      "quelle": "https://jobs.ashbyhq.com/filigran/078b3281-6e64-4c52-82c9-c20a73dcb2fa",
+      "datum": "2026-12-19"
+    },
+    "zukunft": {
+      "stufe": "Investoren_oder_Umsatz_belegt",
+      "text": "Series C über 58 Mio. Dollar im Oktober 2025, unter anderem Eurazeo, Accel, Insight Partners",
+      "quelle": "https://filigran.io/press-releases/filigran-announces-a-new-58-million-funding-round-to-accelerate-its-growth-and-international-expansion/",
+      "datum": "2026-12-19"
+    },
+    "ki_arbeit": {
+      "stufe": "Kern_der_Stelle_und_tägliches_Werkzeug",
+      "text": "KI-gestützte Entwicklung einführen, Coding-Agenten testen und selbst damit bauen",
+      "quelle": "https://jobs.ashbyhq.com/filigran/078b3281-6e64-4c52-82c9-c20a73dcb2fa",
+      "datum": "2026-12-19"
+    },
+    "remote": {
+      "stufe": "voll",
+      "text": "Remote zuerst, auch aus Deutschland. Zwei Treffen vor Ort im Jahr",
+      "quelle": "https://jobs.ashbyhq.com/filigran/078b3281-6e64-4c52-82c9-c20a73dcb2fa",
+      "datum": "2026-12-19"
+    },
+    "ablauf": null
+  },
+  "passt_fuer": "Sehr erfahrene Entwickler, die KI-Werkzeuge in großen Teams verankert haben",
+  "passt_nicht_fuer": "Leute mit wenigen Berufsjahren oder ohne eigene Praxis mit Coding-Agenten",
+  "stimmen": {
+    "portal": "Glassdoor",
+    "note": 4.5,
+    "anzahl": 22,
+    "quelle": "https://www.glassdoor.com/Overview/Working-at-Filigran-EI_IE10182061.11,19.htm",
+    "datum": "2026-12-19"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "name": "Mawave",
+  "datenname": "Mawave Marketing GmbH",
+  "kurz": "Social-Media-Agentur aus München mit über 200 Beschäftigten.",
+  "kriterien": {
+    "entwicklung": null,
+    "zukunft": {
+      "stufe": "allgemein_beschrieben",
+      "text": "Nennt über 200 Beschäftigte und knapp 200 Mio. € betreutes Werbebudget, keine eigenen Finanzzahlen",
+      "quelle": "https://mawave-marketing-gmbh.jobs.personio.com/job/2865902",
+      "datum": "2026-12-19"
+    },
+    "ki_arbeit": {
+      "stufe": "Kern_der_Stelle_und_tägliches_Werkzeug",
+      "text": "Interne KI-Werkzeuge mit LLMs und Agenten bauen, Code entsteht oft mit KI-Hilfe",
+      "quelle": "https://mawave-marketing-gmbh.jobs.personio.com/job/2865902",
+      "datum": "2026-12-19"
+    },
+    "remote": {
+      "stufe": "voll",
+      "text": "Vollständig remote möglich, Reisekosten für regelmäßige Bürobesuche werden übernommen",
+      "quelle": "https://mawave-marketing-gmbh.jobs.personio.com/job/2865902",
+      "datum": "2026-12-19"
+    },
+    "ablauf": null
+  },
+  "passt_fuer": "Entwickler mit Produktblick, die interne KI-Werkzeuge allein von der Idee bis zum Betrieb tragen",
+  "passt_nicht_fuer": "Leute, die reine Backend-Arbeit oder ein größeres Entwicklerteam suchen",
+  "stimmen": {
+    "portal": "kununu",
+    "note": 4.4,
+    "anzahl": 87,
+    "quelle": "https://www.kununu.com/de/mawave-marketing",
+    "datum": "2026-12-19"
+  }
+}

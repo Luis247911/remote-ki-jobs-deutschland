@@ -1,0 +1,69 @@
+{
+  "name": "Caspar Health",
+  "datenname": "goreha.jobs.personio.com",
+  "kurz": "Plattform für digitale medizinische Rehabilitation aus Berlin, rund 200 Beschäftigte.",
+  "kriterien": {
+    "entwicklung": {
+      "stufe": "Budget_oder_Karrierepfad",
+      "text": "Budget für Weiterbildung, Konferenzen und Coaching",
+      "quelle": "https://goreha.jobs.personio.com/job/2855299",
+      "datum": "2026-12-19"
+    },
+    "zukunft": {
+      "stufe": "Investoren_oder_Umsatz_belegt",
+      "text": "Finanzierungsrunde über 9 Mio. € mit Frog Capital als Lead-Investor",
+      "quelle": "https://www.caspar-health.de/press-articles/caspar-health-streicht-9-mio-euro-investment-ein",
+      "datum": "2026-12-19"
+    },
+    "ki_arbeit": {
+      "stufe": "Kern_der_Stelle_und_tägliches_Werkzeug",
+      "text": "LLM-Anwendungen und Agentenabläufe bauen, Erfahrung mit agentischem Programmieren gefragt",
+      "quelle": "https://goreha.jobs.personio.com/job/2855299",
+      "datum": "2026-12-19"
+    },
+    "remote": {
+      "stufe": "voll",
+      "text": "Remote-first innerhalb Deutschlands, Büro in Berlin freiwillig",
+      "quelle": "https://goreha.jobs.personio.com/job/2855299",
+      "datum": "2026-12-19"
+    },
+    "ablauf": {
+      "stufe": "Schritte_beschrieben",
+      "text": "Kennenlernen per Video, Fachaustausch, je nach Rolle Aufgabe, Teamgespräch, Angebot. Zur Bewerbung gehört ein kurzes Video",
+      "quelle": "https://www.caspar-health.de/karriere",
+      "datum": "2026-12-19",
+      "schritte": [
+        [
+          "Kennenlernen",
+          "Videocall"
+        ],
+        [
+          "Fachaustausch",
+          ""
+        ],
+        [
+          "Business Case",
+          "je nach Rolle"
+        ],
+        [
+          "Cultural Fit",
+          "mit dem Team"
+        ],
+        [
+          "Angebot",
+          "digital"
+        ]
+      ],
+      "dauer": ""
+    }
+  },
+  "passt_fuer": "Senior-Entwickler mit Ruby on Rails, die Produktentscheidungen mitprägen wollen",
+  "passt_nicht_fuer": "Leute ohne Rails-Erfahrung oder ohne Lust auf Präsentieren und Abstimmen",
+  "stimmen": {
+    "portal": "kununu",
+    "note": 4.1,
+    "anzahl": 39,
+    "quelle": "https://www.kununu.com/de/caspar-health1",
+    "datum": "2026-12-19"
+  }
+}

@@ -1,0 +1,64 @@
+{
+ "name": "plancraft",
+ "kurz": "Software für Handwerksbetriebe aus Hamburg, über 30.000 Nutzer.",
+ "kriterien": {
+  "entwicklung": {
+   "stufe": "Budget_plus_Lernzeit_oder_Karrierepfad",
+   "text": "1.500 € Lernbudget im Jahr, 2 bezahlte Bildungstage, Entwicklungsgespräche alle 6 Monate",
+   "quelle": "https://jobs.ashbyhq.com/plancraft/29c227fb-b91c-41e2-8fd8-5765fd6829cb",
+   "datum": "2026-12-19"
+  },
+  "zukunft": {
+   "stufe": "Investoren_oder_Umsatz_belegt",
+   "text": "Investoren wie Headline und Creandum, Ausbau in Europa",
+   "quelle": "https://jobs.ashbyhq.com/plancraft/29c227fb-b91c-41e2-8fd8-5765fd6829cb",
+   "datum": "2026-12-19"
+  },
+  "ki_arbeit": {
+   "stufe": "Kern_der_Stelle_und_tägliches_Werkzeug",
+   "text": "Agentenfunktionen im Produkt und KI-Werkzeuge wie Cursor oder Claude Code in der Entwicklung",
+   "quelle": "https://jobs.ashbyhq.com/plancraft/29c227fb-b91c-41e2-8fd8-5765fd6829cb",
+   "datum": "2026-12-19"
+  },
+  "remote": {
+   "stufe": "voll",
+   "text": "Frei wählbar: remote in Deutschland, hybrid oder im Büro. Die letzte Bewerbungsrunde ist in Hamburg",
+   "quelle": "https://jobs.ashbyhq.com/plancraft/29c227fb-b91c-41e2-8fd8-5765fd6829cb",
+   "datum": "2026-12-19"
+  },
+  "ablauf": {
+   "stufe": "Schritte_und_Dauer_beschrieben",
+   "text": "1 bis 2 Kennenlerngespräche (je 30 Min.), Aufgabe (1 Woche Zeit), Vertiefung (60 bis 90 Min.), Team treffen in Hamburg (90 bis 120 Min.). Insgesamt etwa 4 Wochen",
+   "quelle": "https://plancraft.com/en-gb/jobs",
+   "datum": "2026-12-19",
+   "schritte": [
+    [
+     "Kennenlernen",
+     "1 bis 2 Gespräche, je 30 Min."
+    ],
+    [
+     "Aufgabe",
+     "1 Woche Zeit"
+    ],
+    [
+     "Vertiefung",
+     "60 bis 90 Min."
+    ],
+    [
+     "Team in Hamburg",
+     "90 bis 120 Min."
+    ]
+   ],
+   "dauer": "etwa 4 Wochen"
+  }
+ },
+ "passt_fuer": "Erfahrene Entwickler, die Architektur prägen wollen, ohne Personal zu führen",
+ "passt_nicht_fuer": "Leute, die nur ein enges Spezialgebiet suchen",
+ "stimmen": {
+  "portal": "kununu",
+  "note": 4.5,
+  "anzahl": 26,
+  "quelle": "https://www.kununu.com/de/plancraft1",
+  "datum": "2026-12-19"
+ }
+}

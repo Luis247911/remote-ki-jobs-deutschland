@@ -1,0 +1,61 @@
+{
+  "name": "Leadvise Reply",
+  "datenname": "Leadvise Reply GmbH",
+  "kurz": "Managementberatung der Reply Gruppe in Deutschland mit eigener KI-Plattform Huacaya.",
+  "kriterien": {
+    "entwicklung": {
+      "stufe": "allgemein_zugesagt",
+      "text": "Weiterbildung und Zertifizierungen werden genannt",
+      "quelle": "https://leadvisereplygmbh.recruitee.com/o/ai-platform-engineer-mwd",
+      "datum": "2026-12-19"
+    },
+    "zukunft": {
+      "stufe": "Investoren_oder_Umsatz_belegt",
+      "text": "Teil der Reply Gruppe: 2025 rund 2,48 Milliarden € Umsatz und 251 Millionen € Konzerngewinn",
+      "quelle": "https://www.reply.com/en/newsroom/financial-news/shareholders-meeting-approves-the-2025-financial-statements",
+      "datum": "2026-12-19"
+    },
+    "ki_arbeit": {
+      "stufe": "Kern_der_Stelle",
+      "text": "LLMs trainieren, anpassen und bereitstellen, KI-Plattform weiterentwickeln",
+      "quelle": "https://leadvisereplygmbh.recruitee.com/o/ai-platform-engineer-mwd",
+      "datum": "2026-12-19"
+    },
+    "remote": {
+      "stufe": "voll",
+      "text": "Als Homeoffice ausgeschrieben, mehrere Städte wählbar",
+      "quelle": "https://leadvisereplygmbh.recruitee.com/o/ai-platform-engineer-mwd",
+      "datum": "2026-12-19"
+    },
+    "ablauf": {
+      "stufe": "nur_teilweise_beschrieben",
+      "text": "Für Reply allgemein: Bewerbung, Rückmeldung, Jobinterview",
+      "quelle": "https://www.reply.com/de/about/careers/de/professional",
+      "datum": "2026-12-19",
+      "schritte": [
+        [
+          "Bewerbung",
+          ""
+        ],
+        [
+          "Rückmeldung",
+          ""
+        ],
+        [
+          "Jobinterview",
+          ""
+        ]
+      ],
+      "dauer": ""
+    }
+  },
+  "passt_fuer": "Entwickler mit Mathematik- oder Informatikstudium, LLM-Kenntnissen, sehr gutem Deutsch und Freude an Kundenarbeit",
+  "passt_nicht_fuer": "Leute, die ohne Kundenkontakt an einem einzigen Produkt arbeiten wollen",
+  "stimmen": {
+    "portal": "kununu",
+    "note": 4.1,
+    "anzahl": 30,
+    "quelle": "https://www.kununu.com/de/leadvise",
+    "datum": "2026-12-19"
+  }
+}

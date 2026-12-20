@@ -1,0 +1,59 @@
+{
+  "name": "SIMCON",
+  "kurz": "Simulationssoftware für den Kunststoffspritzguss aus Würselen, rund 40 Beschäftigte.",
+  "kriterien": {
+    "entwicklung": null,
+    "zukunft": {
+      "stufe": "Investoren_oder_Umsatz_belegt",
+      "text": "Wachstumsinvestor Fortino Capital hat 2024 die Mehrheit übernommen",
+      "quelle": "https://www.fortinocapital.com/news/fortino-capital-invests-simcon-help-engineers-achieve-better-results",
+      "datum": "2026-12-19"
+    },
+    "ki_arbeit": {
+      "stufe": "Kern_der_Stelle_und_tägliches_Werkzeug",
+      "text": "Plattform für ein eigenes KI-Physikmodell bauen. Coding-Agenten sind fester Teil der Arbeitsweise",
+      "quelle": "https://simcon.jobs.personio.com/job/2701942",
+      "datum": "2026-12-19"
+    },
+    "remote": {
+      "stufe": "voll",
+      "text": "Remote aus Deutschland oder Büro, gelegentliche Reisen zu Teamevents und Terminen",
+      "quelle": "https://simcon.jobs.personio.com/job/2701942",
+      "datum": "2026-12-19"
+    },
+    "ablauf": {
+      "stufe": "Schritte_beschrieben",
+      "text": "Gespräch mit HR, fachliches Interview, Kennenlernen des Teams, Angebot. Erste Rückmeldung meist binnen 14 Tagen",
+      "quelle": "https://www.simcon.ai/de/karriere",
+      "datum": "2026-12-19",
+      "schritte": [
+        [
+          "Anruf HR",
+          "kurz"
+        ],
+        [
+          "Fachinterview",
+          "je nach Stelle"
+        ],
+        [
+          "Team kennenlernen",
+          ""
+        ],
+        [
+          "Angebot",
+          ""
+        ]
+      ],
+      "dauer": ""
+    }
+  },
+  "passt_fuer": "ML- oder Plattformentwickler ab 3 Jahren mit Python, Cloud und Erfahrung im Modellbetrieb",
+  "passt_nicht_fuer": "Leute, die vor allem selbst modellieren wollen",
+  "stimmen": {
+    "portal": "kununu",
+    "note": 4.3,
+    "anzahl": 27,
+    "quelle": "https://www.kununu.com/de/simcon-kunststofftechnische-software1",
+    "datum": "2026-12-19"
+  }
+}

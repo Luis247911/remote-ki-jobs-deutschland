@@ -1,0 +1,41 @@
+{
+  "name": "act digital",
+  "datenname": "ACT DIGITAL Deutschland GmbH",
+  "kurz": "IT-Dienstleister, der unter anderem für den öffentlichen Sektor arbeitet, Konzern mit über 5.000 Beschäftigten.",
+  "kriterien": {
+    "entwicklung": {
+      "stufe": "allgemein_zugesagt",
+      "text": "Den KI-Teil der Stelle soll man im Team lernen",
+      "quelle": "https://act-digital-deutschland.jobs.personio.com/job/2906166",
+      "datum": "2026-12-19"
+    },
+    "zukunft": {
+      "stufe": "Investoren_oder_Umsatz_belegt",
+      "text": "Konzern nennt 250 Mio. € Umsatz und über 5.000 Beschäftigte",
+      "quelle": "https://presseagence.fr/paris-alter-solutions-devient-act-digital/",
+      "datum": "2026-12-19"
+    },
+    "ki_arbeit": {
+      "stufe": "Kern_der_Stelle",
+      "text": "CI/CD und Betrieb für eine zentrale KI-Plattform der Bundesverwaltung",
+      "quelle": "https://act-digital-deutschland.jobs.personio.com/job/2906166",
+      "datum": "2026-12-19"
+    },
+    "remote": {
+      "stufe": "voll",
+      "text": "100 % remote innerhalb Deutschlands, einzelne Termine vor Ort möglich",
+      "quelle": "https://act-digital-deutschland.jobs.personio.com/job/2906166",
+      "datum": "2026-12-19"
+    },
+    "ablauf": null
+  },
+  "passt_fuer": "DevOps-Erfahrene mit Kubernetes und sehr gutem Deutsch, die für Behörden arbeiten wollen",
+  "passt_nicht_fuer": "Leute ohne Wohnsitz in Deutschland oder ohne Bereitschaft zur Sicherheitsüberprüfung",
+  "stimmen": {
+    "portal": "kununu",
+    "note": 3.7,
+    "anzahl": 43,
+    "quelle": "https://www.kununu.com/de/act-digital-deutschland",
+    "datum": "2026-12-19"
+  }
+}

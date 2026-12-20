@@ -1,0 +1,57 @@
+{
+  "name": "Grouplink IT Solutions",
+  "datenname": "Grouplink IT Solutions GmbH",
+  "kurz": "IT-Dienstleister mit Standort Bremen, Teil der Grouplink-Gruppe, rund 180 Mitarbeitende.",
+  "kriterien": {
+    "entwicklung": {
+      "stufe": "allgemein_zugesagt",
+      "text": "Individuelle Weiterbildungen und eigenes Budget zum Experimentieren mit KI zugesagt",
+      "quelle": "https://netzlink.jobs.personio.com/job/2940694",
+      "datum": "2026-12-19"
+    },
+    "zukunft": {
+      "stufe": "Investoren_oder_Umsatz_belegt",
+      "text": "Gruppe mehrheitlich beim Schweizer Finanzinvestor Patrimonium, rund 250 Mitarbeitende",
+      "quelle": "https://www.channelpartner.de/article/4051242/grouplink-gruppe-erweitert-geschaftsleitung-mit-mike-wagner.html",
+      "datum": "2026-12-19"
+    },
+    "ki_arbeit": {
+      "stufe": "Kern_der_Stelle_und_tägliches_Werkzeug",
+      "text": "Agenten in Produktion bringen und Funktionen mit KI-Agenten im täglichen Ablauf entwickeln",
+      "quelle": "https://netzlink.jobs.personio.com/job/2940694",
+      "datum": "2026-12-19"
+    },
+    "remote": {
+      "stufe": "voll",
+      "text": "Hybrid oder vollständig remote, je nach Wohnort und Projekt",
+      "quelle": "https://netzlink.jobs.personio.com/job/2940694",
+      "datum": "2026-12-19"
+    },
+    "ablauf": {
+      "stufe": "Schritte_beschrieben",
+      "text": "Erstes Kennenlernen und fachlicher Austausch mit dem Team",
+      "quelle": "https://grouplink.de/karriere/",
+      "datum": "2026-12-19",
+      "schritte": [
+        [
+          "Kennenlernen",
+          ""
+        ],
+        [
+          "Fachgespräch",
+          "mit dem Team"
+        ]
+      ],
+      "dauer": ""
+    }
+  },
+  "passt_fuer": "Entwickler mit mindestens 3 Jahren Praxis, die mit KI-Agenten arbeiten",
+  "passt_nicht_fuer": "Berufsanfänger und Leute ohne sehr gute Deutschkenntnisse",
+  "stimmen": {
+    "portal": "kununu",
+    "note": 3.8,
+    "anzahl": 69,
+    "quelle": "https://www.kununu.com/de/grouplink",
+    "datum": "2026-12-19"
+  }
+}

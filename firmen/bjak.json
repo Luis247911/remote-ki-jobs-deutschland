@@ -1,0 +1,56 @@
+{
+  "name": "BJAK",
+  "datenname": "Bjak",
+  "kurz": "Online-Versicherungsplattform aus Malaysia, die Finanz-Apps mit KI baut, rund 200 Beschäftigte.",
+  "kriterien": {
+    "entwicklung": null,
+    "zukunft": {
+      "stufe": "profitabel",
+      "text": "Laut Gründer seit 2019 profitabel und kaum verschuldet, ohne veröffentlichte Zahlen",
+      "quelle": "https://amp.insurancejournal.com/news/international/2025/12/16/851238.htm",
+      "datum": "2026-12-19"
+    },
+    "ki_arbeit": {
+      "stufe": "Kern_der_Stelle",
+      "text": "KI-Stellen bauen Agenten, Retrieval und Automatisierungen für Finanzabläufe",
+      "quelle": "https://jobs.ashbyhq.com/bjakcareer/08b116b5-2b8d-49c8-9a43-3f84ea1623d2",
+      "datum": "2026-12-19"
+    },
+    "remote": {
+      "stufe": "voll",
+      "text": "Remote, Wohnsitz in Deutschland ist Voraussetzung",
+      "quelle": "https://jobs.ashbyhq.com/bjakcareer/08b116b5-2b8d-49c8-9a43-3f84ea1623d2",
+      "datum": "2026-12-19"
+    },
+    "ablauf": {
+      "stufe": "Schritte_und_Dauer_beschrieben",
+      "text": "Online-Test oder Praxisaufgabe, Fachinterview, Runde mit dem CEO. Bei starken Profilen Angebot innerhalb einer Woche",
+      "quelle": "https://jobs.ashbyhq.com/bjakcareer/08b116b5-2b8d-49c8-9a43-3f84ea1623d2",
+      "datum": "2026-12-19",
+      "schritte": [
+        [
+          "Test oder Aufgabe",
+          ""
+        ],
+        [
+          "Fachinterview",
+          ""
+        ],
+        [
+          "CEO-Runde",
+          ""
+        ]
+      ],
+      "dauer": "etwa 1 Woche bei starken Profilen"
+    }
+  },
+  "passt_fuer": "Entwickler mit nachweislich ausgelieferten Produkten, die schnell und eigenständig arbeiten",
+  "passt_nicht_fuer": "Leute, die fertig ausformulierte Aufgaben und ein ruhiges Tempo suchen",
+  "stimmen": {
+    "portal": "Glassdoor",
+    "note": 2.5,
+    "anzahl": 191,
+    "quelle": "https://www.glassdoor.com/Reviews/BJAK-Reviews-E3055055.htm",
+    "datum": "2026-12-19"
+  }
+}

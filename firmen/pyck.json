@@ -1,0 +1,60 @@
+{
+  "name": "pyck",
+  "datenname": "pyck.jobs.personio.com",
+  "kurz": "Startup aus Schwäbisch Hall mit Lagersoftware auf offenem Kern, gegründet 2023.",
+  "kriterien": {
+    "entwicklung": null,
+    "zukunft": {
+      "stufe": "Investoren_oder_Umsatz_belegt",
+      "text": "Seed-Runde über 2,6 Mio. €, angeführt von IRIS",
+      "quelle": "https://www.iris.vc/articles/pyck-raises-eu2-6m-to-reinvent-warehousing-software-with-open-source-and-ai",
+      "datum": "2026-12-19"
+    },
+    "ki_arbeit": {
+      "stufe": "tägliches_Werkzeug",
+      "text": "Entwicklung mit Coding-Agenten und Werkzeugen wie Claude Code oder Cursor",
+      "quelle": "https://pyck.jobs.personio.com/job/2874869",
+      "datum": "2026-12-19"
+    },
+    "remote": {
+      "stufe": "voll",
+      "text": "Remote zuerst, Stellen für ganz Deutschland ausgeschrieben",
+      "quelle": "https://pyck.jobs.personio.com/job/2874869",
+      "datum": "2026-12-19"
+    },
+    "ablauf": {
+      "stufe": "Schritte_beschrieben",
+      "text": "Erstes Gespräch ohne Anschreiben, Gründergespräch, fachliche Vertiefung ohne Hausaufgabe, dann Entscheidung",
+      "quelle": "https://pyck.ai/jobs",
+      "datum": "2026-12-19",
+      "schritte": [
+        [
+          "Erstgespräch",
+          ""
+        ],
+        [
+          "Gründergespräch",
+          ""
+        ],
+        [
+          "Vertiefung",
+          "mit dem Team"
+        ],
+        [
+          "Entscheidung",
+          ""
+        ]
+      ],
+      "dauer": ""
+    }
+  },
+  "passt_fuer": "Entwickler, die mit KI-Werkzeugen bauen und gern direkt mit Kunden arbeiten",
+  "passt_nicht_fuer": "Leute, die ohne Kundenkontakt nur am Produktkern arbeiten wollen",
+  "stimmen": {
+    "portal": "kununu",
+    "note": 4.7,
+    "anzahl": 3,
+    "quelle": "https://www.kununu.com/de/pyck",
+    "datum": "2026-12-19"
+  }
+}

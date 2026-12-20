@@ -1,0 +1,57 @@
+{
+  "name": "mediserv Bank",
+  "datenname": "mediserv Bank GmbH",
+  "kurz": "Inhabergeführte Bank aus Saarbrücken für Abrechnung von Arzt- und Klinikleistungen, seit über 25 Jahren.",
+  "kriterien": {
+    "entwicklung": {
+      "stufe": "allgemein_zugesagt",
+      "text": "Vielfältige fachliche Weiterentwicklung zugesagt, ohne Budget",
+      "quelle": "https://mediserv-bank-gmbh.jobs.personio.com/job/2893040",
+      "datum": "2026-12-19"
+    },
+    "zukunft": {
+      "stufe": "allgemein_beschrieben",
+      "text": "Familienunternehmen mit über 25 Jahren am Markt, sieht sich auf Stabilität und Wachstum",
+      "quelle": "https://mediserv-bank-gmbh.jobs.personio.com/job/2893040",
+      "datum": "2026-12-19"
+    },
+    "ki_arbeit": {
+      "stufe": "tägliches_Werkzeug",
+      "text": "KI und Coding-Agenten sind Standard in der Entwicklung",
+      "quelle": "https://mediserv-bank-gmbh.jobs.personio.com/job/2893040",
+      "datum": "2026-12-19"
+    },
+    "remote": {
+      "stufe": "voll",
+      "text": "Je nach Wohnort vollständig remote möglich",
+      "quelle": "https://mediserv-bank-gmbh.jobs.personio.com/job/2893040",
+      "datum": "2026-12-19"
+    },
+    "ablauf": {
+      "stufe": "Schritte_beschrieben",
+      "text": "Kurzes Kennenlerngespräch, danach Besuch im Büro mit Team",
+      "quelle": "https://mediserv-bank-gmbh.jobs.personio.com/job/2893040",
+      "datum": "2026-12-19",
+      "schritte": [
+        [
+          "Kennenlernen",
+          "kurzes Gespräch"
+        ],
+        [
+          "Besuch im Büro",
+          "Team treffen"
+        ]
+      ],
+      "dauer": ""
+    }
+  },
+  "passt_fuer": "Erfahrene Full-Stack-Entwickler für C# und TypeScript, die stark mit Coding-Agenten arbeiten",
+  "passt_nicht_fuer": "Berufsanfänger und Leute ohne verhandlungssicheres Deutsch",
+  "stimmen": {
+    "portal": "kununu",
+    "note": 3.8,
+    "anzahl": 86,
+    "quelle": "https://www.kununu.com/de/mediservbank",
+    "datum": "2026-12-19"
+  }
+}
