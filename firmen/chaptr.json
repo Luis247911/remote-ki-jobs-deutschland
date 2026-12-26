@@ -1,0 +1,35 @@
+{
+  "name": "CHAPTR (Holtzbrinck)",
+  "datenname": "Holtzbrinck",
+  "kurz": "KI-Start-up der Verlagsgruppe Holtzbrinck, gegründet 2022.",
+  "kriterien": {
+    "entwicklung": {
+      "stufe": "Budget_oder_Karrierepfad",
+      "text": "Budget für Lernen und Entwicklung",
+      "quelle": "https://holtzbrinck-careers.softgarden.io/job/69217477",
+      "datum": "2026-12-26"
+    },
+    "zukunft": {
+      "stufe": "Investoren_oder_Umsatz_belegt",
+      "text": "Gehört zur Verlagsgruppe Holtzbrinck, die das Start-up finanziert",
+      "quelle": "https://holtzbrinck-careers.softgarden.io/job/69217477",
+      "datum": "2026-12-26"
+    },
+    "ki_arbeit": {
+      "stufe": "Kern_der_Stelle",
+      "text": "KI-Produkte von der Auswahl der Modelle bis zum Betrieb in der Cloud bauen",
+      "quelle": "https://holtzbrinck-careers.softgarden.io/job/69217477",
+      "datum": "2026-12-26"
+    },
+    "remote": {
+      "stufe": "voll",
+      "text": "100 % remote",
+      "quelle": "https://holtzbrinck-careers.softgarden.io/job/69217477",
+      "datum": "2026-12-26"
+    },
+    "ablauf": null
+  },
+  "passt_fuer": "Erfahrene Entwickler, die KI-Funktionen vom Entwurf bis zum Betrieb verantworten",
+  "passt_nicht_fuer": "Berufseinsteiger, gesucht wird auf Senior-Niveau",
+  "stimmen": null
+}

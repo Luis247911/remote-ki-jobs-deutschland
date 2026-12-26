@@ -10,7 +10,7 @@
 ## Offene Stellen
 
 - [AI Staff Application Security Engineer | Germany | Remote](https://job-boards.greenhouse.io/grafanalabs/jobs/6285000004)
-- [Staff Machine Learning Engineer - AI Models, Grafana AI/ML | Germany | Remote](https://job-boards.greenhouse.io/grafanalabs/jobs/6296988004)
+- [Staff AI Engineer, Grafana AI/ML | Germany | Remote](https://job-boards.greenhouse.io/grafanalabs/jobs/6278546004)
 
 ## Alle Angaben mit Quellen
 

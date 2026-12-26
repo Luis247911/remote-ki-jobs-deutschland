@@ -1,5 +1,5 @@
 {
-  "stand": "2026-12-18",
+  "stand": "2026-12-25",
   "offenlegung": "Luis Hornburg ist HR Manager bei der Everlast Consulting GmbH. Die Liste enthält Eigenwerbung.",
   "wertung": "regeln/punkte.json",
   "firmen": [
@@ -20,6 +20,26 @@
       ]
     },
     {
+      "firma": "Lease a Bike Deutschland GmbH",
+      "platz": 2,
+      "punkte": 92,
+      "bekannt": 6,
+      "profil": "profile/lease-a-bike.md",
+      "remote": "voll",
+      "stellen": [
+        {
+          "titel": "Lead AI Platform Engineer (m/f/d)",
+          "quelle": "https://lease-a-bike.softgarden.io/job/68322318",
+          "stand": "2026-12-25"
+        },
+        {
+          "titel": "Senior Machine Learning & AI Engineer (m/f/d)",
+          "quelle": "https://lease-a-bike.softgarden.io/job/68322003",
+          "stand": "2026-12-25"
+        }
+      ]
+    },
+    {
       "firma": "plancraft",
       "platz": 2,
       "punkte": 92,
@@ -30,22 +50,7 @@
         {
           "titel": "Staff Engineer (f/m/d) AI",
           "quelle": "https://jobs.ashbyhq.com/plancraft/29c227fb-b91c-41e2-8fd8-5765fd6829cb",
-          "stand": "2026-12-18"
-        }
-      ]
-    },
-    {
-      "firma": "Qonto",
-      "platz": 3,
-      "punkte": 88,
-      "bekannt": 6,
-      "profil": "profile/qonto.md",
-      "remote": "voll",
-      "stellen": [
-        {
-          "titel": "Machine Learning Engineer for AI Engines",
-          "quelle": "https://jobs.ashbyhq.com/qonto/8173f940-20f8-4799-8b05-18b33664a809",
-          "stand": "2026-12-18"
+          "stand": "2026-12-25"
         }
       ]
     },
@@ -60,7 +65,7 @@
         {
           "titel": "Senior AI/ML Engineer (m/w/d)",
           "quelle": "https://careers.recaresolutions.com/o/senior-aiml-engineer-mwd",
-          "stand": "2026-12-18"
+          "stand": "2026-12-25"
         }
       ]
     },
@@ -75,12 +80,12 @@
         {
           "titel": "Senior Applied ML Engineer | Kimchi (Model Router)",
           "quelle": "https://cast.ai/careers/apply/?gh_jid=4451280009",
-          "stand": "2026-12-18"
+          "stand": "2026-12-25"
         },
         {
           "titel": "Senior ML Engineer | Kimchi (Inference Stack Optimization)",
           "quelle": "https://cast.ai/careers/apply/?gh_jid=4451243009",
-          "stand": "2026-12-18"
+          "stand": "2026-12-25"
         }
       ]
     },
@@ -95,7 +100,22 @@
         {
           "titel": "Senior Product Engineer -  Backend & AI (all identities)",
           "quelle": "https://goreha.jobs.personio.com/job/2855299",
-          "stand": "2026-12-18"
+          "stand": "2026-12-25"
+        }
+      ]
+    },
+    {
+      "firma": "GovRadar",
+      "platz": 7,
+      "punkte": 74,
+      "bekannt": 6,
+      "profil": "profile/govradar.md",
+      "remote": "voll",
+      "stellen": [
+        {
+          "titel": "Engineering Manager Schwerpunkt Frontend (w/m/d)",
+          "quelle": "https://karriere.govradar.net/jobs/8379834-engineering-manager-schwerpunkt-frontend-w-m-d",
+          "stand": "2026-12-25"
         }
       ]
     },
@@ -110,18 +130,18 @@
         {
           "titel": "AI Staff Application Security Engineer | Germany | Remote",
           "quelle": "https://job-boards.greenhouse.io/grafanalabs/jobs/6285000004",
-          "stand": "2026-12-18"
+          "stand": "2026-12-25"
         },
         {
-          "titel": "Staff Machine Learning Engineer - AI Models, Grafana AI/ML | Germany | Remote",
-          "quelle": "https://job-boards.greenhouse.io/grafanalabs/jobs/6296988004",
-          "stand": "2026-12-18"
+          "titel": "Staff AI Engineer, Grafana AI/ML | Germany | Remote",
+          "quelle": "https://job-boards.greenhouse.io/grafanalabs/jobs/6278546004",
+          "stand": "2026-12-25"
         }
       ]
     },
     {
       "firma": "n8n",
-      "platz": 8,
+      "platz": 9,
       "punkte": 73,
       "bekannt": 6,
       "profil": "profile/n8n.md",
@@ -130,13 +150,13 @@
         {
           "titel": "Staff Platform Engineer, Agentic Engineering",
           "quelle": "https://jobs.ashbyhq.com/n8n/24ad7d68-fac9-476c-b9fa-3410d73a6d7d",
-          "stand": "2026-12-18"
+          "stand": "2026-12-25"
         }
       ]
     },
     {
       "firma": "inovex",
-      "platz": 9,
+      "platz": 10,
       "punkte": 71,
       "bekannt": 6,
       "profil": "profile/inovex.md",
@@ -145,13 +165,13 @@
         {
           "titel": "Software Engineer* Fullstack",
           "quelle": "https://inovex.recruitee.com/o/software-engineer-full-stack",
-          "stand": "2026-12-18"
+          "stand": "2026-12-25"
         }
       ]
     },
     {
       "firma": "smartclip",
-      "platz": 10,
+      "platz": 11,
       "punkte": 69,
       "bekannt": 6,
       "profil": "profile/smartclip.md",
@@ -160,13 +180,13 @@
         {
           "titel": "AI-First Frontend Engineer (w/m/d)",
           "quelle": "https://careers.smartclip.tv/jobs/8872136-ai-first-frontend-engineer-w-m-d",
-          "stand": "2026-12-18"
+          "stand": "2026-12-25"
         }
       ]
     },
     {
       "firma": "SYNQONY",
-      "platz": 10,
+      "platz": 11,
       "punkte": 69,
       "bekannt": 6,
       "profil": "profile/synqony.md",
@@ -175,13 +195,13 @@
         {
           "titel": "AI ENGINEER (m/w/d)",
           "quelle": "https://synqony-gmbh.jobs.personio.com/job/2884585",
-          "stand": "2026-12-18"
+          "stand": "2026-12-25"
         }
       ]
     },
     {
       "firma": "easybill",
-      "platz": 12,
+      "platz": 13,
       "punkte": 67,
       "bekannt": 6,
       "profil": "profile/easybill.md",
@@ -190,13 +210,13 @@
         {
           "titel": "Senior Software Engineer (PHP, TypeScript, Node.js) m/w/d",
           "quelle": "https://join.com/companies/easybill/jobs/17048226-senior-software-engineer-php-typescript-node-js-m-w-d",
-          "stand": "2026-12-18"
+          "stand": "2026-12-25"
         }
       ]
     },
     {
       "firma": "zollsoft",
-      "platz": 12,
+      "platz": 13,
       "punkte": 67,
       "bekannt": 6,
       "profil": "profile/zollsoft.md",
@@ -205,13 +225,13 @@
         {
           "titel": "Senior Dart / Flutter Entwickler – Desktop (m/w/d) – full remote möglich",
           "quelle": "https://zollsoft.jobs.personio.com/job/2734242",
-          "stand": "2026-12-18"
+          "stand": "2026-12-25"
         }
       ]
     },
     {
       "firma": "Filigran",
-      "platz": 14,
+      "platz": 15,
       "punkte": 66,
       "bekannt": 5,
       "profil": "profile/filigran.md",
@@ -220,13 +240,13 @@
         {
           "titel": "Senior Software Engineer — AI-Native Engineering (XTM Foundation)",
           "quelle": "https://jobs.ashbyhq.com/filigran/078b3281-6e64-4c52-82c9-c20a73dcb2fa",
-          "stand": "2026-12-18"
+          "stand": "2026-12-25"
         }
       ]
     },
     {
       "firma": "SIMCON",
-      "platz": 15,
+      "platz": 16,
       "punkte": 65,
       "bekannt": 5,
       "profil": "profile/simcon.md",
@@ -235,13 +255,13 @@
         {
           "titel": "ML Engineer – MLOps & Platform Engineering (m/w/d)",
           "quelle": "https://simcon.jobs.personio.com/job/2701942",
-          "stand": "2026-12-18"
+          "stand": "2026-12-25"
         }
       ]
     },
     {
       "firma": "Tieto",
-      "platz": 15,
+      "platz": 16,
       "punkte": 65,
       "bekannt": 6,
       "profil": "profile/tieto.md",
@@ -250,28 +270,13 @@
         {
           "titel": "Senior AI Engineer (m/f/d) - Tieto Tech Consulting",
           "quelle": "https://jobs.smartrecruiters.com/Tieto2/744000147636599",
-          "stand": "2026-12-18"
-        }
-      ]
-    },
-    {
-      "firma": "Chainguard",
-      "platz": 17,
-      "punkte": 64,
-      "bekannt": 5,
-      "profil": "profile/chainguard.md",
-      "remote": "voll",
-      "stellen": [
-        {
-          "titel": "Engineering Manager, AI CICD",
-          "quelle": "https://job-boards.greenhouse.io/chainguard/jobs/4718566006",
-          "stand": "2026-12-18"
+          "stand": "2026-12-25"
         }
       ]
     },
     {
       "firma": "iits-consulting",
-      "platz": 17,
+      "platz": 18,
       "punkte": 64,
       "bekannt": 5,
       "profil": "profile/iits.md",
@@ -280,7 +285,7 @@
         {
           "titel": "Senior Fullstack Engineer (all genders) mit Fokus C# / React (all genders) - 100 % Remote",
           "quelle": "https://iits.jobs.personio.com/job/2887884",
-          "stand": "2026-12-18"
+          "stand": "2026-12-25"
         }
       ]
     },
@@ -295,7 +300,7 @@
         {
           "titel": "Team Lead (m/w/d) SAP BTP & AI Architecture",
           "quelle": "https://dataciders.jobs.personio.com/job/2807909",
-          "stand": "2026-12-18"
+          "stand": "2026-12-25"
         }
       ]
     },
@@ -310,7 +315,7 @@
         {
           "titel": "AI Software Engineer / Agentic Developer (m/w/d)",
           "quelle": "https://netzlink.jobs.personio.com/job/2940694",
-          "stand": "2026-12-18"
+          "stand": "2026-12-25"
         }
       ]
     },
@@ -325,7 +330,7 @@
         {
           "titel": "AI Solution Architect (m/w/d)",
           "quelle": "https://virtual7jobs.recruitee.com/o/ai-solution-architect-mwd",
-          "stand": "2026-12-18"
+          "stand": "2026-12-25"
         }
       ]
     },
@@ -340,7 +345,7 @@
         {
           "titel": "Senior AI Product Engineer\n",
           "quelle": "https://jobs.ashbyhq.com/iSpeedToLead/061227ec-4540-4b8f-9109-c2bb8aa2a2d6",
-          "stand": "2026-12-18"
+          "stand": "2026-12-25"
         }
       ]
     },
@@ -353,24 +358,29 @@
       "remote": "voll",
       "stellen": [
         {
-          "titel": "AI Integrations Engineer (Open Source ·  Web Search)",
-          "quelle": "https://jobs.ashbyhq.com/SearchApi/f0bf74e7-12bc-4daf-94c2-6fb7b53a3132",
-          "stand": "2026-12-18"
-        },
-        {
           "titel": "AI Loop Engineer",
           "quelle": "https://jobs.ashbyhq.com/SearchApi/49bcea08-b6b0-46c4-87c2-57f896cce7dd",
-          "stand": "2026-12-18"
+          "stand": "2026-12-25"
         },
         {
           "titel": "AI Search Engineer",
           "quelle": "https://jobs.ashbyhq.com/SearchApi/e1c8024a-30a8-4ed2-aec5-9439aaa8b1e3",
-          "stand": "2026-12-18"
-        },
+          "stand": "2026-12-25"
+        }
+      ]
+    },
+    {
+      "firma": "Alexander Thamm GmbH",
+      "platz": 24,
+      "punkte": 60,
+      "bekannt": 6,
+      "profil": "profile/alexander-thamm.md",
+      "remote": "voll",
+      "stellen": [
         {
-          "titel": "Frontend Engineer & UI Designer (Developer Tooling)",
-          "quelle": "https://jobs.ashbyhq.com/SearchApi/597a1f05-d9bd-4827-82f1-794c0d861fff",
-          "stand": "2026-12-18"
+          "titel": "KI-Entwickler (m/w/d)",
+          "quelle": "https://alexander-thamm-gmbh.jobs.personio.com/job/2762965",
+          "stand": "2026-12-25"
         }
       ]
     },
@@ -385,13 +395,13 @@
         {
           "titel": "Senior Forward Deployed AI Engineer (m/w/d)",
           "quelle": "https://anacision.jobs.personio.com/job/2882669",
-          "stand": "2026-12-18"
+          "stand": "2026-12-25"
         }
       ]
     },
     {
       "firma": "Leadvise Reply",
-      "platz": 25,
+      "platz": 26,
       "punkte": 59,
       "bekannt": 6,
       "profil": "profile/leadvise-reply.md",
@@ -400,13 +410,13 @@
         {
           "titel": "AI Platform Engineer (m/w/d)",
           "quelle": "https://leadvisereplygmbh.recruitee.com/o/ai-platform-engineer-mwd",
-          "stand": "2026-12-18"
+          "stand": "2026-12-25"
         }
       ]
     },
     {
       "firma": "JobLeads",
-      "platz": 26,
+      "platz": 27,
       "punkte": 58,
       "bekannt": 5,
       "profil": "profile/jobleads.md",
@@ -415,13 +425,13 @@
         {
           "titel": "AI Engineer (Search & Matching) - fully remote within Germany (m/f/d) Remote",
           "quelle": "https://jobleads.jobs.personio.com/job/2730769",
-          "stand": "2026-12-18"
+          "stand": "2026-12-25"
         }
       ]
     },
     {
       "firma": "1KOMMA5°",
-      "platz": 27,
+      "platz": 28,
       "punkte": 56,
       "bekannt": 5,
       "profil": "profile/1komma5.md",
@@ -429,14 +439,14 @@
       "stellen": [
         {
           "titel": "Staff Engineer - Heartbeat AI (m/f/d)",
-          "quelle": "https://join.com/companies/1komma5grad/jobs/17011729-staff-engineer-heartbeat-ai-m-f-d",
-          "stand": "2026-12-18"
+          "quelle": "https://join.com/companies/1komma5grad/jobs/17052890-staff-engineer-heartbeat-ai-m-f-d",
+          "stand": "2026-12-25"
         }
       ]
     },
     {
       "firma": "karriere tutor",
-      "platz": 27,
+      "platz": 28,
       "punkte": 56,
       "bekannt": 5,
       "profil": "profile/karriere-tutor.md",
@@ -445,28 +455,43 @@
         {
           "titel": "Machine Learning Engineer (m/w/d) mit Schwerpunkt LLM-Anwendungen und Optimierung",
           "quelle": "https://karrieretutor-de.jobs.personio.com/job/2921576",
-          "stand": "2026-12-18"
+          "stand": "2026-12-25"
         }
       ]
     },
     {
       "firma": "MAIA",
-      "platz": 27,
+      "platz": 28,
       "punkte": 56,
       "bekannt": 5,
       "profil": "profile/maia.md",
       "remote": "voll",
       "stellen": [
         {
+          "titel": "(Senior) AI Engineer (m/f/d) – Remote",
+          "quelle": "https://join.com/companies/prodlane/jobs/17067185-senior-ai-engineer-m-f-d-remote",
+          "stand": "2026-12-25"
+        },
+        {
+          "titel": "(Senior) Product Engineer – AI (m/f/d) – Remote",
+          "quelle": "https://join.com/companies/prodlane/jobs/17067186-senior-product-engineer-ai-m-f-d-remote",
+          "stand": "2026-12-25"
+        },
+        {
+          "titel": "(Senior) Software Engineer – AI (m/f/d) – Remote",
+          "quelle": "https://join.com/companies/prodlane/jobs/17067184-senior-software-engineer-ai-m-f-d-remote",
+          "stand": "2026-12-25"
+        },
+        {
           "titel": "Lead AI Engineer (m/w/d) – Remote",
           "quelle": "https://join.com/companies/prodlane/jobs/17035839-lead-ai-engineer-m-w-d-remote",
-          "stand": "2026-12-18"
+          "stand": "2026-12-25"
         }
       ]
     },
     {
       "firma": "MUUUH!",
-      "platz": 27,
+      "platz": 28,
       "punkte": 56,
       "bekannt": 5,
       "profil": "profile/muuuh.md",
@@ -475,13 +500,13 @@
         {
           "titel": "(Senior) Conversational AI Architect (m/w/d)",
           "quelle": "https://muuuh-gmbh.jobs.personio.com/job/2693795",
-          "stand": "2026-12-18"
+          "stand": "2026-12-25"
         }
       ]
     },
     {
       "firma": "Polarise",
-      "platz": 27,
+      "platz": 28,
       "punkte": 56,
       "bekannt": 5,
       "profil": "profile/polarise.md",
@@ -490,13 +515,58 @@
         {
           "titel": "Senior Software Engineer (m/f/d)",
           "quelle": "https://polarise.jobs.personio.com/job/2858654",
-          "stand": "2026-12-18"
+          "stand": "2026-12-25"
+        }
+      ]
+    },
+    {
+      "firma": "Mercury Media Technology",
+      "platz": 33,
+      "punkte": 55,
+      "bekannt": 6,
+      "profil": "profile/mercury-media-technology.md",
+      "remote": "voll",
+      "stellen": [
+        {
+          "titel": "Data Engineer – AI-Driven Data Platform (m/f/d)",
+          "quelle": "https://getmercury.softgarden.io/job/68026952",
+          "stand": "2026-12-25"
+        },
+        {
+          "titel": "Full-Stack Engineer – AI-Driven Development (m/f/d)",
+          "quelle": "https://getmercury.softgarden.io/job/67971687",
+          "stand": "2026-12-25"
+        },
+        {
+          "titel": "Senior Full-Stack Engineer – AI-Driven Development (m/f/d)",
+          "quelle": "https://getmercury.softgarden.io/job/67970322",
+          "stand": "2026-12-25"
+        }
+      ]
+    },
+    {
+      "firma": "Mimica",
+      "platz": 33,
+      "punkte": 55,
+      "bekannt": 5,
+      "profil": "profile/mimica.md",
+      "remote": "voll",
+      "stellen": [
+        {
+          "titel": "Senior/Lead AI Engineer - Remote (Europe)",
+          "quelle": "https://jobs.ashbyhq.com/mimica/74f4e870-551a-44a5-b013-48efa3609a2e",
+          "stand": "2026-12-25"
+        },
+        {
+          "titel": "Senior/Lead Machine Learning Engineer - Remote (Europe)",
+          "quelle": "https://jobs.ashbyhq.com/mimica/c439ea33-291a-42f3-b7f0-6031027cafa1",
+          "stand": "2026-12-25"
         }
       ]
     },
     {
       "firma": "BJAK",
-      "platz": 32,
+      "platz": 35,
       "punkte": 54,
       "bekannt": 5,
       "profil": "profile/bjak.md",
@@ -505,98 +575,98 @@
         {
           "titel": "Android Developer - AI Finance Agent",
           "quelle": "https://jobs.ashbyhq.com/bjakcareer/a854188e-b609-4bf9-a99c-fd9e1915ac11",
-          "stand": "2026-12-18"
+          "stand": "2026-12-25"
         },
         {
           "titel": "Android Software Engineer - AI Finance Agent ",
           "quelle": "https://jobs.ashbyhq.com/bjakcareer/1fad21e4-efac-4dc5-9165-f8832f012dfa",
-          "stand": "2026-12-18"
+          "stand": "2026-12-25"
         },
         {
           "titel": "Applied AI Engineer",
           "quelle": "https://jobs.ashbyhq.com/bjakcareer/08b116b5-2b8d-49c8-9a43-3f84ea1623d2",
-          "stand": "2026-12-18"
+          "stand": "2026-12-25"
         },
         {
           "titel": "Applied AI Engineer - AI Finance Agent",
           "quelle": "https://jobs.ashbyhq.com/bjakcareer/4226ad7e-a43a-4a8c-b30f-80aadf39b69e",
-          "stand": "2026-12-18"
+          "stand": "2026-12-25"
         },
         {
           "titel": "Backend Software Engineer - AI Finance Agent",
           "quelle": "https://jobs.ashbyhq.com/bjakcareer/903b8c3a-17d6-48c8-a520-50d6be73f104",
-          "stand": "2026-12-18"
+          "stand": "2026-12-25"
         },
         {
           "titel": "Full Stack Software Engineer - AI Finance Agent",
           "quelle": "https://jobs.ashbyhq.com/bjakcareer/fe8a0fa5-880c-4fae-acf8-53aa603cb364",
-          "stand": "2026-12-18"
+          "stand": "2026-12-25"
         },
         {
           "titel": "Mobile Application Developer - AI Finance Agent",
           "quelle": "https://jobs.ashbyhq.com/bjakcareer/06616f8f-3912-4bbe-873f-5c805ffc344d",
-          "stand": "2026-12-18"
+          "stand": "2026-12-25"
         },
         {
           "titel": "Mobile Engineer - AI Finance Agent",
           "quelle": "https://jobs.ashbyhq.com/bjakcareer/d7cf838f-9c0d-4db6-9415-8df775285381",
-          "stand": "2026-12-18"
+          "stand": "2026-12-25"
         },
         {
           "titel": "Product Engineer - AI Finance",
           "quelle": "https://jobs.ashbyhq.com/bjakcareer/c1f96781-5d67-4942-9062-58b4534c1c43",
-          "stand": "2026-12-18"
+          "stand": "2026-12-25"
         },
         {
           "titel": "Product Engineer - AI Investing",
           "quelle": "https://jobs.ashbyhq.com/bjakcareer/7d473309-4092-4ac7-a9cd-b861e43037fd",
-          "stand": "2026-12-18"
+          "stand": "2026-12-25"
         },
         {
           "titel": "Product Engineer - AI Neobank",
           "quelle": "https://jobs.ashbyhq.com/bjakcareer/8d1b9974-513d-4e45-9368-08b740dad43b",
-          "stand": "2026-12-18"
+          "stand": "2026-12-25"
         },
         {
           "titel": "Product Engineer - AI Stockbroking",
           "quelle": "https://jobs.ashbyhq.com/bjakcareer/c2b76ba7-a630-470d-b822-d8b5da562a91",
-          "stand": "2026-12-18"
+          "stand": "2026-12-25"
         },
         {
           "titel": "iOS Developer - AI Finance Agent",
           "quelle": "https://jobs.ashbyhq.com/bjakcareer/ce725ff8-d390-4a29-bbe9-e43d5d50180f",
-          "stand": "2026-12-18"
+          "stand": "2026-12-25"
         },
         {
           "titel": "Android Developer",
           "quelle": "https://jobs.ashbyhq.com/bjakcareer/907d93c3-192a-4826-8b0d-635a9253c46f",
-          "stand": "2026-12-18"
+          "stand": "2026-12-25"
         },
         {
           "titel": "Android Software Engineer",
           "quelle": "https://jobs.ashbyhq.com/bjakcareer/fdf41748-cfc7-4cbd-9944-ee21cad3a75c",
-          "stand": "2026-12-18"
+          "stand": "2026-12-25"
         },
         {
           "titel": "Mobile Application Developer",
           "quelle": "https://jobs.ashbyhq.com/bjakcareer/e619732c-c7ff-4b2d-afe1-1acde334d6db",
-          "stand": "2026-12-18"
+          "stand": "2026-12-25"
         },
         {
           "titel": "Mobile Developer",
           "quelle": "https://jobs.ashbyhq.com/bjakcareer/ff961e9a-65c3-4e52-bbc6-841cf69d258b",
-          "stand": "2026-12-18"
+          "stand": "2026-12-25"
         },
         {
           "titel": "iOS Developer",
           "quelle": "https://jobs.ashbyhq.com/bjakcareer/0e542e83-6ae2-48d2-91bf-70c9baa9b57f",
-          "stand": "2026-12-18"
+          "stand": "2026-12-25"
         }
       ]
     },
     {
       "firma": "Truvio",
-      "platz": 32,
+      "platz": 35,
       "punkte": 54,
       "bekannt": 4,
       "profil": "profile/truvio.md",
@@ -605,18 +675,18 @@
         {
           "titel": "AI Engineer",
           "quelle": "https://truvio.teamtailor.com/jobs/8660152-ai-engineer",
-          "stand": "2026-12-18"
+          "stand": "2026-12-25"
         },
         {
           "titel": "Principal AI Engineer",
           "quelle": "https://truvio.teamtailor.com/jobs/8659377-principal-ai-engineer",
-          "stand": "2026-12-18"
+          "stand": "2026-12-25"
         }
       ]
     },
     {
       "firma": "ClickHouse",
-      "platz": 34,
+      "platz": 37,
       "punkte": 53,
       "bekannt": 5,
       "profil": "profile/clickhouse.md",
@@ -625,18 +695,38 @@
         {
           "titel": "Machine Learning Engineer (AI/ML)",
           "quelle": "https://jobs.ashbyhq.com/clickhouse/fe8430ad-2150-4838-ae36-535aa659b389",
-          "stand": "2026-12-18"
+          "stand": "2026-12-25"
         },
         {
           "titel": "Senior Software Engineer - Integrations - AI/ML",
           "quelle": "https://jobs.ashbyhq.com/clickhouse/bf41aec7-162d-4e97-bcbe-44e4febb877e",
-          "stand": "2026-12-18"
+          "stand": "2026-12-25"
+        }
+      ]
+    },
+    {
+      "firma": "team.blue",
+      "platz": 38,
+      "punkte": 51,
+      "bekannt": 5,
+      "profil": "profile/team-blue.md",
+      "remote": "voll",
+      "stellen": [
+        {
+          "titel": "AI Tooling Engineer",
+          "quelle": "https://careers.team.blue/jobs/8941485-ai-tooling-engineer",
+          "stand": "2026-12-25"
+        },
+        {
+          "titel": "Senior Backend Developer",
+          "quelle": "https://careers.team.blue/jobs/8939667-senior-backend-developer",
+          "stand": "2026-12-25"
         }
       ]
     },
     {
       "firma": "act digital",
-      "platz": 35,
+      "platz": 39,
       "punkte": 50,
       "bekannt": 5,
       "profil": "profile/act-digital.md",
@@ -645,13 +735,13 @@
         {
           "titel": "DevOps Engineer (m/w/d) KI-Plattform | Öffentlicher Sektor | 100 % remote in Deutschland",
           "quelle": "https://act-digital-deutschland.jobs.personio.com/job/2906166",
-          "stand": "2026-12-18"
+          "stand": "2026-12-25"
         }
       ]
     },
     {
       "firma": "Cosuno",
-      "platz": 35,
+      "platz": 39,
       "punkte": 50,
       "bekannt": 5,
       "profil": "profile/cosuno.md",
@@ -660,13 +750,13 @@
         {
           "titel": "Senior Product Engineer (AI Agents)",
           "quelle": "https://jobs.ashbyhq.com/cosuno/dd93b733-ed03-4d72-ba19-ed36afcbba75",
-          "stand": "2026-12-18"
+          "stand": "2026-12-25"
         }
       ]
     },
     {
       "firma": "Mawave",
-      "platz": 35,
+      "platz": 39,
       "punkte": 50,
       "bekannt": 4,
       "profil": "profile/mawave-marketing.md",
@@ -675,13 +765,13 @@
         {
           "titel": "(Senior) AI Application Engineer (d/w/m)",
           "quelle": "https://mawave-marketing-gmbh.jobs.personio.com/job/2865902",
-          "stand": "2026-12-18"
+          "stand": "2026-12-25"
         }
       ]
     },
     {
       "firma": "CHAPTERS Group",
-      "platz": 38,
+      "platz": 42,
       "punkte": 49,
       "bekannt": 5,
       "profil": "profile/chapters.md",
@@ -690,18 +780,68 @@
         {
           "titel": "AI Platform Engineer (m/w/d) | AI Hub für 10+ Unternehmen",
           "quelle": "https://join.com/companies/chaptersgroupcom/jobs/17045537-ai-platform-engineer-m-w-d-oder-ai-hub-fuer-10-unternehmen",
-          "stand": "2026-12-18"
+          "stand": "2026-12-25"
         },
         {
           "titel": "Forward Deployed AI Engineer",
-          "quelle": "https://join.com/companies/chaptersgroupcom/jobs/17017269-forward-deployed-ai-engineer",
-          "stand": "2026-12-18"
+          "quelle": "https://join.com/companies/chaptersgroupcom/jobs/17054294-forward-deployed-ai-engineer",
+          "stand": "2026-12-25"
+        }
+      ]
+    },
+    {
+      "firma": "finanzen.net GmbH",
+      "platz": 42,
+      "punkte": 49,
+      "bekannt": 6,
+      "profil": "profile/finanzen-net.md",
+      "remote": "voll",
+      "stellen": [
+        {
+          "titel": "Team Lead Software Engineering (m/w/d)",
+          "quelle": "https://jobs.smartrecruiters.com/FinanzennetGmbH/744000168507693",
+          "stand": "2026-12-25"
+        }
+      ]
+    },
+    {
+      "firma": "notara (NotarPartner)",
+      "platz": 42,
+      "punkte": 49,
+      "bekannt": 4,
+      "profil": "profile/notara.md",
+      "remote": "voll",
+      "stellen": [
+        {
+          "titel": "Engineering Lead (m/w/d) TS, React, Next.js & AI 100% Remote",
+          "quelle": "https://join.com/companies/notarpartnerde/jobs/17058005-engineering-lead-m-w-d-ts-react-next-js-und-ai-100-remote",
+          "stand": "2026-12-25"
+        },
+        {
+          "titel": "Junior Product Engineer (m/w/d) TS, React, Next.js & AI 100% Remote",
+          "quelle": "https://join.com/companies/notarpartnerde/jobs/17058004-junior-product-engineer-m-w-d-ts-react-next-js-und-ai-100-remote",
+          "stand": "2026-12-25"
+        }
+      ]
+    },
+    {
+      "firma": "CHAPTR (Holtzbrinck)",
+      "platz": 45,
+      "punkte": 48,
+      "bekannt": 4,
+      "profil": "profile/chaptr.md",
+      "remote": "voll",
+      "stellen": [
+        {
+          "titel": "SENIOR AI ENGINEER (FULL-STACK) (m/f/d)",
+          "quelle": "https://holtzbrinck-careers.softgarden.io/job/69217477",
+          "stand": "2026-12-25"
         }
       ]
     },
     {
       "firma": "LOBECO",
-      "platz": 39,
+      "platz": 45,
       "punkte": 48,
       "bekannt": 5,
       "profil": "profile/lobeco.md",
@@ -710,13 +850,13 @@
         {
           "titel": "Senior Software Engineer (m/w/d) - AI Solutions",
           "quelle": "https://lobeco-gmbh.jobs.personio.com/job/2767111",
-          "stand": "2026-12-18"
+          "stand": "2026-12-25"
         }
       ]
     },
     {
       "firma": "OnlineDoctor",
-      "platz": 40,
+      "platz": 47,
       "punkte": 47,
       "bekannt": 5,
       "profil": "profile/online-doctor.md",
@@ -725,13 +865,13 @@
         {
           "titel": "Applied AI Engineer - Internal AI Platform & Enablement (80-100%, f::m::d)",
           "quelle": "https://careers.onlinedoctor.ch/jobs/8292409-applied-ai-engineer-internal-ai-platform-enablement-80-100-f-m-d",
-          "stand": "2026-12-18"
+          "stand": "2026-12-25"
         }
       ]
     },
     {
       "firma": "Wonderful",
-      "platz": 40,
+      "platz": 47,
       "punkte": 47,
       "bekannt": 4,
       "profil": "profile/wonderful.md",
@@ -740,13 +880,13 @@
         {
           "titel": "AI Enablement Engineer",
           "quelle": "https://jobs.ashbyhq.com/wonderful/4dc8b7d5-ac58-4ae1-bcf5-cf29b619f062",
-          "stand": "2026-12-18"
+          "stand": "2026-12-25"
         }
       ]
     },
     {
       "firma": "BoWatt",
-      "platz": 42,
+      "platz": 49,
       "punkte": 46,
       "bekannt": 4,
       "profil": "profile/bowatt.md",
@@ -755,13 +895,13 @@
         {
           "titel": "Applied AI Engineer (Germany-based)",
           "quelle": "https://jobs.ashbyhq.com/bowatt/e6a64c99-477b-40a7-bd84-1f0c5cde942b",
-          "stand": "2026-12-18"
+          "stand": "2026-12-25"
         }
       ]
     },
     {
       "firma": "Melotech",
-      "platz": 42,
+      "platz": 49,
       "punkte": 46,
       "bekannt": 4,
       "profil": "profile/melotech.md",
@@ -770,13 +910,28 @@
         {
           "titel": "AI/ML Engineer",
           "quelle": "https://jobs.ashbyhq.com/melotech/beb62652-69c6-4d32-86ce-1ad38b63a0df",
-          "stand": "2026-12-18"
+          "stand": "2026-12-25"
+        }
+      ]
+    },
+    {
+      "firma": "Breuninger",
+      "platz": 51,
+      "punkte": 45,
+      "bekannt": 5,
+      "profil": "profile/breuninger.md",
+      "remote": "voll",
+      "stellen": [
+        {
+          "titel": " SEO Analytics & AI Engineer (m/w/d) // remote möglich",
+          "quelle": "https://jobs.smartrecruiters.com/EBreuningerGmbHCo/744000168579719",
+          "stand": "2026-12-25"
         }
       ]
     },
     {
       "firma": "mediserv Bank",
-      "platz": 44,
+      "platz": 51,
       "punkte": 45,
       "bekannt": 6,
       "profil": "profile/mediserv-bank.md",
@@ -785,13 +940,28 @@
         {
           "titel": "Senior Fullstack Developer (m/w/d)  für C#/.NET und TypeScript",
           "quelle": "https://mediserv-bank-gmbh.jobs.personio.com/job/2893040",
-          "stand": "2026-12-18"
+          "stand": "2026-12-25"
+        }
+      ]
+    },
+    {
+      "firma": "chargecloud",
+      "platz": 53,
+      "punkte": 42,
+      "bekannt": 4,
+      "profil": "profile/chargecloud.md",
+      "remote": "voll",
+      "stellen": [
+        {
+          "titel": "Senior Fullstack Engineer (PHP/Vue.js)- 12-month fixed-term contract (all genders)",
+          "quelle": "https://chargecloud-gmbh.jobs.personio.com/job/2949108",
+          "stand": "2026-12-25"
         }
       ]
     },
     {
       "firma": "fundloop",
-      "platz": 45,
+      "platz": 54,
       "punkte": 41,
       "bekannt": 4,
       "profil": "profile/fundloop.md",
@@ -800,13 +970,13 @@
         {
           "titel": "Product Engineer KI-first (m/w/d) - Full Stack, 100 % remote",
           "quelle": "https://join.com/companies/entwurfreichcom/jobs/17040319-product-engineer-ki-first-m-w-d-full-stack-100-remote",
-          "stand": "2026-12-18"
+          "stand": "2026-12-25"
         }
       ]
     },
     {
       "firma": "Acto",
-      "platz": 46,
+      "platz": 55,
       "punkte": 40,
       "bekannt": 4,
       "profil": "profile/acto.md",
@@ -815,13 +985,13 @@
         {
           "titel": "AI Engineer – Agentic Systems (Voice) (m/f/d)",
           "quelle": "https://acto.jobs.personio.com/job/2735717",
-          "stand": "2026-12-18"
+          "stand": "2026-12-25"
         }
       ]
     },
     {
       "firma": "adric",
-      "platz": 46,
+      "platz": 55,
       "punkte": 40,
       "bekannt": 3,
       "profil": "profile/adric.md",
@@ -830,13 +1000,13 @@
         {
           "titel": "Full-Stack-Entwickler (KI-Startup FinTech)",
           "quelle": "https://join.com/companies/adricgmbh/jobs/17043193-full-stack-entwickler-ki-startup-fintech",
-          "stand": "2026-12-18"
+          "stand": "2026-12-25"
         }
       ]
     },
     {
       "firma": "FINNOFLEET",
-      "platz": 46,
+      "platz": 55,
       "punkte": 40,
       "bekannt": 5,
       "profil": "profile/finnofleet.md",
@@ -845,13 +1015,13 @@
         {
           "titel": "AI Engineer (m/w/d) – Machine Learning & GenAI",
           "quelle": "https://finnofleet.jobs.personio.com/job/2774857",
-          "stand": "2026-12-18"
+          "stand": "2026-12-25"
         }
       ]
     },
     {
       "firma": "ESQlabs",
-      "platz": 49,
+      "platz": 58,
       "punkte": 39,
       "bekannt": 5,
       "profil": "profile/esqlabs.md",
@@ -860,13 +1030,13 @@
         {
           "titel": "Principal Platform Engineer, DevOps and Deployment (Regulated AI Software)",
           "quelle": "https://careers.esqlabs.com/jobs/8539917-principal-platform-engineer-devops-and-deployment-regulated-ai-software",
-          "stand": "2026-12-18"
+          "stand": "2026-12-25"
         }
       ]
     },
     {
       "firma": "pyck",
-      "platz": 49,
+      "platz": 58,
       "punkte": 39,
       "bekannt": 4,
       "profil": "profile/pyck.md",
@@ -875,13 +1045,33 @@
         {
           "titel": "AI Software Engineer WMS (m/w/d)",
           "quelle": "https://pyck.jobs.personio.com/job/2874869",
-          "stand": "2026-12-18"
+          "stand": "2026-12-25"
+        }
+      ]
+    },
+    {
+      "firma": "TomorrowMind (Rosby)",
+      "platz": 60,
+      "punkte": 37,
+      "bekannt": 4,
+      "profil": "profile/tomorrowmind.md",
+      "remote": "voll",
+      "stellen": [
+        {
+          "titel": "Fullstack-Entwickler:in TypeScript / Next.js (m/w/d)",
+          "quelle": "https://join.com/companies/rosbyai/jobs/17042246-fullstack-entwickler-in-typescript-next-js-m-w-d",
+          "stand": "2026-12-25"
+        },
+        {
+          "titel": "Senior Platform Engineer (DevOps & Backend) (m/w/d)",
+          "quelle": "https://join.com/companies/rosbyai/jobs/17044548-senior-platform-engineer-devops-und-backend-m-w-d",
+          "stand": "2026-12-25"
         }
       ]
     },
     {
       "firma": "Customs Support",
-      "platz": 51,
+      "platz": 61,
       "punkte": 36,
       "bekannt": 4,
       "profil": "profile/customs-support.md",
@@ -890,28 +1080,28 @@
         {
           "titel": "AI Integration & Automation Engineer (m/w/d) GER",
           "quelle": "https://customssupport.recruitee.com/o/ai-integration-automation-engineer-mwd-ger",
-          "stand": "2026-12-18"
+          "stand": "2026-12-25"
         }
       ]
     },
     {
       "firma": "Factor Eleven",
-      "platz": 51,
+      "platz": 61,
       "punkte": 36,
       "bekannt": 4,
       "profil": "profile/factor-eleven.md",
       "remote": "voll",
       "stellen": [
         {
-          "titel": "Staff Backend Engineer (all genders) – Remote within the EU",
+          "titel": "Staff Backend Engineer (all genders) – Remote (Germany, Italy or Spain)",
           "quelle": "https://jobs.ashbyhq.com/factor-eleven/8c40a3f0-fa19-4a76-a592-5d7da4327dab",
-          "stand": "2026-12-18"
+          "stand": "2026-12-25"
         }
       ]
     },
     {
       "firma": "Hilo",
-      "platz": 51,
+      "platz": 61,
       "punkte": 36,
       "bekannt": 3,
       "profil": "profile/hilo-by-aktiia.md",
@@ -920,13 +1110,43 @@
         {
           "titel": "Machine Learning Engineer (m/f/d)",
           "quelle": "https://apply.workable.com/j/07F4673182",
-          "stand": "2026-12-18"
+          "stand": "2026-12-25"
+        }
+      ]
+    },
+    {
+      "firma": "Vivecti Group GmbH",
+      "platz": 61,
+      "punkte": 36,
+      "bekannt": 4,
+      "profil": "profile/vivecti.md",
+      "remote": "voll",
+      "stellen": [
+        {
+          "titel": "Senior Backend Developer (m/w/d) – C# / .NET",
+          "quelle": "https://vivecti-group.softgarden.io/job/67916202",
+          "stand": "2026-12-25"
+        }
+      ]
+    },
+    {
+      "firma": "RhymeQ Technologies GmbH",
+      "platz": 65,
+      "punkte": 35,
+      "bekannt": 4,
+      "profil": "profile/rhymeq.md",
+      "remote": "voll",
+      "stellen": [
+        {
+          "titel": "Lead Software Engineer, Platform (m/f/d)",
+          "quelle": "https://join.com/companies/rhymeqcom/jobs/17065316-lead-software-engineer-platform-m-f-d",
+          "stand": "2026-12-25"
         }
       ]
     },
     {
       "firma": "Rockstardevelopers",
-      "platz": 54,
+      "platz": 65,
       "punkte": 35,
       "bekannt": 5,
       "profil": "profile/rockstardevelopers.md",
@@ -934,34 +1154,34 @@
       "stellen": [
         {
           "titel": "KI-Entwickler LLM / RAG / Agenten – Python oder TypeScript (m/w/d)",
-          "quelle": "https://join.com/companies/rockstardevelopers/jobs/17021449-ki-entwickler-llm-rag-agenten-python-oder-typescript-m-w-d",
-          "stand": "2026-12-18"
+          "quelle": "https://join.com/companies/rockstardevelopers/jobs/17053992-ki-entwickler-llm-rag-agenten-python-oder-typescript-m-w-d",
+          "stand": "2026-12-25"
         },
         {
           "titel": "Fullstack Entwickler TypeScript – Node.js, Angular oder React, AWS (m/w/d)",
-          "quelle": "https://join.com/companies/rockstardevelopers/jobs/17023544-fullstack-entwickler-typescript-node-js-angular-oder-react-aws-m-w-d",
-          "stand": "2026-12-18"
+          "quelle": "https://join.com/companies/rockstardevelopers/jobs/17057924-fullstack-entwickler-typescript-node-js-angular-oder-react-aws-m-w-d",
+          "stand": "2026-12-25"
         },
         {
           "titel": "Senior Frontend Developer React/TypeScript – Designsystem, Web Components, Barrierefreiheit (m/w/d)",
-          "quelle": "https://join.com/companies/rockstardevelopers/jobs/17032662-senior-frontend-developer-react-typescript-designsystem-web-components-barrierefreiheit-m-w-d",
-          "stand": "2026-12-18"
+          "quelle": "https://join.com/companies/rockstardevelopers/jobs/17066665-senior-frontend-developer-react-typescript-designsystem-web-components-barrierefreiheit-m-w-d",
+          "stand": "2026-12-25"
         },
         {
           "titel": "Senior Fullstack Developer Java oder Kotlin / Angular oder React – Spring Boot, Kubernetes (m/w/d)",
           "quelle": "https://join.com/companies/rockstardevelopers/jobs/17039511-senior-fullstack-developer-java-oder-kotlin-angular-oder-react-spring-boot-kubernetes-m-w-d",
-          "stand": "2026-12-18"
+          "stand": "2026-12-25"
         },
         {
           "titel": "Senior Java Backend Developer – Spring Boot, PostgreSQL, Kubernetes (m/w/d) – Festanstellung",
           "quelle": "https://join.com/companies/rockstardevelopers/jobs/17040979-senior-java-backend-developer-spring-boot-postgresql-kubernetes-m-w-d-festanstellung",
-          "stand": "2026-12-18"
+          "stand": "2026-12-25"
         }
       ]
     },
     {
       "firma": "Cara Care",
-      "platz": 55,
+      "platz": 67,
       "punkte": 32,
       "bekannt": 3,
       "profil": "profile/cara-care.md",
@@ -970,13 +1190,28 @@
         {
           "titel": "(Senior) Full Stack Engineer (m/f/x) - Based in Germany",
           "quelle": "https://apply.workable.com/j/70CD56C23B",
-          "stand": "2026-12-18"
+          "stand": "2026-12-25"
+        }
+      ]
+    },
+    {
+      "firma": "Axelera AI",
+      "platz": 68,
+      "punkte": 31,
+      "bekannt": 3,
+      "profil": "profile/axelera-ai.md",
+      "remote": "mit vielen Reisen oder Präsenztagen",
+      "stellen": [
+        {
+          "titel": "Field Application Engineer AI-Infrastructure (EMEA)",
+          "quelle": "https://jobs.ashbyhq.com/axelera/ee981985-d6be-44c6-a9c9-d403de5f70b0",
+          "stand": "2026-12-25"
         }
       ]
     },
     {
       "firma": "CROZ DACH",
-      "platz": 56,
+      "platz": 69,
       "punkte": 26,
       "bekannt": 3,
       "profil": "profile/croz-dach.md",
@@ -985,13 +1220,13 @@
         {
           "titel": "Forward Deployed Engineer – AI (w/m/d) in Voll- oder Teilzeit",
           "quelle": "https://crozdach.jobs.personio.com/job/2725536",
-          "stand": "2026-12-18"
+          "stand": "2026-12-25"
         }
       ]
     },
     {
       "firma": "copperdot",
-      "platz": 57,
+      "platz": 70,
       "punkte": 24,
       "bekannt": 3,
       "profil": "profile/bosch.md",
@@ -1000,18 +1235,18 @@
         {
           "titel": "Senior Full-Stack Software Engineer (m/f/div.)",
           "quelle": "https://jobs.smartrecruiters.com/BoschGroup/744000167380649",
-          "stand": "2026-12-18"
+          "stand": "2026-12-25"
         },
         {
           "titel": "Senior Full-Stack Software Engineer (w/m/div.)",
           "quelle": "https://jobs.smartrecruiters.com/BoschGroup/744000167380829",
-          "stand": "2026-12-18"
+          "stand": "2026-12-25"
         }
       ]
     },
     {
       "firma": "W9R",
-      "platz": 57,
+      "platz": 70,
       "punkte": 24,
       "bekannt": 3,
       "profil": "profile/w9r.md",
@@ -1020,7 +1255,7 @@
         {
           "titel": "Design Engineer - UX/UI for an AI-first product",
           "quelle": "https://apply.workable.com/j/424381F26D",
-          "stand": "2026-12-18"
+          "stand": "2026-12-25"
         }
       ]
     }

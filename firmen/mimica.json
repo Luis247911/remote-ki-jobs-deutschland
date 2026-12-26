@@ -1,0 +1,58 @@
+{
+  "name": "Mimica",
+  "kurz": "Software, die Arbeitsabläufe analysiert und daraus KI-Agenten ableitet, verteiltes Team in über 16 Ländern.",
+  "kriterien": {
+    "entwicklung": {
+      "stufe": "Budget_oder_Karrierepfad",
+      "text": "Jährliches Budget für Lernen und Entwicklung",
+      "quelle": "https://jobs.ashbyhq.com/mimica/74f4e870-551a-44a5-b013-48efa3609a2e",
+      "datum": "2026-12-26"
+    },
+    "zukunft": {
+      "stufe": "Investoren_oder_Umsatz_belegt",
+      "text": "26,2 Mio. $ in einer Series-B-Runde, unter anderem von Paladin Capital und Khosla Ventures",
+      "quelle": "https://www.mimica.ai/articles/mimica-secures-26-2-million-in-series-b-funding-to-train-agentic-ai-on-real-enterprise-workflows",
+      "datum": "2026-12-26"
+    },
+    "ki_arbeit": {
+      "stufe": "Kern_der_Stelle",
+      "text": "KI-Funktionen für Empfehlungen und Auswertungen bauen, messen und im Betrieb verantworten",
+      "quelle": "https://jobs.ashbyhq.com/mimica/74f4e870-551a-44a5-b013-48efa3609a2e",
+      "datum": "2026-12-26"
+    },
+    "remote": {
+      "stufe": "voll",
+      "text": "Voll remote aus Europa",
+      "quelle": "https://jobs.ashbyhq.com/mimica/74f4e870-551a-44a5-b013-48efa3609a2e",
+      "datum": "2026-12-26"
+    },
+    "ablauf": {
+      "stufe": "Schritte_beschrieben",
+      "text": "Gespräch mit Recruiting, Aufgabe für zu Hause mit Besprechung, Gespräch zum Systementwurf, Abschlussgespräch mit der Leitung",
+      "quelle": "https://jobs.ashbyhq.com/mimica/74f4e870-551a-44a5-b013-48efa3609a2e",
+      "datum": "2026-12-26",
+      "schritte": [
+        [
+          "Recruiting-Gespräch",
+          ""
+        ],
+        [
+          "Aufgabe für zu Hause",
+          "mit Besprechung"
+        ],
+        [
+          "Systementwurf",
+          ""
+        ],
+        [
+          "Abschlussgespräch",
+          "mit der Leitung"
+        ]
+      ],
+      "dauer": ""
+    }
+  },
+  "passt_fuer": "Erfahrene Entwickler, die Sprachmodelle im Betrieb messen und verbessern",
+  "passt_nicht_fuer": "Junior- und Mid-Level, gesucht wird ab Senior-Niveau",
+  "stimmen": null
+}

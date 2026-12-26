@@ -1,0 +1,56 @@
+{
+  "name": "Lease a Bike Deutschland GmbH",
+  "kurz": "Anbieter für Dienstrad-Leasing, gehört zur niederländischen Pon-Gruppe.",
+  "kriterien": {
+    "entwicklung": {
+      "stufe": "Budget_plus_Lernzeit_oder_Karrierepfad",
+      "text": "Lernbudget und Konferenztage",
+      "quelle": "https://lease-a-bike.softgarden.io/job/68322318",
+      "datum": "2026-12-26"
+    },
+    "zukunft": {
+      "stufe": "Investoren_oder_Umsatz_belegt",
+      "text": "Tochter der Pon-Gruppe. Volkswagen Financial Services vereinbarte 2023 den Einstieg mit 49 % bei der Leasingsparte",
+      "quelle": "https://www.volkswagen-group.com/en/articles/bike-leasing-in-europe-and-the-usa-volkswagen-financial-services-and-pon-holdings-form-strategic-alliance-17933",
+      "datum": "2026-12-26"
+    },
+    "ki_arbeit": {
+      "stufe": "Kern_der_Stelle_und_tägliches_Werkzeug",
+      "text": "KI-Plattform, Modelle und Agenten für das Leasinggeschäft bauen, KI-Werkzeuge zum Programmieren täglich im Einsatz",
+      "quelle": "https://lease-a-bike.softgarden.io/job/68322318",
+      "datum": "2026-12-26"
+    },
+    "remote": {
+      "stufe": "voll",
+      "text": "100 % remote aus der EU, regelmäßige Teamtreffen in einem der Länder",
+      "quelle": "https://lease-a-bike.softgarden.io/job/68322318",
+      "datum": "2026-12-26"
+    },
+    "ablauf": {
+      "stufe": "Schritte_und_Dauer_beschrieben",
+      "text": "Kennenlerngespräch, dann Fachgespräch. Rückmeldung möglichst innerhalb von zwei Wochen je Schritt",
+      "quelle": "https://lease-a-bike.softgarden.io/job/68322318",
+      "datum": "2026-12-26",
+      "schritte": [
+        [
+          "Kennenlerngespräch",
+          ""
+        ],
+        [
+          "Fachgespräch",
+          ""
+        ]
+      ],
+      "dauer": "Rückmeldung möglichst innerhalb von zwei Wochen je Schritt"
+    }
+  },
+  "passt_fuer": "Erfahrene Leute für Cloud, KI-Plattformen oder Machine Learning, die ein junges KI-Team prägen wollen",
+  "passt_nicht_fuer": "Berufseinsteiger, gefragt sind mindestens fünf bis sechs Jahre Erfahrung",
+  "stimmen": {
+    "portal": "kununu",
+    "note": 4.5,
+    "anzahl": 76,
+    "quelle": "https://www.kununu.com/de/lease-a-bike",
+    "datum": "2026-12-26"
+  }
+}

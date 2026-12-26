@@ -1,0 +1,60 @@
+{
+  "name": "Alexander Thamm GmbH",
+  "kurz": "Daten- und KI-Beratung aus München mit Standorten in mehreren deutschen Städten.",
+  "kriterien": {
+    "entwicklung": {
+      "stufe": "Budget_oder_Karrierepfad",
+      "text": "Persönlicher Entwicklungsplan, eigene Akademie sowie Führungs-, Projektleiter- und Expertenlaufbahn",
+      "quelle": "https://alexander-thamm-gmbh.jobs.personio.com/job/2762965",
+      "datum": "2026-12-26"
+    },
+    "zukunft": {
+      "stufe": "allgemein_beschrieben",
+      "text": "Beschreibt sich als eines der führenden unabhängigen Teams für KI-Agenten in Europa, ohne Angaben zu Umsatz oder Investoren",
+      "quelle": "https://www.alexanderthamm.com/en/",
+      "datum": "2026-12-26"
+    },
+    "ki_arbeit": {
+      "stufe": "Kern_der_Stelle",
+      "text": "Generative KI in Anwendungen einbinden, Architektur entwerfen und Prototypen in den Betrieb bringen",
+      "quelle": "https://alexander-thamm-gmbh.jobs.personio.com/job/2762965",
+      "datum": "2026-12-26"
+    },
+    "remote": {
+      "stufe": "voll",
+      "text": "Voll remote oder in einem der Büros. Reisebereitschaft für Kundenprojekte, Umfang nicht genannt",
+      "quelle": "https://alexander-thamm-gmbh.jobs.personio.com/job/2762965",
+      "datum": "2026-12-26"
+    },
+    "ablauf": {
+      "stufe": "Schritte_und_Dauer_beschrieben",
+      "text": "HR-Gespräch (45 Min.), Fachgespräch je nach Rolle mit Fall- oder Programmieraufgabe, bei manchen Stellen Gespräch mit der Geschäftsleitung. Rückmeldung meist innerhalb einer Woche nach den Gesprächen",
+      "quelle": "https://www.alexanderthamm.com/en/job-openings/",
+      "datum": "2026-12-26",
+      "schritte": [
+        [
+          "HR-Gespräch",
+          "45 Min."
+        ],
+        [
+          "Fachgespräch",
+          "je nach Rolle mit Aufgabe"
+        ],
+        [
+          "Geschäftsleitung",
+          "bei manchen Stellen"
+        ]
+      ],
+      "dauer": "Rückmeldung meist innerhalb einer Woche"
+    }
+  },
+  "passt_fuer": "Erfahrene KI-Entwickler, die auch beraten, präsentieren und Kundenprojekte steuern wollen",
+  "passt_nicht_fuer": "Leute ohne Reisebereitschaft oder ohne Lust auf Beratung",
+  "stimmen": {
+    "portal": "kununu",
+    "note": 3.8,
+    "anzahl": 116,
+    "quelle": "https://www.kununu.com/de/alexander-thamm",
+    "datum": "2026-12-26"
+  }
+}

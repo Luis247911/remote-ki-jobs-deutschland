@@ -1,0 +1,29 @@
+{
+  "name": "Axelera AI",
+  "kurz": "Hersteller von KI-Chips und Servern aus Eindhoven, über 250 Mitarbeitende.",
+  "kriterien": {
+    "entwicklung": null,
+    "zukunft": {
+      "stufe": "Investoren_oder_Umsatz_belegt",
+      "text": "Über 450 Mio. $ Kapital eingesammelt, davon mehr als 250 Mio. $ im Februar 2026",
+      "quelle": "https://axelera.ai/news/axelera-ai-secures-more-than-250-million-funding-on-global-commercial-growth",
+      "datum": "2026-12-26"
+    },
+    "ki_arbeit": {
+      "stufe": "Kern_der_Stelle",
+      "text": "Kunden beim Betrieb großer Sprachmodelle auf eigener Hardware beraten, messen und optimieren",
+      "quelle": "https://jobs.ashbyhq.com/axelera/ee981985-d6be-44c6-a9c9-d403de5f70b0",
+      "datum": "2026-12-26"
+    },
+    "remote": {
+      "stufe": "mit_vielen_Reisen_oder_Präsenztagen",
+      "text": "Remote aus jedem europäischen Land, mindestens 30 % Reisen. Bewerber in Belgien oder Italien werden bevorzugt",
+      "quelle": "https://jobs.ashbyhq.com/axelera/ee981985-d6be-44c6-a9c9-d403de5f70b0",
+      "datum": "2026-12-26"
+    },
+    "ablauf": null
+  },
+  "passt_fuer": "Fachleute für den Betrieb von Sprachmodellen, die gern direkt mit Kunden arbeiten",
+  "passt_nicht_fuer": "Leute, die wenig reisen wollen oder noch keine Erfahrung mit Modellbetrieb haben",
+  "stimmen": null
+}

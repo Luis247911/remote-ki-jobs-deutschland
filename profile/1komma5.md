@@ -9,7 +9,7 @@
 
 ## Offene Stellen
 
-- [Staff Engineer - Heartbeat AI (m/f/d)](https://join.com/companies/1komma5grad/jobs/17011729-staff-engineer-heartbeat-ai-m-f-d)
+- [Staff Engineer - Heartbeat AI (m/f/d)](https://join.com/companies/1komma5grad/jobs/17052890-staff-engineer-heartbeat-ai-m-f-d)
 
 ## Alle Angaben mit Quellen
 

@@ -1,0 +1,41 @@
+{
+  "name": "Breuninger",
+  "datenname": "E. Breuninger GmbH & Co.",
+  "kurz": "Mode- und Lifestyle-Händler aus Stuttgart mit 13 Häusern und Online-Shops, 6.500 Mitarbeitende.",
+  "kriterien": {
+    "entwicklung": {
+      "stufe": "allgemein_zugesagt",
+      "text": "Trainings bis hin zu Führungsprogrammen, ohne Angaben zu Budget oder Lernzeit",
+      "quelle": "https://jobs.smartrecruiters.com/EBreuningerGmbHCo/744000168579719",
+      "datum": "2026-12-26"
+    },
+    "zukunft": {
+      "stufe": "Investoren_oder_Umsatz_belegt",
+      "text": "1,6 Mrd. € Außenumsatz, rund 60 % davon online (Stand Juli 2025). Die Eigentümer suchten damals einen Käufer",
+      "quelle": "https://excitingcommerce.de/2025/07/23/breuninger-naehert-sich-der-online-milliarde-findet-aber-keinen-kaeufer/",
+      "datum": "2026-12-26"
+    },
+    "ki_arbeit": {
+      "stufe": "Kern_der_Stelle",
+      "text": "Datenpipelines, KI-Workflows, wiederverwendbare KI-Bausteine und MCP-Schnittstellen für das SEO-Team bauen",
+      "quelle": "https://jobs.smartrecruiters.com/EBreuningerGmbHCo/744000168579719",
+      "datum": "2026-12-26"
+    },
+    "remote": {
+      "stufe": "voll",
+      "text": "Full-remote möglich, Standort Stuttgart",
+      "quelle": "https://jobs.smartrecruiters.com/EBreuningerGmbHCo/744000168579719",
+      "datum": "2026-12-26"
+    },
+    "ablauf": null
+  },
+  "passt_fuer": "Datenleute mit SQL, BigQuery und Python, die KI-Workflows für ein Fachteam bauen wollen",
+  "passt_nicht_fuer": "Leute, die mit SEO und E-Commerce nichts zu tun haben wollen",
+  "stimmen": {
+    "portal": "kununu",
+    "note": 3.3,
+    "anzahl": 912,
+    "quelle": "https://www.kununu.com/de/ebreuninger",
+    "datum": "2026-12-26"
+  }
+}

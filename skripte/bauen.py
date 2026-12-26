@@ -57,7 +57,7 @@ def bild(name, alt, link=None, schmal=True, pfad=""):
 
 def quelle(a):
     """Everlast-Karriereseite ohne Link: Everlast-Links laufen nur über den Tracking-Link."""
-    return "Quelle: Everlast-Karriereseite (career.kiberatung.de/ki-manager-v2)" if "career.kiberatung.de" in a["quelle"] else "Quelle: Everlast-Website (kiberatung.de)" if "kiberatung.de" in a["quelle"] else f"[Quelle]({a['quelle']})"
+    return "Quelle: Everlast-Karriereseite (career.kiberatung.de/karriere)" if "career.kiberatung.de" in a["quelle"] else "Quelle: Everlast-Website (kiberatung.de)" if "kiberatung.de" in a["quelle"] else f"[Quelle]({a['quelle']})"
 
 
 def angaben(p, regeln):

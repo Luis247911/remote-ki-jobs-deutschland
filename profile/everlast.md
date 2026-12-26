@@ -14,7 +14,7 @@
 - **Mitarbeiterstimmen:** kununu 4,9 von 5 bei 61 Bewertungen ([Quelle](https://www.kununu.com/de/everlast-consulting), 2026-12-19)
 - **KI im Alltag:** Du setzt KI-Projekte für Kunden um (Automatisierungen, RAG, KI-Telefonagenten), Claude Code und Codex im Terminal sind dein tägliches Werkzeug ([Quelle](https://everlastconsulting.jobs.personio.de/job/1570267?_pc=3425495), 2026-12-20)
 - **Remote:** Remote, Vollzeit, Festanstellung ([Quelle](https://everlastconsulting.jobs.personio.de/job/1570267?_pc=3425495), 2026-12-20)
-- **Bewerbungsablauf:** Kennenlern-Gespräch (15 Min.), je nach Rolle Praxisaufgabe (1 bis 2 Stunden), Karriere-Gespräch (45 Min.). Angebot im Schnitt nach 7 bis 14 Tagen (Quelle: Everlast-Karriereseite (career.kiberatung.de/ki-manager-v2), 2026-12-20)
+- **Bewerbungsablauf:** Kennenlern-Gespräch (15 Min.), je nach Rolle Praxisaufgabe (1 bis 2 Stunden), Karriere-Gespräch (45 Min.). Angebot im Schnitt nach 7 bis 14 Tagen (Quelle: Everlast-Karriereseite (career.kiberatung.de/karriere), 2026-12-26)
 
 ---
 

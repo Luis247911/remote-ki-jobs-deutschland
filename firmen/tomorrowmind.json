@@ -1,0 +1,37 @@
+{
+  "name": "TomorrowMind (Rosby)",
+  "datenname": "TomorrowMind GmbH",
+  "kurz": "Entwickelt mit der Marke Rosby KI-Agenten für den Mittelstand, betrieben in Deutschland.",
+  "kriterien": {
+    "entwicklung": null,
+    "zukunft": {
+      "stufe": "allgemein_beschrieben",
+      "text": "Kleines Team, Plattform läuft laut Firma bereits bei Kunden, ohne Angaben zu Umsatz oder Investoren",
+      "quelle": "https://join.com/companies/rosbyai/jobs/17042246-fullstack-entwickler-in-typescript-next-js-m-w-d",
+      "datum": "2026-12-26"
+    },
+    "ki_arbeit": {
+      "stufe": "Kern_der_Stelle_und_tägliches_Werkzeug",
+      "text": "Oberflächen, Werkzeuge und Betrieb für KI-Agenten bauen. Coding-Agenten wie Claude Code bearbeiten Tickets und bereiten Änderungen vor",
+      "quelle": "https://join.com/companies/rosbyai/jobs/17042246-fullstack-entwickler-in-typescript-next-js-m-w-d",
+      "datum": "2026-12-26"
+    },
+    "remote": {
+      "stufe": "voll",
+      "text": "100 % remote innerhalb Deutschlands",
+      "quelle": "https://join.com/companies/rosbyai/jobs/17042246-fullstack-entwickler-in-typescript-next-js-m-w-d",
+      "datum": "2026-12-26"
+    },
+    "ablauf": {
+      "stufe": "nur_teilweise_beschrieben",
+      "text": "Schritte nicht genannt. Lebenslauf ohne Anschreiben, ein eigenes Projekt ist gern gesehen",
+      "quelle": "https://join.com/companies/rosbyai/jobs/17042246-fullstack-entwickler-in-typescript-next-js-m-w-d",
+      "datum": "2026-12-26",
+      "schritte": [],
+      "dauer": ""
+    }
+  },
+  "passt_fuer": "Eigenständige Entwickler mit TypeScript, die an Agenten-Software im kleinen Team arbeiten wollen",
+  "passt_nicht_fuer": "Leute ohne fließendes Deutsch oder ohne mehrjährige Erfahrung",
+  "stimmen": null
+}

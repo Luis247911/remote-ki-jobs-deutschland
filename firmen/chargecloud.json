@@ -1,0 +1,35 @@
+{
+  "name": "chargecloud",
+  "kurz": "Software für den Betrieb von Ladestationen und E-Mobilität aus Köln.",
+  "kriterien": {
+    "entwicklung": null,
+    "zukunft": {
+      "stufe": "Investoren_oder_Umsatz_belegt",
+      "text": "Gesellschafter RheinEnergie und MENNEKES sagten 2025 einen mittleren zweistelligen Millionenbetrag zu",
+      "quelle": "https://press.chargecloud.de/news-new-financing-round-for-chargecloud-double-digit-million-euro-funding-for-growth-and-expansion-in-europe?id=217062&menueid=34028&l=english",
+      "datum": "2026-12-26"
+    },
+    "ki_arbeit": {
+      "stufe": "tägliches_Werkzeug",
+      "text": "KI-Werkzeuge gehören zum täglichen Programmieren, gute Praktiken werden im Team geteilt",
+      "quelle": "https://chargecloud-gmbh.jobs.personio.com/job/2949108",
+      "datum": "2026-12-26"
+    },
+    "remote": {
+      "stufe": "voll",
+      "text": "Remote-first aus Deutschland oder Spanien, Teamtreffen einmal je Tertial",
+      "quelle": "https://chargecloud-gmbh.jobs.personio.com/job/2949108",
+      "datum": "2026-12-26"
+    },
+    "ablauf": null
+  },
+  "passt_fuer": "Erfahrene Entwickler mit PHP und Vue.js, die gewachsene Systeme modernisieren wollen",
+  "passt_nicht_fuer": "Leute, die eine unbefristete Stelle suchen: Der Vertrag ist auf 12 Monate befristet",
+  "stimmen": {
+    "portal": "kununu",
+    "note": 3.7,
+    "anzahl": 109,
+    "quelle": "https://www.kununu.com/de/chargecloud1",
+    "datum": "2026-12-26"
+  }
+}

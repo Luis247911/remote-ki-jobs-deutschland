@@ -1,0 +1,65 @@
+{
+  "name": "Mercury Media Technology",
+  "datenname": "Mercury Media Technology GmbH & Co.KG",
+  "kurz": "Software für Mediaplanung und Kampagnen aus Hamburg, rund 30 Mitarbeitende.",
+  "kriterien": {
+    "entwicklung": {
+      "stufe": "allgemein_zugesagt",
+      "text": "Konferenzen, Trainings und Zeit zum Ausprobieren neuer KI-Werkzeuge, ohne Angaben zu Budget oder festen Lerntagen",
+      "quelle": "https://getmercury.softgarden.io/job/67970322",
+      "datum": "2026-12-26"
+    },
+    "zukunft": {
+      "stufe": "allgemein_beschrieben",
+      "text": "2016 aus einer der größten unabhängigen Mediaagenturen Deutschlands ausgegründet, ohne Angaben zu Umsatz oder Investoren",
+      "quelle": "https://getmercury.softgarden.io/job/67970322",
+      "datum": "2026-12-26"
+    },
+    "ki_arbeit": {
+      "stufe": "tägliches_Werkzeug",
+      "text": "KI-Agenten schreiben den Großteil des Codes, das Team pflegt eigene Bausteine für Claude Code",
+      "quelle": "https://getmercury.softgarden.io/job/67970322",
+      "datum": "2026-12-26"
+    },
+    "remote": {
+      "stufe": "voll",
+      "text": "Bis zu 100 % remote innerhalb Deutschlands, Büro in Hamburg freiwillig",
+      "quelle": "https://getmercury.softgarden.io/job/67970322",
+      "datum": "2026-12-26"
+    },
+    "ablauf": {
+      "stufe": "Schritte_beschrieben",
+      "text": "Erstkontakt, Kennenlernen mit der Leitung der Softwareentwicklung, Fachgespräch mit dem Team, Probearbeitstag, Rückmeldung oder Angebot",
+      "quelle": "https://getmercury.softgarden.io/job/67970322",
+      "datum": "2026-12-26",
+      "schritte": [
+        [
+          "Erstkontakt",
+          ""
+        ],
+        [
+          "Kennenlernen",
+          "Leitung Softwareentwicklung"
+        ],
+        [
+          "Fachgespräch",
+          "mit dem Team"
+        ],
+        [
+          "Probearbeitstag",
+          "1 Tag"
+        ]
+      ],
+      "dauer": ""
+    }
+  },
+  "passt_fuer": "Entwickler und Datenleute, die lieber entscheiden, was gebaut wird, als selbst jede Zeile zu tippen",
+  "passt_nicht_fuer": "Leute, die Agenten nur nebenbei nutzen oder nicht in Deutschland wohnen wollen",
+  "stimmen": {
+    "portal": "kununu",
+    "note": 4.9,
+    "anzahl": 20,
+    "quelle": "https://www.kununu.com/de/mercury-media-technology1",
+    "datum": "2026-12-26"
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "name": "GovRadar",
+  "kurz": "KI-gestützte Software für Vergaben im öffentlichen Sektor aus München, über 640 Verwaltungen als Kunden.",
+  "kriterien": {
+    "entwicklung": {
+      "stufe": "Budget_oder_Karrierepfad",
+      "text": "Budget für Tools, Weiterbildungen und Reisen, dazu monatliches Coaching",
+      "quelle": "https://karriere.govradar.net/jobs/8379834-engineering-manager-schwerpunkt-frontend-w-m-d",
+      "datum": "2026-12-26"
+    },
+    "zukunft": {
+      "stufe": "Investoren_oder_Umsatz_belegt",
+      "text": "2023 eine Seed-Runde über 1 Mio. €, unter anderem von Karl-Theodor zu Guttenberg und Wolfgang Reitzle",
+      "quelle": "https://www.businessinsider.de/gruenderszene/business/karltheodor-zu-guttenberg-investiert-in-startup-govradar/",
+      "datum": "2026-12-26"
+    },
+    "ki_arbeit": {
+      "stufe": "Kern_der_Stelle_und_tägliches_Werkzeug",
+      "text": "Eine Arbeitsweise aufbauen, in der KI-Agenten Features eigenständig entwickeln. Agenten steuern und Ergebnisse prüfen gehört zum Alltag",
+      "quelle": "https://karriere.govradar.net/jobs/8379834-engineering-manager-schwerpunkt-frontend-w-m-d",
+      "datum": "2026-12-26"
+    },
+    "remote": {
+      "stufe": "voll",
+      "text": "Vollständig remote mit Basis München, letzter Schritt der Bewerbung vor Ort",
+      "quelle": "https://karriere.govradar.net/jobs/8379834-engineering-manager-schwerpunkt-frontend-w-m-d",
+      "datum": "2026-12-26"
+    },
+    "ablauf": {
+      "stufe": "Schritte_und_Dauer_beschrieben",
+      "text": "Gespräch mit Recruiting und Fachbereich (45 Min.), Fallaufgabe, Besprechung mit dem Team, Abschluss mit Head of Engineering und CEO in München. Höchstens vier Wochen, Rückmeldung je Schritt innerhalb von fünf Arbeitstagen",
+      "quelle": "https://karriere.govradar.net/jobs/8379834-engineering-manager-schwerpunkt-frontend-w-m-d",
+      "datum": "2026-12-26",
+      "schritte": [
+        [
+          "Erstgespräch",
+          "45 Min."
+        ],
+        [
+          "Fallaufgabe",
+          ""
+        ],
+        [
+          "Besprechung im Team",
+          ""
+        ],
+        [
+          "Abschluss in München",
+          "vor Ort"
+        ]
+      ],
+      "dauer": "höchstens vier Wochen"
+    }
+  },
+  "passt_fuer": "Führungskräfte mit starkem Frontend-Hintergrund, die ein Team mit KI-Agenten arbeiten lassen",
+  "passt_nicht_fuer": "Leute, die weiter vor allem selbst Code schreiben wollen, oder ohne Deutsch auf C2-Niveau",
+  "stimmen": {
+    "portal": "kununu",
+    "note": 3.9,
+    "anzahl": 26,
+    "quelle": "https://www.kununu.com/de/govradar2",
+    "datum": "2026-12-26"
+  }
+}

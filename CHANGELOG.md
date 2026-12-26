@@ -6,6 +6,15 @@ Versionen nach dem Muster vX.Y.Z:
 - **Y** steigt bei neuen Daten: neue Stellen, neue oder entfernte Firmen, neue Noten.
 - **Z** steigt bei Korrekturen an Texten, Belegen oder Gestaltung ohne neue Daten.
 
+## v1.3.0 (26.12.2026)
+
+- Datenstand 25.12.2026: 108 Stellen bei 70 Firmen (vorher 87 bei 57).
+- 15 neue Firmen: Alexander Thamm, Axelera AI, Breuninger, chargecloud, CHAPTR (Holtzbrinck), finanzen.net, GovRadar, Lease a Bike, Mercury Media Technology, Mimica, notara, RhymeQ, team.blue, TomorrowMind (Rosby), Vivecti Group.
+- Neue Stellen bei Grafana Labs und MAIA. Fünf Stellen entfernt: je eine bei Chainguard, Grafana Labs und Qonto, zwei bei SearchApi.
+- Entfernt, weil keine passende Stelle mehr offen ist: Chainguard und Qonto.
+- Everlast: kununu-Note 4,9 jetzt als geteilte Höchstnote bezeichnet, weil Mercury Media Technology dieselbe Note hat. Quelle für den Bewerbungsablauf aktualisiert.
+- Factor Eleven: Remote gilt laut Anzeige für Deutschland, Italien und Spanien.
+
 ## v1.2.0 (20.12.2026)
 
 - Drei Artikel unter `artikel/`, aus denselben Daten erzeugt: Überblick, Bewerbungsablauf, KI im Alltag. Verlinkt in README und `llms.txt`.

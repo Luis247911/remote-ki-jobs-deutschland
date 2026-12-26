@@ -1,0 +1,41 @@
+{
+  "name": "team.blue",
+  "datenname": "team.blue Global",
+  "kurz": "Europäische Gruppe für Hosting und Online-Dienste mit über 60 Marken und 3,3 Millionen Kunden.",
+  "kriterien": {
+    "entwicklung": {
+      "stufe": "allgemein_zugesagt",
+      "text": "Internes Führungsprogramm, für andere Rollen keine Angaben zu Budget oder Lernzeit",
+      "quelle": "https://team.blue/careers/",
+      "datum": "2026-12-26"
+    },
+    "zukunft": {
+      "stufe": "Investoren_oder_Umsatz_belegt",
+      "text": "Investoren Hg, CPP Investments und Sofina, Gruppe mit 4,8 Mrd. € bewertet",
+      "quelle": "https://team.blue/story-values",
+      "datum": "2026-12-26"
+    },
+    "ki_arbeit": {
+      "stufe": "Kern_der_Stelle_und_tägliches_Werkzeug",
+      "text": "Interne KI-Werkzeuge, MCP-Server und Agenten-Abläufe bauen, Claude Code täglich im Einsatz",
+      "quelle": "https://careers.team.blue/jobs/8941485-ai-tooling-engineer",
+      "datum": "2026-12-26"
+    },
+    "remote": {
+      "stufe": "voll",
+      "text": "Remote-first und überwiegend asynchron, Berlin ist einer von vier Standorten",
+      "quelle": "https://careers.team.blue/jobs/8941485-ai-tooling-engineer",
+      "datum": "2026-12-26"
+    },
+    "ablauf": null
+  },
+  "passt_fuer": "Eigenständige Entwickler ab fünf Jahren Erfahrung, die ohne klassische Führung arbeiten wollen",
+  "passt_nicht_fuer": "Leute, die enge Führung suchen oder Hilfe beim Visum brauchen",
+  "stimmen": {
+    "portal": "Glassdoor",
+    "note": 3.1,
+    "anzahl": 34,
+    "quelle": "https://www.glassdoor.com/Overview/Working-at-team-blue-EI_IE4686323.11,20.htm",
+    "datum": "2026-12-26"
+  }
+}

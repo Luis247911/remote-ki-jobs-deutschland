@@ -30,7 +30,7 @@ def fuss():
 
 def quelle(a):
     """Everlast-Karriereseite ohne Link, wie in der README: Everlast-Links laufen nur über den Tracking-Link."""
-    return "Everlast-Karriereseite (career.kiberatung.de/ki-manager-v2)" if "career.kiberatung.de" in a["quelle"] else "Everlast-Website (kiberatung.de)" if "kiberatung.de" in a["quelle"] else f"[Quelle]({a['quelle']})"
+    return "Everlast-Karriereseite (career.kiberatung.de/karriere)" if "career.kiberatung.de" in a["quelle"] else "Everlast-Website (kiberatung.de)" if "kiberatung.de" in a["quelle"] else f"[Quelle]({a['quelle']})"
 
 
 def zelle(t):

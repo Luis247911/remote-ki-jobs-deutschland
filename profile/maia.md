@@ -9,6 +9,9 @@
 
 ## Offene Stellen
 
+- [(Senior) AI Engineer (m/f/d) – Remote](https://join.com/companies/prodlane/jobs/17067185-senior-ai-engineer-m-f-d-remote)
+- [(Senior) Product Engineer – AI (m/f/d) – Remote](https://join.com/companies/prodlane/jobs/17067186-senior-product-engineer-ai-m-f-d-remote)
+- [(Senior) Software Engineer – AI (m/f/d) – Remote](https://join.com/companies/prodlane/jobs/17067184-senior-software-engineer-ai-m-f-d-remote)
 - [Lead AI Engineer (m/w/d) – Remote](https://join.com/companies/prodlane/jobs/17035839-lead-ai-engineer-m-w-d-remote)
 
 ## Alle Angaben mit Quellen

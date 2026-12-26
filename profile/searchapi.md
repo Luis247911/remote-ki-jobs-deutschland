@@ -9,10 +9,8 @@
 
 ## Offene Stellen
 
-- [AI Integrations Engineer (Open Source ·  Web Search)](https://jobs.ashbyhq.com/SearchApi/f0bf74e7-12bc-4daf-94c2-6fb7b53a3132)
 - [AI Loop Engineer](https://jobs.ashbyhq.com/SearchApi/49bcea08-b6b0-46c4-87c2-57f896cce7dd)
 - [AI Search Engineer](https://jobs.ashbyhq.com/SearchApi/e1c8024a-30a8-4ed2-aec5-9439aaa8b1e3)
-- [Frontend Engineer & UI Designer (Developer Tooling)](https://jobs.ashbyhq.com/SearchApi/597a1f05-d9bd-4827-82f1-794c0d861fff)
 
 ## Alle Angaben mit Quellen
 

@@ -1,0 +1,47 @@
+{
+  "name": "finanzen.net GmbH",
+  "kurz": "Finanzportal und Neobroker aus Karlsruhe, über 250 Mitarbeitende.",
+  "kriterien": {
+    "entwicklung": {
+      "stufe": "allgemein_zugesagt",
+      "text": "Trainings, Seminare und Konferenzen, ohne Angaben zum Budget",
+      "quelle": "https://jobs.smartrecruiters.com/FinanzennetGmbH/744000168507693",
+      "datum": "2026-12-26"
+    },
+    "zukunft": {
+      "stufe": "Investoren_oder_Umsatz_belegt",
+      "text": "Finanzinvestor Inflexion ist seit der Übernahme von Axel Springer beteiligt",
+      "quelle": "https://www.inflexion.com/news-and-insights/news/2024/inflexion-partners-with-founders-to-acquire-finanzennet-from-axel-springer-to-drive-future-growth/",
+      "datum": "2026-12-26"
+    },
+    "ki_arbeit": {
+      "stufe": "tägliches_Werkzeug",
+      "text": "Claude Code gehört zur Standardausstattung der Entwicklung",
+      "quelle": "https://jobs.smartrecruiters.com/FinanzennetGmbH/744000168507693",
+      "datum": "2026-12-26"
+    },
+    "remote": {
+      "stufe": "voll",
+      "text": "Remote in Deutschland, mehrmals im Jahr Treffen in Karlsruhe",
+      "quelle": "https://jobs.smartrecruiters.com/FinanzennetGmbH/744000168507693",
+      "datum": "2026-12-26"
+    },
+    "ablauf": {
+      "stufe": "nur_teilweise_beschrieben",
+      "text": "Schritte nicht genannt. Lebenslauf oder ein eigenes Projekt reichen, Foto und Alter sind nicht nötig",
+      "quelle": "https://jobs.smartrecruiters.com/FinanzennetGmbH/744000168507693",
+      "datum": "2026-12-26",
+      "schritte": [],
+      "dauer": ""
+    }
+  },
+  "passt_fuer": "Führungskräfte mit Java- und Angular-Erfahrung, die Börse und Wertpapierhandel kennen",
+  "passt_nicht_fuer": "Leute ohne Führungserfahrung oder ohne Bezug zum Wertpapierhandel",
+  "stimmen": {
+    "portal": "kununu",
+    "note": 3.8,
+    "anzahl": 62,
+    "quelle": "https://www.kununu.com/de/finanzennet2",
+    "datum": "2026-12-26"
+  }
+}

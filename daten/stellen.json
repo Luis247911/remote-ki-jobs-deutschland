@@ -1,17 +1,17 @@
 {
- "stand": "2026-12-18",
+ "stand": "2026-12-25",
  "stellen": [
   {
-   "id": "80d5d5363a0f",
+   "id": "34707832f875",
    "firma": "1KOMMA5˚",
    "titel": "Staff Engineer - Heartbeat AI (m/f/d)",
    "art": "ki",
    "ort": "Berlin, Germany",
    "remote_beleg": "feld",
    "veroeffentlicht": "2026-08-04",
-   "url": "https://join.com/companies/1komma5grad/jobs/17011729-staff-engineer-heartbeat-ai-m-f-d",
+   "url": "https://join.com/companies/1komma5grad/jobs/17052890-staff-engineer-heartbeat-ai-m-f-d",
    "quelle": "join_com",
-   "erstmals": "2026-12-19",
+   "erstmals": "2026-12-26",
    "pruefsumme": "15938ac373c9",
    "neu": true
   },
@@ -27,7 +27,7 @@
    "quelle": "personio",
    "erstmals": "2026-12-19",
    "pruefsumme": "222d80696437",
-   "neu": true
+   "neu": false
   },
   {
    "id": "d5128b0d54c3",
@@ -41,7 +41,7 @@
    "quelle": "personio",
    "erstmals": "2026-12-19",
    "pruefsumme": "e33ed2033bcf",
-   "neu": true
+   "neu": false
   },
   {
    "id": "d9ce609b8074",
@@ -55,6 +55,20 @@
    "quelle": "join_com",
    "erstmals": "2026-12-19",
    "pruefsumme": "dcddae36aa27",
+   "neu": false
+  },
+  {
+   "id": "c03b37018176",
+   "firma": "Alexander Thamm GmbH",
+   "titel": "KI-Entwickler (m/w/d)",
+   "art": "ki",
+   "ort": "Hybrid (München)",
+   "remote_beleg": "text",
+   "veroeffentlicht": "2026-08-21",
+   "url": "https://alexander-thamm-gmbh.jobs.personio.com/job/2762965",
+   "quelle": "personio",
+   "erstmals": "2026-12-26",
+   "pruefsumme": "49731f7768ec",
    "neu": true
   },
   {
@@ -69,6 +83,20 @@
    "quelle": "personio",
    "erstmals": "2026-12-19",
    "pruefsumme": "fe3172afe8af",
+   "neu": false
+  },
+  {
+   "id": "9e55cf640832",
+   "firma": "Axelera AI",
+   "titel": "Field Application Engineer AI-Infrastructure (EMEA)",
+   "art": "ki",
+   "ort": "Hybrid/Remote - Europe (incl. UK); Estonia (remote); Switzerland (remote); Bulgaria (remote); Serbia (remote); Luxembourg (remote); France (remote); Paris (on-site); Norway (remote); England (remote); Croatia (remote); Sweden (remote); Scotland (remote); Slovenia (remote); Czechia (remote); Florence (on-site); Milan (on-site); Spain (remote); Romania (remote); Netherlands (hybrid); Ukraine (remote); Austria (remote); Denmark (remote); Ireland (remote); Slovakia (remote); EU (remote); Leuven (on-site); Belgium (remote); Northern Ireland (remote); Athens (on-site); Amsterdam (hybrid); Lithuania (remote); UK (remote); Hungary (remote); Finland (remote); Poland (remote); Wales (remote); Germany (remote); Eindhoven (hybrid); Moldova (remote); Albania (remote); Greece (remote); Zurich (on-site); Portugal (remote); Munich (on-site); Bristol (on-site); Italy (remote); Latvia (remote)",
+   "remote_beleg": "feld",
+   "veroeffentlicht": "2026-12-21",
+   "url": "https://jobs.ashbyhq.com/axelera/ee981985-d6be-44c6-a9c9-d403de5f70b0",
+   "quelle": "ashby",
+   "erstmals": "2026-12-26",
+   "pruefsumme": "95097a3efe0d",
    "neu": true
   },
   {
@@ -78,12 +106,12 @@
    "art": "entwicklung",
    "ort": "Germany",
    "remote_beleg": "feld",
-   "veroeffentlicht": "2026-12-16",
+   "veroeffentlicht": "2026-12-22",
    "url": "https://jobs.ashbyhq.com/bjakcareer/907d93c3-192a-4826-8b0d-635a9253c46f",
    "quelle": "ashby",
    "erstmals": "2026-12-19",
    "pruefsumme": "022d063ced97",
-   "neu": true
+   "neu": false
   },
   {
    "id": "9c7a1a9148c1",
@@ -92,12 +120,12 @@
    "art": "ki",
    "ort": "Germany",
    "remote_beleg": "feld",
-   "veroeffentlicht": "2026-12-16",
+   "veroeffentlicht": "2026-12-22",
    "url": "https://jobs.ashbyhq.com/bjakcareer/a854188e-b609-4bf9-a99c-fd9e1915ac11",
    "quelle": "ashby",
    "erstmals": "2026-12-19",
    "pruefsumme": "83759a9c60a5",
-   "neu": true
+   "neu": false
   },
   {
    "id": "070faa17487b",
@@ -106,12 +134,12 @@
    "art": "entwicklung",
    "ort": "Germany",
    "remote_beleg": "feld",
-   "veroeffentlicht": "2026-12-16",
+   "veroeffentlicht": "2026-12-22",
    "url": "https://jobs.ashbyhq.com/bjakcareer/fdf41748-cfc7-4cbd-9944-ee21cad3a75c",
    "quelle": "ashby",
    "erstmals": "2026-12-19",
    "pruefsumme": "e5719bb4916e",
-   "neu": true
+   "neu": false
   },
   {
    "id": "ac95a00fca7c",
@@ -120,12 +148,12 @@
    "art": "ki",
    "ort": "Germany",
    "remote_beleg": "feld",
-   "veroeffentlicht": "2026-12-16",
+   "veroeffentlicht": "2026-12-22",
    "url": "https://jobs.ashbyhq.com/bjakcareer/1fad21e4-efac-4dc5-9165-f8832f012dfa",
    "quelle": "ashby",
    "erstmals": "2026-12-19",
    "pruefsumme": "bad9c9a74bc7",
-   "neu": true
+   "neu": false
   },
   {
    "id": "0aa04f16a903",
@@ -134,12 +162,12 @@
    "art": "ki",
    "ort": "Germany",
    "remote_beleg": "feld",
-   "veroeffentlicht": "2026-12-15",
+   "veroeffentlicht": "2026-12-21",
    "url": "https://jobs.ashbyhq.com/bjakcareer/08b116b5-2b8d-49c8-9a43-3f84ea1623d2",
    "quelle": "ashby",
    "erstmals": "2026-12-19",
    "pruefsumme": "0f07e6dd5209",
-   "neu": true
+   "neu": false
   },
   {
    "id": "ada53ed7b76f",
@@ -148,12 +176,12 @@
    "art": "ki",
    "ort": "Germany",
    "remote_beleg": "feld",
-   "veroeffentlicht": "2026-12-15",
+   "veroeffentlicht": "2026-12-21",
    "url": "https://jobs.ashbyhq.com/bjakcareer/4226ad7e-a43a-4a8c-b30f-80aadf39b69e",
    "quelle": "ashby",
    "erstmals": "2026-12-19",
    "pruefsumme": "ac3062459526",
-   "neu": true
+   "neu": false
   },
   {
    "id": "c557f2cab3c9",
@@ -162,12 +190,12 @@
    "art": "ki",
    "ort": "Germany",
    "remote_beleg": "feld",
-   "veroeffentlicht": "2026-12-15",
+   "veroeffentlicht": "2026-12-21",
    "url": "https://jobs.ashbyhq.com/bjakcareer/903b8c3a-17d6-48c8-a520-50d6be73f104",
    "quelle": "ashby",
    "erstmals": "2026-12-19",
    "pruefsumme": "9071a21226ba",
-   "neu": true
+   "neu": false
   },
   {
    "id": "044096384f7b",
@@ -176,12 +204,12 @@
    "art": "ki",
    "ort": "Germany",
    "remote_beleg": "feld",
-   "veroeffentlicht": "2026-12-15",
+   "veroeffentlicht": "2026-12-21",
    "url": "https://jobs.ashbyhq.com/bjakcareer/fe8a0fa5-880c-4fae-acf8-53aa603cb364",
    "quelle": "ashby",
    "erstmals": "2026-12-19",
    "pruefsumme": "211a7ca392d5",
-   "neu": true
+   "neu": false
   },
   {
    "id": "2601f8f476e4",
@@ -190,12 +218,12 @@
    "art": "entwicklung",
    "ort": "Germany",
    "remote_beleg": "feld",
-   "veroeffentlicht": "2026-12-16",
+   "veroeffentlicht": "2026-12-22",
    "url": "https://jobs.ashbyhq.com/bjakcareer/e619732c-c7ff-4b2d-afe1-1acde334d6db",
    "quelle": "ashby",
    "erstmals": "2026-12-19",
    "pruefsumme": "8fac10bcb66c",
-   "neu": true
+   "neu": false
   },
   {
    "id": "766072bc822b",
@@ -204,12 +232,12 @@
    "art": "ki",
    "ort": "Germany",
    "remote_beleg": "feld",
-   "veroeffentlicht": "2026-12-16",
+   "veroeffentlicht": "2026-12-22",
    "url": "https://jobs.ashbyhq.com/bjakcareer/06616f8f-3912-4bbe-873f-5c805ffc344d",
    "quelle": "ashby",
    "erstmals": "2026-12-19",
    "pruefsumme": "ca5442e2e575",
-   "neu": true
+   "neu": false
   },
   {
    "id": "00793441d28a",
@@ -218,12 +246,12 @@
    "art": "entwicklung",
    "ort": "Germany",
    "remote_beleg": "feld",
-   "veroeffentlicht": "2026-12-16",
+   "veroeffentlicht": "2026-12-22",
    "url": "https://jobs.ashbyhq.com/bjakcareer/ff961e9a-65c3-4e52-bbc6-841cf69d258b",
    "quelle": "ashby",
    "erstmals": "2026-12-19",
    "pruefsumme": "56018ed58105",
-   "neu": true
+   "neu": false
   },
   {
    "id": "701f68222cf4",
@@ -232,12 +260,12 @@
    "art": "ki",
    "ort": "Germany",
    "remote_beleg": "feld",
-   "veroeffentlicht": "2026-12-16",
+   "veroeffentlicht": "2026-12-22",
    "url": "https://jobs.ashbyhq.com/bjakcareer/d7cf838f-9c0d-4db6-9415-8df775285381",
    "quelle": "ashby",
    "erstmals": "2026-12-19",
    "pruefsumme": "4ead0a77426a",
-   "neu": true
+   "neu": false
   },
   {
    "id": "4646ed91f779",
@@ -246,12 +274,12 @@
    "art": "ki",
    "ort": "Germany",
    "remote_beleg": "feld",
-   "veroeffentlicht": "2026-12-16",
+   "veroeffentlicht": "2026-12-22",
    "url": "https://jobs.ashbyhq.com/bjakcareer/c1f96781-5d67-4942-9062-58b4534c1c43",
    "quelle": "ashby",
    "erstmals": "2026-12-19",
    "pruefsumme": "b10fc04722f7",
-   "neu": true
+   "neu": false
   },
   {
    "id": "370187bf3d29",
@@ -260,12 +288,12 @@
    "art": "ki",
    "ort": "Germany",
    "remote_beleg": "feld",
-   "veroeffentlicht": "2026-12-16",
+   "veroeffentlicht": "2026-12-22",
    "url": "https://jobs.ashbyhq.com/bjakcareer/7d473309-4092-4ac7-a9cd-b861e43037fd",
    "quelle": "ashby",
    "erstmals": "2026-12-19",
    "pruefsumme": "8160952b9021",
-   "neu": true
+   "neu": false
   },
   {
    "id": "e1ff23079cce",
@@ -274,12 +302,12 @@
    "art": "ki",
    "ort": "Germany",
    "remote_beleg": "feld",
-   "veroeffentlicht": "2026-12-16",
+   "veroeffentlicht": "2026-12-22",
    "url": "https://jobs.ashbyhq.com/bjakcareer/8d1b9974-513d-4e45-9368-08b740dad43b",
    "quelle": "ashby",
    "erstmals": "2026-12-19",
    "pruefsumme": "516443499cfa",
-   "neu": true
+   "neu": false
   },
   {
    "id": "85cc48294ce7",
@@ -288,12 +316,12 @@
    "art": "ki",
    "ort": "Germany",
    "remote_beleg": "feld",
-   "veroeffentlicht": "2026-12-16",
+   "veroeffentlicht": "2026-12-22",
    "url": "https://jobs.ashbyhq.com/bjakcareer/c2b76ba7-a630-470d-b822-d8b5da562a91",
    "quelle": "ashby",
    "erstmals": "2026-12-19",
    "pruefsumme": "b6ae80d119cb",
-   "neu": true
+   "neu": false
   },
   {
    "id": "6054bd2387cf",
@@ -302,12 +330,12 @@
    "art": "entwicklung",
    "ort": "Germany",
    "remote_beleg": "feld",
-   "veroeffentlicht": "2026-12-16",
+   "veroeffentlicht": "2026-12-22",
    "url": "https://jobs.ashbyhq.com/bjakcareer/0e542e83-6ae2-48d2-91bf-70c9baa9b57f",
    "quelle": "ashby",
    "erstmals": "2026-12-19",
    "pruefsumme": "cb68577fd2ca",
-   "neu": true
+   "neu": false
   },
   {
    "id": "2f70fb50cb38",
@@ -316,12 +344,12 @@
    "art": "ki",
    "ort": "Germany",
    "remote_beleg": "feld",
-   "veroeffentlicht": "2026-12-16",
+   "veroeffentlicht": "2026-12-22",
    "url": "https://jobs.ashbyhq.com/bjakcareer/ce725ff8-d390-4a29-bbe9-e43d5d50180f",
    "quelle": "ashby",
    "erstmals": "2026-12-19",
    "pruefsumme": "173cb6fb5a98",
-   "neu": true
+   "neu": false
   },
   {
    "id": "5b84c7581fce",
@@ -335,7 +363,7 @@
    "quelle": "smartrecruiters",
    "erstmals": "2026-12-19",
    "pruefsumme": "4919b1dc86b1",
-   "neu": true
+   "neu": false
   },
   {
    "id": "2b72f708b0d5",
@@ -349,7 +377,7 @@
    "quelle": "smartrecruiters",
    "erstmals": "2026-12-19",
    "pruefsumme": "dcfd01876f27",
-   "neu": true
+   "neu": false
   },
   {
    "id": "e068a37e83f6",
@@ -363,7 +391,7 @@
    "quelle": "ashby",
    "erstmals": "2026-12-19",
    "pruefsumme": "ecc03e864f23",
-   "neu": true
+   "neu": false
   },
   {
    "id": "8b48fa1fd416",
@@ -377,7 +405,7 @@
    "quelle": "workable",
    "erstmals": "2026-12-19",
    "pruefsumme": "37e692327b3b",
-   "neu": true
+   "neu": false
   },
   {
    "id": "a8618505978c",
@@ -391,7 +419,7 @@
    "quelle": "greenhouse",
    "erstmals": "2026-12-19",
    "pruefsumme": "27da57118baf",
-   "neu": true
+   "neu": false
   },
   {
    "id": "2731200b9f67",
@@ -405,21 +433,7 @@
    "quelle": "greenhouse",
    "erstmals": "2026-12-19",
    "pruefsumme": "c5064907f40b",
-   "neu": true
-  },
-  {
-   "id": "746db0ba1520",
-   "firma": "Chainguard",
-   "titel": "Engineering Manager, AI CICD",
-   "art": "ki",
-   "ort": "Germany - Remote; United Kingdom - Remote; United States - Remote",
-   "remote_beleg": "text",
-   "veroeffentlicht": "2026-10-02",
-   "url": "https://job-boards.greenhouse.io/chainguard/jobs/4718566006",
-   "quelle": "greenhouse",
-   "erstmals": "2026-12-19",
-   "pruefsumme": "e911e9cf9604",
-   "neu": true
+   "neu": false
   },
   {
    "id": "d717c0e16ac8",
@@ -433,20 +447,34 @@
    "quelle": "join_com",
    "erstmals": "2026-12-19",
    "pruefsumme": "af598d53fe1f",
-   "neu": true
+   "neu": false
   },
   {
-   "id": "5e75afe86e92",
+   "id": "4e33120a11b5",
    "firma": "CHAPTERS Group AG",
    "titel": "Forward Deployed AI Engineer",
    "art": "ki",
    "ort": "Berlin, Germany",
    "remote_beleg": "feld",
    "veroeffentlicht": "2026-10-15",
-   "url": "https://join.com/companies/chaptersgroupcom/jobs/17017269-forward-deployed-ai-engineer",
+   "url": "https://join.com/companies/chaptersgroupcom/jobs/17054294-forward-deployed-ai-engineer",
    "quelle": "join_com",
-   "erstmals": "2026-12-19",
+   "erstmals": "2026-12-26",
    "pruefsumme": "4c45d4dab1b8",
+   "neu": true
+  },
+  {
+   "id": "e2376cd8352e",
+   "firma": "chargecloud",
+   "titel": "Senior Fullstack Engineer (PHP/Vue.js)- 12-month fixed-term contract (all genders)",
+   "art": "entwicklung",
+   "ort": "Deutschlandweit Mobil (remote),Spain (remote)",
+   "remote_beleg": "text",
+   "veroeffentlicht": "2026-12-23",
+   "url": "https://chargecloud-gmbh.jobs.personio.com/job/2949108",
+   "quelle": "personio",
+   "erstmals": "2026-12-26",
+   "pruefsumme": "3d7462cfbc44",
    "neu": true
   },
   {
@@ -461,7 +489,7 @@
    "quelle": "ashby",
    "erstmals": "2026-12-19",
    "pruefsumme": "b0fadb62e17b",
-   "neu": true
+   "neu": false
   },
   {
    "id": "6c0d0cb39703",
@@ -475,7 +503,7 @@
    "quelle": "ashby",
    "erstmals": "2026-12-19",
    "pruefsumme": "a45c1c807ce1",
-   "neu": true
+   "neu": false
   },
   {
    "id": "eac38b178a7f",
@@ -489,7 +517,7 @@
    "quelle": "greenhouse",
    "erstmals": "2026-12-19",
    "pruefsumme": "fcb10a9fd6ad",
-   "neu": true
+   "neu": false
   },
   {
    "id": "263bc9eb5fa8",
@@ -503,7 +531,7 @@
    "quelle": "ashby",
    "erstmals": "2026-12-19",
    "pruefsumme": "5098ac63060d",
-   "neu": true
+   "neu": false
   },
   {
    "id": "34cfeba15daa",
@@ -517,7 +545,7 @@
    "quelle": "personio",
    "erstmals": "2026-12-19",
    "pruefsumme": "994d665e81ae",
-   "neu": true
+   "neu": false
   },
   {
    "id": "f985bfac21a0",
@@ -531,7 +559,7 @@
    "quelle": "recruitee",
    "erstmals": "2026-12-19",
    "pruefsumme": "edd1a80ae40d",
-   "neu": true
+   "neu": false
   },
   {
    "id": "635b8a26dad7",
@@ -545,7 +573,7 @@
    "quelle": "personio",
    "erstmals": "2026-12-19",
    "pruefsumme": "6282a3898526",
-   "neu": true
+   "neu": false
   },
   {
    "id": "b8439914e1a2",
@@ -559,19 +587,19 @@
    "quelle": "personio",
    "erstmals": "2026-12-19",
    "pruefsumme": "b7c990cfd3c9",
-   "neu": true
+   "neu": false
   },
   {
-   "id": "96f952b0284c",
+   "id": "d9860a35d94d",
    "firma": "Digitale Leute School",
    "titel": "Software Engineer AI (m/w/d)",
    "art": "ki",
    "ort": "Munich, Germany",
    "remote_beleg": "feld",
    "veroeffentlicht": "2026-07-01",
-   "url": "https://join.com/companies/digitale-leute441/jobs/17034285-software-engineer-ai-m-w-d",
+   "url": "https://join.com/companies/digitale-leute441/jobs/17068023-software-engineer-ai-m-w-d",
    "quelle": "join_com",
-   "erstmals": "2026-12-19",
+   "erstmals": "2026-12-26",
    "pruefsumme": "29f0c9257699",
    "neu": true
   },
@@ -587,7 +615,7 @@
    "quelle": "ashby",
    "erstmals": "2026-12-19",
    "pruefsumme": "1e1000a20d01",
-   "neu": true
+   "neu": false
   },
   {
    "id": "87ef204bbb6d",
@@ -596,12 +624,12 @@
    "art": "ki",
    "ort": "Germany",
    "remote_beleg": "feld",
-   "veroeffentlicht": "2026-12-07",
+   "veroeffentlicht": "2026-12-22",
    "url": "https://jobs.ashbyhq.com/doit/a9b9b284-ea79-4d78-9a76-6cc8999fd9c9",
    "quelle": "ashby",
    "erstmals": "2026-12-19",
    "pruefsumme": "7d0250ab518c",
-   "neu": true
+   "neu": false
   },
   {
    "id": "1af67e2b6847",
@@ -610,12 +638,12 @@
    "art": "ki",
    "ort": "Germany",
    "remote_beleg": "feld",
-   "veroeffentlicht": "2026-12-07",
+   "veroeffentlicht": "2026-12-22",
    "url": "https://jobs.ashbyhq.com/doit/7108e374-89e6-47d1-9cd5-5ea06bf59306",
    "quelle": "ashby",
    "erstmals": "2026-12-19",
    "pruefsumme": "da28d0124966",
-   "neu": true
+   "neu": false
   },
   {
    "id": "9f2b0e9c583f",
@@ -624,12 +652,12 @@
    "art": "ki",
    "ort": "Germany",
    "remote_beleg": "feld",
-   "veroeffentlicht": "2026-12-07",
+   "veroeffentlicht": "2026-12-22",
    "url": "https://jobs.ashbyhq.com/doit/d73f6217-cf19-4d0e-a22a-95bb0a302348",
    "quelle": "ashby",
    "erstmals": "2026-12-19",
    "pruefsumme": "30611da4e744",
-   "neu": true
+   "neu": false
   },
   {
    "id": "a1e4c304bb49",
@@ -638,12 +666,12 @@
    "art": "ki",
    "ort": "Germany",
    "remote_beleg": "feld",
-   "veroeffentlicht": "2026-12-07",
+   "veroeffentlicht": "2026-12-22",
    "url": "https://jobs.ashbyhq.com/doit/fe7d3cbf-8101-4c6d-b0f2-b392e0dd1d2f",
    "quelle": "ashby",
    "erstmals": "2026-12-19",
    "pruefsumme": "d206e8fb64bd",
-   "neu": true
+   "neu": false
   },
   {
    "id": "88ed518de782",
@@ -652,12 +680,12 @@
    "art": "ki",
    "ort": "Germany",
    "remote_beleg": "feld",
-   "veroeffentlicht": "2026-12-08",
+   "veroeffentlicht": "2026-12-22",
    "url": "https://jobs.ashbyhq.com/doit/dbfbb7dd-cedc-4d12-8ebe-f5ca9a88bdc8",
    "quelle": "ashby",
    "erstmals": "2026-12-19",
    "pruefsumme": "072a0e82a396",
-   "neu": true
+   "neu": false
   },
   {
    "id": "fb56c9f5b3fc",
@@ -666,12 +694,12 @@
    "art": "ki",
    "ort": "Germany",
    "remote_beleg": "feld",
-   "veroeffentlicht": "2026-12-08",
+   "veroeffentlicht": "2026-12-22",
    "url": "https://jobs.ashbyhq.com/doit/d7bf2c50-15c6-400a-a03a-034e59e7cdca",
    "quelle": "ashby",
    "erstmals": "2026-12-19",
    "pruefsumme": "307f747fbd5b",
-   "neu": true
+   "neu": false
   },
   {
    "id": "84fbee57c7b1",
@@ -680,12 +708,12 @@
    "art": "ki",
    "ort": "Germany",
    "remote_beleg": "feld",
-   "veroeffentlicht": "2026-12-08",
+   "veroeffentlicht": "2026-12-22",
    "url": "https://jobs.ashbyhq.com/doit/33993e8a-59c1-4196-b36f-3d80009064c2",
    "quelle": "ashby",
    "erstmals": "2026-12-19",
    "pruefsumme": "bbb56d2e20ca",
-   "neu": true
+   "neu": false
   },
   {
    "id": "0650bdce9653",
@@ -694,12 +722,12 @@
    "art": "ki",
    "ort": "Germany",
    "remote_beleg": "feld",
-   "veroeffentlicht": "2026-12-08",
+   "veroeffentlicht": "2026-12-22",
    "url": "https://jobs.ashbyhq.com/doit/d59c463a-1651-4535-b368-136744d27656",
    "quelle": "ashby",
    "erstmals": "2026-12-19",
    "pruefsumme": "afe1fcb95cc0",
-   "neu": true
+   "neu": false
   },
   {
    "id": "c4442ed50127",
@@ -708,11 +736,25 @@
    "art": "ki",
    "ort": "Germany",
    "remote_beleg": "feld",
-   "veroeffentlicht": "2026-12-07",
+   "veroeffentlicht": "2026-12-22",
    "url": "https://jobs.ashbyhq.com/doit/4cd2aab4-c553-4635-af14-187412bcd28c",
    "quelle": "ashby",
    "erstmals": "2026-12-19",
    "pruefsumme": "670d6f27aa3a",
+   "neu": false
+  },
+  {
+   "id": "3a923172598d",
+   "firma": "E. Breuninger GmbH & Co.",
+   "titel": " SEO Analytics & AI Engineer (m/w/d) // remote möglich",
+   "art": "ki",
+   "ort": "Stuttgart, BW, de",
+   "remote_beleg": "feld",
+   "veroeffentlicht": "2026-12-22",
+   "url": "https://jobs.smartrecruiters.com/EBreuningerGmbHCo/744000168579719",
+   "quelle": "smartrecruiters",
+   "erstmals": "2026-12-26",
+   "pruefsumme": "8110b8d64bdf",
    "neu": true
   },
   {
@@ -727,7 +769,7 @@
    "quelle": "join_com",
    "erstmals": "2026-12-19",
    "pruefsumme": "5e39f556c6e8",
-   "neu": true
+   "neu": false
   },
   {
    "id": "149b64ef67dc",
@@ -741,7 +783,7 @@
    "quelle": "teamtailor",
    "erstmals": "2026-12-19",
    "pruefsumme": "fd2f701d4fe6",
-   "neu": true
+   "neu": false
   },
   {
    "id": "79b7fe28886b",
@@ -755,7 +797,7 @@
    "quelle": "ashby",
    "erstmals": "2026-12-19",
    "pruefsumme": "13081329208f",
-   "neu": true
+   "neu": false
   },
   {
    "id": "8b6a3e2bcf2a",
@@ -769,12 +811,12 @@
    "quelle": "softgarden",
    "erstmals": "2026-12-19",
    "pruefsumme": "2060026da018",
-   "neu": true
+   "neu": false
   },
   {
    "id": "2948f27be247",
    "firma": "Factor Eleven",
-   "titel": "Staff Backend Engineer (all genders) – Remote within the EU",
+   "titel": "Staff Backend Engineer (all genders) – Remote (Germany, Italy or Spain)",
    "art": "entwicklung",
    "ort": "Munich",
    "remote_beleg": "feld",
@@ -782,7 +824,7 @@
    "url": "https://jobs.ashbyhq.com/factor-eleven/8c40a3f0-fa19-4a76-a592-5d7da4327dab",
    "quelle": "ashby",
    "erstmals": "2026-12-19",
-   "pruefsumme": "201dc333c233",
+   "pruefsumme": "ba1f4c2349de",
    "neu": true
   },
   {
@@ -797,6 +839,20 @@
    "quelle": "ashby",
    "erstmals": "2026-12-19",
    "pruefsumme": "0a2e437e8373",
+   "neu": false
+  },
+  {
+   "id": "448388b51bc3",
+   "firma": "finanzen.net GmbH",
+   "titel": "Team Lead Software Engineering (m/w/d)",
+   "art": "entwicklung",
+   "ort": "Remote (Karlsruhe, Berlin, München), de",
+   "remote_beleg": "feld",
+   "veroeffentlicht": "2026-12-22",
+   "url": "https://jobs.smartrecruiters.com/FinanzennetGmbH/744000168507693",
+   "quelle": "smartrecruiters",
+   "erstmals": "2026-12-26",
+   "pruefsumme": "68069411e9cc",
    "neu": true
   },
   {
@@ -811,7 +867,7 @@
    "quelle": "personio",
    "erstmals": "2026-12-19",
    "pruefsumme": "eb62b7858466",
-   "neu": true
+   "neu": false
   },
   {
    "id": "2aa2156695c8",
@@ -825,6 +881,20 @@
    "quelle": "join_com",
    "erstmals": "2026-12-19",
    "pruefsumme": "cc1238b0b325",
+   "neu": false
+  },
+  {
+   "id": "b324f3b9d036",
+   "firma": "GetYourGuide",
+   "titel": "Senior ML Ops Engineer",
+   "art": "ki",
+   "ort": "Berlin",
+   "remote_beleg": "feld",
+   "veroeffentlicht": "2026-12-23",
+   "url": "https://jobs.ashbyhq.com/GetYourGuide/9486dc0c-db36-445c-bd56-a2e5d1fed06e",
+   "quelle": "ashby",
+   "erstmals": "2026-12-26",
+   "pruefsumme": "f0afc37fe10d",
    "neu": true
   },
   {
@@ -839,6 +909,20 @@
    "quelle": "personio",
    "erstmals": "2026-12-19",
    "pruefsumme": "cc99b37e40c7",
+   "neu": false
+  },
+  {
+   "id": "3bf77c93f79c",
+   "firma": "GovRadar",
+   "titel": "Engineering Manager Schwerpunkt Frontend (w/m/d)",
+   "art": "entwicklung",
+   "ort": "Munich, Germany",
+   "remote_beleg": "feld",
+   "veroeffentlicht": "2026-08-20",
+   "url": "https://karriere.govradar.net/jobs/8379834-engineering-manager-schwerpunkt-frontend-w-m-d",
+   "quelle": "teamtailor",
+   "erstmals": "2026-12-26",
+   "pruefsumme": "26344e5c00bd",
    "neu": true
   },
   {
@@ -853,20 +937,20 @@
    "quelle": "greenhouse",
    "erstmals": "2026-12-19",
    "pruefsumme": "19d6233be6c8",
-   "neu": true
+   "neu": false
   },
   {
-   "id": "ac1bed29e8da",
+   "id": "9548d8ee34c4",
    "firma": "Grafana Labs",
-   "titel": "Staff Machine Learning Engineer - AI Models, Grafana AI/ML | Germany | Remote",
+   "titel": "Staff AI Engineer, Grafana AI/ML | Germany | Remote",
    "art": "ki",
    "ort": "Germany (Remote)",
    "remote_beleg": "text",
-   "veroeffentlicht": "2026-12-16",
-   "url": "https://job-boards.greenhouse.io/grafanalabs/jobs/6296988004",
+   "veroeffentlicht": "2026-12-02",
+   "url": "https://job-boards.greenhouse.io/grafanalabs/jobs/6278546004",
    "quelle": "greenhouse",
-   "erstmals": "2026-12-19",
-   "pruefsumme": "3207bfd09ff0",
+   "erstmals": "2026-12-26",
+   "pruefsumme": "8ddd67e60bdb",
    "neu": true
   },
   {
@@ -881,76 +965,90 @@
    "quelle": "personio",
    "erstmals": "2026-12-19",
    "pruefsumme": "ca8823ac0a88",
-   "neu": true
+   "neu": false
   },
   {
-   "id": "1c7b6d240f7a",
-   "firma": "Hawk",
-   "titel": "Frontend Engineer - Agentic AI",
-   "art": "ki",
-   "ort": "Munich; Berlin",
-   "remote_beleg": "feld",
-   "veroeffentlicht": "2026-10-14",
-   "url": "https://jobs.ashbyhq.com/hawk/30efed4f-6fc7-496a-bac5-a82989c6485a",
-   "quelle": "ashby",
-   "erstmals": "2026-12-19",
-   "pruefsumme": "3b8fa91976f9",
-   "neu": true
-  },
-  {
-   "id": "7de899273108",
+   "id": "73967206eeaf",
    "firma": "Helsing",
    "titel": "AI Research Engineer - GPU Simulation",
    "art": "ki",
-   "ort": "Munich - Berlin - London - Paris",
-   "remote_beleg": "text",
+   "ort": "Berlin; London; Munich; Paris",
+   "remote_beleg": "feld",
    "veroeffentlicht": "2026-08-21",
-   "url": "https://helsing.ai/jobs/4953387101?gh_jid=4953387101",
-   "quelle": "greenhouse",
-   "erstmals": "2026-12-19",
-   "pruefsumme": "25d78b7cdb6b",
+   "url": "https://jobs.ashbyhq.com/Helsing/e227db3f-c1b7-4bfa-bf51-87c30fe5cce0?embed=js",
+   "quelle": "ashby",
+   "erstmals": "2026-12-26",
+   "pruefsumme": "d1cf46da1cd1",
    "neu": true
   },
   {
-   "id": "11e005e1382a",
+   "id": "0a73582d6d18",
    "firma": "Helsing",
    "titel": "AI Research Engineer - ML & Signal Processing",
    "art": "ki",
-   "ort": "Munich - Berlin - London - Paris",
-   "remote_beleg": "text",
+   "ort": "Berlin; London; Munich; Paris",
+   "remote_beleg": "feld",
    "veroeffentlicht": "2026-11-06",
-   "url": "https://helsing.ai/jobs/5028719101?gh_jid=5028719101",
-   "quelle": "greenhouse",
-   "erstmals": "2026-12-19",
-   "pruefsumme": "1cceb6fb8c05",
+   "url": "https://jobs.ashbyhq.com/Helsing/9ea448bc-d1b2-4e8d-bad2-e58230f5ea4b?embed=js",
+   "quelle": "ashby",
+   "erstmals": "2026-12-26",
+   "pruefsumme": "b612073062f8",
    "neu": true
   },
   {
-   "id": "e77c3aaf4d01",
+   "id": "6971e74a262c",
    "firma": "Helsing",
    "titel": "AI Research Engineer - Reinforcement Learning",
    "art": "ki",
-   "ort": "Munich - Berlin - London - Paris",
-   "remote_beleg": "text",
+   "ort": "Berlin; London; Munich; Paris",
+   "remote_beleg": "feld",
    "veroeffentlicht": "2026-11-06",
-   "url": "https://helsing.ai/jobs/5028731101?gh_jid=5028731101",
-   "quelle": "greenhouse",
-   "erstmals": "2026-12-19",
-   "pruefsumme": "4e7dfef6be70",
+   "url": "https://jobs.ashbyhq.com/Helsing/adac35d0-f6f8-4eff-b341-934d2c5881d6?embed=js",
+   "quelle": "ashby",
+   "erstmals": "2026-12-26",
+   "pruefsumme": "c6b0cc0b2b1d",
    "neu": true
   },
   {
-   "id": "6a7ad4bec86d",
+   "id": "e7fa3d6c2751",
+   "firma": "Helsing",
+   "titel": "AI Research Engineer - Robotics",
+   "art": "ki",
+   "ort": "Berlin; London; Munich; Paris",
+   "remote_beleg": "feld",
+   "veroeffentlicht": "2026-11-06",
+   "url": "https://jobs.ashbyhq.com/Helsing/5ab4dab7-6c81-4002-88f3-f670ad7bee08?embed=js",
+   "quelle": "ashby",
+   "erstmals": "2026-12-26",
+   "pruefsumme": "b09ac592f9cd",
+   "neu": true
+  },
+  {
+   "id": "c0c168616bac",
+   "firma": "Helsing",
+   "titel": "AI Research Engineer - Space",
+   "art": "ki",
+   "ort": "Berlin",
+   "remote_beleg": "feld",
+   "veroeffentlicht": "2026-12-22",
+   "url": "https://jobs.ashbyhq.com/Helsing/ebbf3ea3-3934-48e7-b233-c2481dc6fc5a?embed=js",
+   "quelle": "ashby",
+   "erstmals": "2026-12-26",
+   "pruefsumme": "f8cb873dce95",
+   "neu": true
+  },
+  {
+   "id": "cd9bb769652b",
    "firma": "Helsing",
    "titel": "Staff AI Research Engineer -  3D Computer Vision",
    "art": "ki",
-   "ort": "Munich - Berlin - London - Paris",
-   "remote_beleg": "text",
+   "ort": "Berlin; London; Munich; Paris",
+   "remote_beleg": "feld",
    "veroeffentlicht": "2026-11-06",
-   "url": "https://helsing.ai/jobs/5028718101?gh_jid=5028718101",
-   "quelle": "greenhouse",
-   "erstmals": "2026-12-19",
-   "pruefsumme": "748e0d497c50",
+   "url": "https://jobs.ashbyhq.com/Helsing/edee8169-796f-400a-9ab1-ac968f71e614?embed=js",
+   "quelle": "ashby",
+   "erstmals": "2026-12-26",
+   "pruefsumme": "ce218b261c79",
    "neu": true
   },
   {
@@ -965,6 +1063,20 @@
    "quelle": "workable",
    "erstmals": "2026-12-19",
    "pruefsumme": "c63cc9fd5326",
+   "neu": false
+  },
+  {
+   "id": "b9c32f7e4386",
+   "firma": "Holtzbrinck",
+   "titel": "SENIOR AI ENGINEER (FULL-STACK) (m/f/d)",
+   "art": "ki",
+   "ort": "Berlin, Deutschland",
+   "remote_beleg": "text",
+   "veroeffentlicht": "2026-12-12",
+   "url": "https://holtzbrinck-careers.softgarden.io/job/69217477",
+   "quelle": "softgarden",
+   "erstmals": "2026-12-26",
+   "pruefsumme": "851f91a6fd3a",
    "neu": true
   },
   {
@@ -978,7 +1090,7 @@
    "url": "https://iits.jobs.personio.com/job/2887884",
    "quelle": "personio",
    "erstmals": "2026-12-19",
-   "pruefsumme": "edffd50e5f93",
+   "pruefsumme": "d7337935fff9",
    "neu": true
   },
   {
@@ -993,7 +1105,7 @@
    "quelle": "recruitee",
    "erstmals": "2026-12-19",
    "pruefsumme": "ad435e77f4ae",
-   "neu": true
+   "neu": false
   },
   {
    "id": "c9fba2955761",
@@ -1007,7 +1119,7 @@
    "quelle": "ashby",
    "erstmals": "2026-12-19",
    "pruefsumme": "57b747279140",
-   "neu": true
+   "neu": false
   },
   {
    "id": "bcb148d8bb82",
@@ -1021,7 +1133,7 @@
    "quelle": "personio",
    "erstmals": "2026-12-19",
    "pruefsumme": "c80cc74cb0f4",
-   "neu": true
+   "neu": false
   },
   {
    "id": "3790d8e1a585",
@@ -1035,6 +1147,20 @@
    "quelle": "personio",
    "erstmals": "2026-12-19",
    "pruefsumme": "9ad93a560b40",
+   "neu": false
+  },
+  {
+   "id": "22b277375727",
+   "firma": "Kertos",
+   "titel": "Legal AI Engineer (all genders)",
+   "art": "ki",
+   "ort": "Munich; Berlin",
+   "remote_beleg": "feld",
+   "veroeffentlicht": "2026-12-22",
+   "url": "https://jobs.ashbyhq.com/kertos/ba46de3a-2491-4f42-a29e-c42db46c961a",
+   "quelle": "ashby",
+   "erstmals": "2026-12-26",
+   "pruefsumme": "988deb8b3881",
    "neu": true
   },
   {
@@ -1049,6 +1175,34 @@
    "quelle": "recruitee",
    "erstmals": "2026-12-19",
    "pruefsumme": "29d26f4acc1e",
+   "neu": false
+  },
+  {
+   "id": "cbe6f3742734",
+   "firma": "Lease a Bike Deutschland GmbH",
+   "titel": "Lead AI Platform Engineer (m/f/d)",
+   "art": "ki",
+   "ort": "49661 Cloppenburg, Niedersachsen, Deutschland",
+   "remote_beleg": "text",
+   "veroeffentlicht": "2026-11-26",
+   "url": "https://lease-a-bike.softgarden.io/job/68322318",
+   "quelle": "softgarden",
+   "erstmals": "2026-12-26",
+   "pruefsumme": "0d4e3e1a01ab",
+   "neu": true
+  },
+  {
+   "id": "1a7735d6083c",
+   "firma": "Lease a Bike Deutschland GmbH",
+   "titel": "Senior Machine Learning & AI Engineer (m/f/d)",
+   "art": "ki",
+   "ort": "49661 Cloppenburg, Niedersachsen, Deutschland",
+   "remote_beleg": "text",
+   "veroeffentlicht": "2026-11-30",
+   "url": "https://lease-a-bike.softgarden.io/job/68322003",
+   "quelle": "softgarden",
+   "erstmals": "2026-12-26",
+   "pruefsumme": "385d115df28a",
    "neu": true
   },
   {
@@ -1063,6 +1217,48 @@
    "quelle": "personio",
    "erstmals": "2026-12-19",
    "pruefsumme": "f2ecada28981",
+   "neu": false
+  },
+  {
+   "id": "51ab1fb2dd25",
+   "firma": "MAIA",
+   "titel": "(Senior) AI Engineer (m/f/d) – Remote",
+   "art": "ki",
+   "ort": "Berlin, Germany",
+   "remote_beleg": "feld",
+   "veroeffentlicht": "2026-11-01",
+   "url": "https://join.com/companies/prodlane/jobs/17067185-senior-ai-engineer-m-f-d-remote",
+   "quelle": "join_com",
+   "erstmals": "2026-12-26",
+   "pruefsumme": "68bbfc33e60a",
+   "neu": true
+  },
+  {
+   "id": "706a0e95828d",
+   "firma": "MAIA",
+   "titel": "(Senior) Product Engineer – AI (m/f/d) – Remote",
+   "art": "ki",
+   "ort": "Berlin, Germany",
+   "remote_beleg": "feld",
+   "veroeffentlicht": "2026-11-01",
+   "url": "https://join.com/companies/prodlane/jobs/17067186-senior-product-engineer-ai-m-f-d-remote",
+   "quelle": "join_com",
+   "erstmals": "2026-12-26",
+   "pruefsumme": "c14c99c09f43",
+   "neu": true
+  },
+  {
+   "id": "c705ba783ea4",
+   "firma": "MAIA",
+   "titel": "(Senior) Software Engineer – AI (m/f/d) – Remote",
+   "art": "ki",
+   "ort": "Berlin, Germany",
+   "remote_beleg": "feld",
+   "veroeffentlicht": "2026-11-01",
+   "url": "https://join.com/companies/prodlane/jobs/17067184-senior-software-engineer-ai-m-f-d-remote",
+   "quelle": "join_com",
+   "erstmals": "2026-12-26",
+   "pruefsumme": "daa73dd222e8",
    "neu": true
   },
   {
@@ -1077,7 +1273,7 @@
    "quelle": "join_com",
    "erstmals": "2026-12-19",
    "pruefsumme": "626a6e69a4ec",
-   "neu": true
+   "neu": false
   },
   {
    "id": "2363800b1687",
@@ -1091,7 +1287,7 @@
    "quelle": "personio",
    "erstmals": "2026-12-19",
    "pruefsumme": "22958d055a87",
-   "neu": true
+   "neu": false
   },
   {
    "id": "6d60992b9489",
@@ -1105,7 +1301,7 @@
    "quelle": "personio",
    "erstmals": "2026-12-19",
    "pruefsumme": "48f8a1a211bf",
-   "neu": true
+   "neu": false
   },
   {
    "id": "ece8ecde8a0d",
@@ -1119,6 +1315,76 @@
    "quelle": "ashby",
    "erstmals": "2026-12-19",
    "pruefsumme": "13432f4cc6a0",
+   "neu": false
+  },
+  {
+   "id": "69b031c4281d",
+   "firma": "Mercury Media Technology GmbH & Co.KG",
+   "titel": "Data Engineer – AI-Driven Data Platform (m/f/d)",
+   "art": "ki",
+   "ort": "Deutschland",
+   "remote_beleg": "text",
+   "veroeffentlicht": "2026-11-25",
+   "url": "https://getmercury.softgarden.io/job/68026952",
+   "quelle": "softgarden",
+   "erstmals": "2026-12-26",
+   "pruefsumme": "28344cf205b9",
+   "neu": true
+  },
+  {
+   "id": "e594a7b3a32b",
+   "firma": "Mercury Media Technology GmbH & Co.KG",
+   "titel": "Full-Stack Engineer – AI-Driven Development (m/f/d)",
+   "art": "ki",
+   "ort": "Deutschland",
+   "remote_beleg": "text",
+   "veroeffentlicht": "2026-10-08",
+   "url": "https://getmercury.softgarden.io/job/67971687",
+   "quelle": "softgarden",
+   "erstmals": "2026-12-26",
+   "pruefsumme": "8421ea6a67a6",
+   "neu": true
+  },
+  {
+   "id": "ff86d6ef6557",
+   "firma": "Mercury Media Technology GmbH & Co.KG",
+   "titel": "Senior Full-Stack Engineer – AI-Driven Development (m/f/d)",
+   "art": "ki",
+   "ort": "Deutschland",
+   "remote_beleg": "text",
+   "veroeffentlicht": "2026-10-08",
+   "url": "https://getmercury.softgarden.io/job/67970322",
+   "quelle": "softgarden",
+   "erstmals": "2026-12-26",
+   "pruefsumme": "c68a4396b67a",
+   "neu": true
+  },
+  {
+   "id": "3ecf57e93e06",
+   "firma": "Mimica",
+   "titel": "Senior/Lead AI Engineer - Remote (Europe)",
+   "art": "ki",
+   "ort": "Europe; Netherlands; Germany; Czech Republic; Ireland; Portugal; France; Italy; Estonia; Sweden; Poland; Spain",
+   "remote_beleg": "feld",
+   "veroeffentlicht": "2026-12-23",
+   "url": "https://jobs.ashbyhq.com/mimica/74f4e870-551a-44a5-b013-48efa3609a2e",
+   "quelle": "ashby",
+   "erstmals": "2026-12-26",
+   "pruefsumme": "851722378c96",
+   "neu": true
+  },
+  {
+   "id": "148c5352d68c",
+   "firma": "Mimica",
+   "titel": "Senior/Lead Machine Learning Engineer - Remote (Europe)",
+   "art": "ki",
+   "ort": "Europe; Netherlands; Germany; Czech Republic; Ireland; Romania; Hungary; Switzerland; Croatia; Portugal; France; Denmark; Greece; Italy; Austria; Estonia; Sweden; Belgium; Poland; Norway; Spain",
+   "remote_beleg": "feld",
+   "veroeffentlicht": "2026-12-21",
+   "url": "https://jobs.ashbyhq.com/mimica/c439ea33-291a-42f3-b7f0-6031027cafa1",
+   "quelle": "ashby",
+   "erstmals": "2026-12-26",
+   "pruefsumme": "4a46c8c2143a",
    "neu": true
   },
   {
@@ -1133,7 +1399,7 @@
    "quelle": "personio",
    "erstmals": "2026-12-19",
    "pruefsumme": "ec2c80e55515",
-   "neu": true
+   "neu": false
   },
   {
    "id": "a3fa7cc8742c",
@@ -1147,6 +1413,34 @@
    "quelle": "ashby",
    "erstmals": "2026-12-19",
    "pruefsumme": "1a6f560c8067",
+   "neu": false
+  },
+  {
+   "id": "fd5a4d99a98b",
+   "firma": "NotarPartner GmbH",
+   "titel": "Engineering Lead (m/w/d) TS, React, Next.js & AI 100% Remote",
+   "art": "ki",
+   "ort": "Berlin, Germany",
+   "remote_beleg": "feld",
+   "veroeffentlicht": "2026-12-20",
+   "url": "https://join.com/companies/notarpartnerde/jobs/17058005-engineering-lead-m-w-d-ts-react-next-js-und-ai-100-remote",
+   "quelle": "join_com",
+   "erstmals": "2026-12-26",
+   "pruefsumme": "98638dbada8d",
+   "neu": true
+  },
+  {
+   "id": "7af6eafa17aa",
+   "firma": "NotarPartner GmbH",
+   "titel": "Junior Product Engineer (m/w/d) TS, React, Next.js & AI 100% Remote",
+   "art": "ki",
+   "ort": "Berlin, Germany",
+   "remote_beleg": "feld",
+   "veroeffentlicht": "2026-12-20",
+   "url": "https://join.com/companies/notarpartnerde/jobs/17058004-junior-product-engineer-m-w-d-ts-react-next-js-und-ai-100-remote",
+   "quelle": "join_com",
+   "erstmals": "2026-12-26",
+   "pruefsumme": "14b0c87e0602",
    "neu": true
   },
   {
@@ -1161,7 +1455,7 @@
    "quelle": "teamtailor",
    "erstmals": "2026-12-19",
    "pruefsumme": "8106af3ee6dd",
-   "neu": true
+   "neu": false
   },
   {
    "id": "1209f3039dee",
@@ -1175,7 +1469,7 @@
    "quelle": "ashby",
    "erstmals": "2026-12-19",
    "pruefsumme": "1e586e77750f",
-   "neu": true
+   "neu": false
   },
   {
    "id": "b2c1015e9708",
@@ -1189,7 +1483,7 @@
    "quelle": "personio",
    "erstmals": "2026-12-19",
    "pruefsumme": "1806f822a4e4",
-   "neu": true
+   "neu": false
   },
   {
    "id": "7d5055254dd6",
@@ -1203,7 +1497,7 @@
    "quelle": "join_com",
    "erstmals": "2026-12-19",
    "pruefsumme": "3d4157878de5",
-   "neu": true
+   "neu": false
   },
   {
    "id": "3c1416658b22",
@@ -1217,21 +1511,7 @@
    "quelle": "personio",
    "erstmals": "2026-12-19",
    "pruefsumme": "07c40b1b2b7c",
-   "neu": true
-  },
-  {
-   "id": "ddb2b784d884",
-   "firma": "Qonto",
-   "titel": "Machine Learning Engineer for AI Engines",
-   "art": "ki",
-   "ort": "Paris, France; Berlin, Germany; Milan, Italy; Madrid, Spain; Barcelona, Spain",
-   "remote_beleg": "feld",
-   "veroeffentlicht": "2026-12-17",
-   "url": "https://jobs.ashbyhq.com/qonto/8173f940-20f8-4799-8b05-18b33664a809",
-   "quelle": "ashby",
-   "erstmals": "2026-12-19",
-   "pruefsumme": "e3613d034b06",
-   "neu": true
+   "neu": false
   },
   {
    "id": "792d37e81bc0",
@@ -1245,47 +1525,61 @@
    "quelle": "recruitee",
    "erstmals": "2026-12-19",
    "pruefsumme": "f8f7fd3d40d2",
+   "neu": false
+  },
+  {
+   "id": "83ef539ad3b8",
+   "firma": "RhymeQ Technologies GmbH",
+   "titel": "Lead Software Engineer, Platform (m/f/d)",
+   "art": "entwicklung",
+   "ort": "Berlin, Germany",
+   "remote_beleg": "feld",
+   "veroeffentlicht": "2026-12-23",
+   "url": "https://join.com/companies/rhymeqcom/jobs/17065316-lead-software-engineer-platform-m-f-d",
+   "quelle": "join_com",
+   "erstmals": "2026-12-26",
+   "pruefsumme": "bb4fcd60eb58",
    "neu": true
   },
   {
-   "id": "b3dbcbd32cd1",
+   "id": "c641b6a49882",
    "firma": "Rockstardevelopers GmbH",
    "titel": "Fullstack Entwickler TypeScript – Node.js, Angular oder React, AWS (m/w/d)",
    "art": "entwicklung",
    "ort": "Berlin, Germany",
    "remote_beleg": "feld",
    "veroeffentlicht": "2026-10-27",
-   "url": "https://join.com/companies/rockstardevelopers/jobs/17023544-fullstack-entwickler-typescript-node-js-angular-oder-react-aws-m-w-d",
+   "url": "https://join.com/companies/rockstardevelopers/jobs/17057924-fullstack-entwickler-typescript-node-js-angular-oder-react-aws-m-w-d",
    "quelle": "join_com",
-   "erstmals": "2026-12-19",
+   "erstmals": "2026-12-26",
    "pruefsumme": "8a526a187fbf",
    "neu": true
   },
   {
-   "id": "70248eab4db8",
+   "id": "0c797b937478",
    "firma": "Rockstardevelopers GmbH",
    "titel": "KI-Entwickler LLM / RAG / Agenten – Python oder TypeScript (m/w/d)",
    "art": "ki",
    "ort": "Berlin, Germany",
    "remote_beleg": "feld",
    "veroeffentlicht": "2026-10-27",
-   "url": "https://join.com/companies/rockstardevelopers/jobs/17021449-ki-entwickler-llm-rag-agenten-python-oder-typescript-m-w-d",
+   "url": "https://join.com/companies/rockstardevelopers/jobs/17053992-ki-entwickler-llm-rag-agenten-python-oder-typescript-m-w-d",
    "quelle": "join_com",
-   "erstmals": "2026-12-19",
+   "erstmals": "2026-12-26",
    "pruefsumme": "c713c64443c4",
    "neu": true
   },
   {
-   "id": "e5482248d4d3",
+   "id": "55ad0a1af76f",
    "firma": "Rockstardevelopers GmbH",
    "titel": "Senior Frontend Developer React/TypeScript – Designsystem, Web Components, Barrierefreiheit (m/w/d)",
    "art": "entwicklung",
    "ort": "Berlin, Germany",
    "remote_beleg": "feld",
    "veroeffentlicht": "2026-11-28",
-   "url": "https://join.com/companies/rockstardevelopers/jobs/17032662-senior-frontend-developer-react-typescript-designsystem-web-components-barrierefreiheit-m-w-d",
+   "url": "https://join.com/companies/rockstardevelopers/jobs/17066665-senior-frontend-developer-react-typescript-designsystem-web-components-barrierefreiheit-m-w-d",
    "quelle": "join_com",
-   "erstmals": "2026-12-19",
+   "erstmals": "2026-12-26",
    "pruefsumme": "96bd7ba00162",
    "neu": true
   },
@@ -1301,7 +1595,7 @@
    "quelle": "join_com",
    "erstmals": "2026-12-19",
    "pruefsumme": "e1ca1bae5d0d",
-   "neu": true
+   "neu": false
   },
   {
    "id": "c6c939b796ce",
@@ -1315,21 +1609,7 @@
    "quelle": "join_com",
    "erstmals": "2026-12-19",
    "pruefsumme": "5c50f707cb79",
-   "neu": true
-  },
-  {
-   "id": "10006021921e",
-   "firma": "SearchApi",
-   "titel": "AI Integrations Engineer (Open Source ·  Web Search)",
-   "art": "ki",
-   "ort": "Remote - Lithuania; Remote - North Macedonia; Remote - Canada; Remote - Israel; Remote; Remote - Croatia; Remote - Argentina; Remote - Italy; Remote - Sweden; Remote - Luxembourg; Remote - Portugal; Remote - Latvia; Remote - Hong Kong; Remote - Romania; Remote - Egypt; Remote - Denmark; Remote - Colombia; Remote - Costa Rica; Remote - Germany; Remote - Australia; Remote - Norway; Remote - Cyprus; Remote - Philippines; Remote - New Zealand; Remote - Poland; Remote - Hungary; Remote - Moldova; Remote - Estonia; Remote - Chile; Remote - Brazil; Remote - Malaysia; Remote - Kazakhstan; Remote - Slovakia; Remote - Vietnam; Remote - Netherlands; Remote - Japan; Remote - France; Remote - United Kingdom; Remote - Turkey; Remote - Bulgaria; Remote - Uruguay; Remote - Iceland; Remote - South Korea; Remote - South Africa; Remote - Czech Republic; Remote - Greece; Remote - Taiwan; Remote - Finland; Remote - Slovenia; Remote - Albania; Remote - Austria; Remote - Belgium; Remote - Malta; Remote - Mexico; Remote - Georgia; Remote - Ireland; Remote - Serbia; Remote - Spain; Remote - Singapore",
-   "remote_beleg": "feld",
-   "veroeffentlicht": "2026-06-22",
-   "url": "https://jobs.ashbyhq.com/SearchApi/f0bf74e7-12bc-4daf-94c2-6fb7b53a3132",
-   "quelle": "ashby",
-   "erstmals": "2026-12-19",
-   "pruefsumme": "d762494beeec",
-   "neu": true
+   "neu": false
   },
   {
    "id": "9fabbdc50b63",
@@ -1343,7 +1623,7 @@
    "quelle": "ashby",
    "erstmals": "2026-12-19",
    "pruefsumme": "a4204ac3725e",
-   "neu": true
+   "neu": false
   },
   {
    "id": "24d6ff7d1a17",
@@ -1357,21 +1637,7 @@
    "quelle": "ashby",
    "erstmals": "2026-12-19",
    "pruefsumme": "66be0c508c05",
-   "neu": true
-  },
-  {
-   "id": "707965b9af14",
-   "firma": "SearchApi",
-   "titel": "Frontend Engineer & UI Designer (Developer Tooling)",
-   "art": "entwicklung",
-   "ort": "Remote - Lithuania; Remote - North Macedonia; Remote - Canada; Remote - Israel; Remote; Remote - Croatia; Remote - Argentina; Remote - Italy; Remote - Sweden; Remote - Luxembourg; Remote - Portugal; Remote - Latvia; Remote - Hong Kong; Remote - Romania; Remote - Egypt; Remote - Denmark; Remote - Colombia; Remote - Costa Rica; Remote - Germany; Remote - Australia; Remote - Norway; Remote - Cyprus; Remote - Philippines; Remote - New Zealand; Remote - Poland; Remote - Hungary; Remote - Moldova; Remote - Estonia; Remote - Chile; Remote - Brazil; Remote - Malaysia; Remote - Kazakhstan; Remote - Slovakia; Remote - Vietnam; Remote - Netherlands; Remote - Japan; Remote - France; Remote - United Kingdom; Remote - Turkey; Remote - Bulgaria; Remote - Uruguay; Remote - Iceland; Remote - South Korea; Remote - South Africa; Remote - Czech Republic; Remote - Greece; Remote - Taiwan; Remote - Finland; Remote - Slovenia; Remote - Albania; Remote - Austria; Remote - Belgium; Remote - Malta; Remote - Mexico; Remote - Georgia; Remote - Ireland; Remote - Serbia; Remote - Spain; Remote - Singapore",
-   "remote_beleg": "feld",
-   "veroeffentlicht": "2026-06-22",
-   "url": "https://jobs.ashbyhq.com/SearchApi/597a1f05-d9bd-4827-82f1-794c0d861fff",
-   "quelle": "ashby",
-   "erstmals": "2026-12-19",
-   "pruefsumme": "8710e9e807a6",
-   "neu": true
+   "neu": false
   },
   {
    "id": "892835d37eba",
@@ -1385,7 +1651,7 @@
    "quelle": "personio",
    "erstmals": "2026-12-19",
    "pruefsumme": "dffc3845f900",
-   "neu": true
+   "neu": false
   },
   {
    "id": "3ac5b2c8c363",
@@ -1398,7 +1664,7 @@
    "url": "https://careers.smartclip.tv/jobs/8872136-ai-first-frontend-engineer-w-m-d",
    "quelle": "teamtailor",
    "erstmals": "2026-12-19",
-   "pruefsumme": "0dd57ebc22da",
+   "pruefsumme": "72b3387176fa",
    "neu": true
   },
   {
@@ -1413,7 +1679,7 @@
    "quelle": "ashby",
    "erstmals": "2026-12-19",
    "pruefsumme": "ac69bf88419b",
-   "neu": true
+   "neu": false
   },
   {
    "id": "6f7b683109cf",
@@ -1427,7 +1693,7 @@
    "quelle": "ashby",
    "erstmals": "2026-12-19",
    "pruefsumme": "e7675b9dfaf2",
-   "neu": true
+   "neu": false
   },
   {
    "id": "af0fba4c5fdd",
@@ -1441,7 +1707,7 @@
    "quelle": "ashby",
    "erstmals": "2026-12-19",
    "pruefsumme": "ddaac65b9473",
-   "neu": true
+   "neu": false
   },
   {
    "id": "6a3a4d95aede",
@@ -1455,6 +1721,34 @@
    "quelle": "personio",
    "erstmals": "2026-12-19",
    "pruefsumme": "93f6a96ef3d1",
+   "neu": false
+  },
+  {
+   "id": "e9a32c99cec4",
+   "firma": "team.blue Global",
+   "titel": "AI Tooling Engineer",
+   "art": "ki",
+   "ort": "Barcelona, Spain; Firenze, Italy; Berlin, Germany; Lisboa, Portugal",
+   "remote_beleg": "feld",
+   "veroeffentlicht": "2026-12-23",
+   "url": "https://careers.team.blue/jobs/8941485-ai-tooling-engineer",
+   "quelle": "teamtailor",
+   "erstmals": "2026-12-26",
+   "pruefsumme": "38613ae5189d",
+   "neu": true
+  },
+  {
+   "id": "2a2b9ed85b02",
+   "firma": "team.blue Global",
+   "titel": "Senior Backend Developer",
+   "art": "entwicklung",
+   "ort": "Barcelona, Spain; Firenze, Italy; Lisboa, Portugal; Berlin, Germany",
+   "remote_beleg": "feld",
+   "veroeffentlicht": "2026-12-23",
+   "url": "https://careers.team.blue/jobs/8939667-senior-backend-developer",
+   "quelle": "teamtailor",
+   "erstmals": "2026-12-26",
+   "pruefsumme": "8234a8114c89",
    "neu": true
   },
   {
@@ -1469,6 +1763,48 @@
    "quelle": "smartrecruiters",
    "erstmals": "2026-12-19",
    "pruefsumme": "289af4d86262",
+   "neu": false
+  },
+  {
+   "id": "99ee00bed4f9",
+   "firma": "TomorrowMind GmbH",
+   "titel": "Fullstack-Entwickler:in TypeScript / Next.js (m/w/d)",
+   "art": "entwicklung",
+   "ort": "Berlin, Germany",
+   "remote_beleg": "feld",
+   "veroeffentlicht": "2026-12-01",
+   "url": "https://join.com/companies/rosbyai/jobs/17042246-fullstack-entwickler-in-typescript-next-js-m-w-d",
+   "quelle": "join_com",
+   "erstmals": "2026-12-26",
+   "pruefsumme": "00e5075e51d6",
+   "neu": true
+  },
+  {
+   "id": "df5bc0072491",
+   "firma": "TomorrowMind GmbH",
+   "titel": "Senior Platform Engineer (DevOps & Backend) (m/w/d)",
+   "art": "entwicklung",
+   "ort": "Berlin, Germany",
+   "remote_beleg": "feld",
+   "veroeffentlicht": "2026-12-01",
+   "url": "https://join.com/companies/rosbyai/jobs/17044548-senior-platform-engineer-devops-und-backend-m-w-d",
+   "quelle": "join_com",
+   "erstmals": "2026-12-26",
+   "pruefsumme": "41666a0d8607",
+   "neu": true
+  },
+  {
+   "id": "49f484408965",
+   "firma": "True Talent Solutions Partners",
+   "titel": "Software Engineer, AI Code Evaluation (Contract)",
+   "art": "ki",
+   "ort": "Remote; Romania; Poland; Canada; Brazil; Germany; Australia; Ukraine; Norway; New Zealand; Sweden; Denmark; Argentina; Netherlands; United Kingdom; United States; Ireland",
+   "remote_beleg": "feld",
+   "veroeffentlicht": "2026-12-05",
+   "url": "https://jobs.ashbyhq.com/true-talent-solutions-partners/2036d2c9-5dca-411f-926d-02ab99e5d6d4",
+   "quelle": "ashby",
+   "erstmals": "2026-12-26",
+   "pruefsumme": "dbca35411299",
    "neu": true
   },
   {
@@ -1483,7 +1819,7 @@
    "quelle": "teamtailor",
    "erstmals": "2026-12-19",
    "pruefsumme": "fc1b992dea01",
-   "neu": true
+   "neu": false
   },
   {
    "id": "d7c51f6ec64e",
@@ -1497,7 +1833,7 @@
    "quelle": "teamtailor",
    "erstmals": "2026-12-19",
    "pruefsumme": "d612be148cf2",
-   "neu": true
+   "neu": false
   },
   {
    "id": "dc35615837b8",
@@ -1511,6 +1847,20 @@
    "quelle": "recruitee",
    "erstmals": "2026-12-19",
    "pruefsumme": "c72878c552b2",
+   "neu": false
+  },
+  {
+   "id": "3c215c52cb2e",
+   "firma": "Vivecti Group GmbH",
+   "titel": "Senior Backend Developer (m/w/d) – C# / .NET",
+   "art": "entwicklung",
+   "ort": "Berlin, Deutschland",
+   "remote_beleg": "text",
+   "veroeffentlicht": "2026-12-22",
+   "url": "https://vivecti-group.softgarden.io/job/67916202",
+   "quelle": "softgarden",
+   "erstmals": "2026-12-26",
+   "pruefsumme": "85ec3600f303",
    "neu": true
   },
   {
@@ -1525,7 +1875,7 @@
    "quelle": "softgarden",
    "erstmals": "2026-12-19",
    "pruefsumme": "86271b68a5e5",
-   "neu": true
+   "neu": false
   },
   {
    "id": "052ae996cdd6",
@@ -1539,7 +1889,7 @@
    "quelle": "workable",
    "erstmals": "2026-12-19",
    "pruefsumme": "d33464699c1f",
-   "neu": true
+   "neu": false
   },
   {
    "id": "6ef6a3875073",
@@ -1553,7 +1903,7 @@
    "quelle": "ashby",
    "erstmals": "2026-12-19",
    "pruefsumme": "c50798025ada",
-   "neu": true
+   "neu": false
   },
   {
    "id": "6a425448dde6",
@@ -1567,7 +1917,7 @@
    "quelle": "personio",
    "erstmals": "2026-12-19",
    "pruefsumme": "c47c951de334",
-   "neu": true
+   "neu": false
   }
  ]
 }

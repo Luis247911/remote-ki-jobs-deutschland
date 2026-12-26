@@ -1,0 +1,50 @@
+{
+  "name": "notara (NotarPartner)",
+  "datenname": "NotarPartner GmbH",
+  "kurz": "Digitale Arbeitsumgebung für Notariate mit KI-Assistenz, junges Unternehmen aus Münster.",
+  "kriterien": {
+    "entwicklung": null,
+    "zukunft": {
+      "stufe": "Investoren_oder_Umsatz_belegt",
+      "text": "Eine Finanzierungsrunde im September 2026 mit zwei privaten Investoren, Betrag nicht öffentlich",
+      "quelle": "https://www.startupdetector.de/startup/notarpartner/",
+      "datum": "2026-12-26"
+    },
+    "ki_arbeit": {
+      "stufe": "Kern_der_Stelle_und_tägliches_Werkzeug",
+      "text": "KI-Assistenz für Notariate weiterentwickeln und selbst täglich mit KI-Werkzeugen programmieren",
+      "quelle": "https://join.com/companies/notarpartnerde/jobs/17058005-engineering-lead-m-w-d-ts-react-next-js-und-ai-100-remote",
+      "datum": "2026-12-26"
+    },
+    "remote": {
+      "stufe": "voll",
+      "text": "100 % remote innerhalb Deutschlands, gelegentliche Teamtreffen",
+      "quelle": "https://join.com/companies/notarpartnerde/jobs/17058005-engineering-lead-m-w-d-ts-react-next-js-und-ai-100-remote",
+      "datum": "2026-12-26"
+    },
+    "ablauf": {
+      "stufe": "Schritte_beschrieben",
+      "text": "Videogespräch mit dem CTO (20 bis 30 Min.), je nach Rolle Praxisaufgabe oder vertiefendes Gespräch, dann Kennenlernen des Teams",
+      "quelle": "https://join.com/companies/notarpartnerde/jobs/17058005-engineering-lead-m-w-d-ts-react-next-js-und-ai-100-remote",
+      "datum": "2026-12-26",
+      "schritte": [
+        [
+          "Videogespräch mit CTO",
+          "20 bis 30 Min."
+        ],
+        [
+          "Praxisaufgabe oder Vertiefung",
+          "je nach Rolle"
+        ],
+        [
+          "Team kennenlernen",
+          ""
+        ]
+      ],
+      "dauer": ""
+    }
+  },
+  "passt_fuer": "Produktnahe Entwickler mit TypeScript und React, auch ohne formale Berufserfahrung, sowie eine technische Führungskraft",
+  "passt_nicht_fuer": "Leute ohne Deutsch auf C2-Niveau",
+  "stimmen": null
+}

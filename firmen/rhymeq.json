@@ -1,0 +1,36 @@
+{
+  "name": "RhymeQ Technologies GmbH",
+  "kurz": "Macht Quantencomputer mit Python programmierbar, Start-up aus Karlsruhe.",
+  "kriterien": {
+    "entwicklung": null,
+    "zukunft": {
+      "stufe": "Investoren_oder_Umsatz_belegt",
+      "text": "2,2 Mio. $ in einer Pre-Seed-Runde im Oktober 2026, angeführt von Ground State Ventures",
+      "quelle": "https://www.rhymeq.com/news/pre-seed-news",
+      "datum": "2026-12-26"
+    },
+    "ki_arbeit": {
+      "stufe": "tägliches_Werkzeug",
+      "text": "Coding-Agenten fest in die Entwicklung einbauen, dazu KI-Agenten in der eigenen Plattform",
+      "quelle": "https://join.com/companies/rhymeqcom/jobs/17065316-lead-software-engineer-platform-m-f-d",
+      "datum": "2026-12-26"
+    },
+    "remote": {
+      "stufe": "voll",
+      "text": "Remote innerhalb Europas",
+      "quelle": "https://join.com/companies/rhymeqcom/jobs/17065316-lead-software-engineer-platform-m-f-d",
+      "datum": "2026-12-26"
+    },
+    "ablauf": {
+      "stufe": "nur_teilweise_beschrieben",
+      "text": "Schritte nicht genannt. Statt Anschreiben eine kurze Fachfrage in drei Sätzen beantworten, schnelle Antwort zugesagt",
+      "quelle": "https://join.com/companies/rhymeqcom/jobs/17065316-lead-software-engineer-platform-m-f-d",
+      "datum": "2026-12-26",
+      "schritte": [],
+      "dauer": ""
+    }
+  },
+  "passt_fuer": "Sehr erfahrene Entwickler, die eine Cloud-Plattform von Grund auf bauen wollen",
+  "passt_nicht_fuer": "Leute mit weniger als zehn Jahren Erfahrung",
+  "stimmen": null
+}

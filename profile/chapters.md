@@ -10,7 +10,7 @@
 ## Offene Stellen
 
 - [AI Platform Engineer (m/w/d) | AI Hub für 10+ Unternehmen](https://join.com/companies/chaptersgroupcom/jobs/17045537-ai-platform-engineer-m-w-d-oder-ai-hub-fuer-10-unternehmen)
-- [Forward Deployed AI Engineer](https://join.com/companies/chaptersgroupcom/jobs/17017269-forward-deployed-ai-engineer)
+- [Forward Deployed AI Engineer](https://join.com/companies/chaptersgroupcom/jobs/17054294-forward-deployed-ai-engineer)
 
 ## Alle Angaben mit Quellen
 

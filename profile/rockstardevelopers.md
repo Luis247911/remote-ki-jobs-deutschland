@@ -9,9 +9,9 @@
 
 ## Offene Stellen
 
-- [Fullstack Entwickler TypeScript – Node.js, Angular oder React, AWS (m/w/d)](https://join.com/companies/rockstardevelopers/jobs/17023544-fullstack-entwickler-typescript-node-js-angular-oder-react-aws-m-w-d)
-- [KI-Entwickler LLM / RAG / Agenten – Python oder TypeScript (m/w/d)](https://join.com/companies/rockstardevelopers/jobs/17021449-ki-entwickler-llm-rag-agenten-python-oder-typescript-m-w-d)
-- [Senior Frontend Developer React/TypeScript – Designsystem, Web Components, Barrierefreiheit (m/w/d)](https://join.com/companies/rockstardevelopers/jobs/17032662-senior-frontend-developer-react-typescript-designsystem-web-components-barrierefreiheit-m-w-d)
+- [Fullstack Entwickler TypeScript – Node.js, Angular oder React, AWS (m/w/d)](https://join.com/companies/rockstardevelopers/jobs/17057924-fullstack-entwickler-typescript-node-js-angular-oder-react-aws-m-w-d)
+- [KI-Entwickler LLM / RAG / Agenten – Python oder TypeScript (m/w/d)](https://join.com/companies/rockstardevelopers/jobs/17053992-ki-entwickler-llm-rag-agenten-python-oder-typescript-m-w-d)
+- [Senior Frontend Developer React/TypeScript – Designsystem, Web Components, Barrierefreiheit (m/w/d)](https://join.com/companies/rockstardevelopers/jobs/17066665-senior-frontend-developer-react-typescript-designsystem-web-components-barrierefreiheit-m-w-d)
 - [Senior Fullstack Developer Java oder Kotlin / Angular oder React – Spring Boot, Kubernetes (m/w/d)](https://join.com/companies/rockstardevelopers/jobs/17039511-senior-fullstack-developer-java-oder-kotlin-angular-oder-react-spring-boot-kubernetes-m-w-d)
 - [Senior Java Backend Developer – Spring Boot, PostgreSQL, Kubernetes (m/w/d) – Festanstellung](https://join.com/companies/rockstardevelopers/jobs/17040979-senior-java-backend-developer-spring-boot-postgresql-kubernetes-m-w-d-festanstellung)
 

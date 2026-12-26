@@ -69,7 +69,7 @@ class Regeln(unittest.TestCase):
 
 class Anzeigenaussagen(unittest.TestCase):
     def test_everlast_hat_beste_kununu_note(self):
-        """Die Anzeige behauptet die beste Note der Liste ab Mindestzahl. Stimmt das nicht mehr, Text ändern."""
+        """Die Anzeige behauptet die beste Note der Liste ab Mindestzahl, bei Gleichstand „Geteilte“. Stimmt das nicht mehr, Text ändern."""
         wurzel = Path(__file__).resolve().parents[1]
         mindest = json.loads((wurzel / "regeln/punkte.json").read_text())["kriterien"]["stimmen"]["mindestens_bewertungen"]
         noten = {}
@@ -79,7 +79,12 @@ class Anzeigenaussagen(unittest.TestCase):
                 noten[f.stem] = s["note"]
         werbend = [f.stem for f in (wurzel / "firmen").glob("*.json") if json.loads(f.read_text()).get("anzeige")]
         for w in werbend:
-            self.assertTrue(all(n < noten[w] for k, n in noten.items() if k != w), f"{w}: Aussage höchste Note stimmt nicht mehr")
+            andere = [n for k, n in noten.items() if k != w]
+            self.assertTrue(all(n <= noten[w] for n in andere), f"{w}: Aussage höchste Note stimmt nicht mehr")
+            texte = [x[1] for x in json.loads((wurzel / f"firmen/{w}.json").read_text())["werbung"]["fakten"] if x[0].startswith("kununu")]
+            self.assertTrue(texte)
+            for text in texte:
+                self.assertEqual(noten[w] in andere, text.startswith("Geteilte Höchstnote"), f"{w}: Gleichstand muss genau dann dastehen, wenn er stimmt")
 
 class Ausgabe(unittest.TestCase):
     def test_katalog(self):

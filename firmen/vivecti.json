@@ -1,0 +1,34 @@
+{
+  "name": "Vivecti Group GmbH",
+  "kurz": "Einkauf, Beratung und Software für das Gesundheitswesen mit Sitz in Ulm, 470 Mitarbeitende.",
+  "kriterien": {
+    "entwicklung": {
+      "stufe": "allgemein_zugesagt",
+      "text": "Individuelle Fort- und Weiterbildungen, ohne Angaben zu Budget oder Lernzeit",
+      "quelle": "https://vivecti-group.softgarden.io/job/67916202",
+      "datum": "2026-12-26"
+    },
+    "zukunft": {
+      "stufe": "Investoren_oder_Umsatz_belegt",
+      "text": "160 Mio. € Umsatz 2025, seit 2018 im Besitz des Finanzinvestors Nordic Capital",
+      "quelle": "https://www.nordiccapital.com/portfolio-cases/investments/vivecti-group/",
+      "datum": "2026-12-26"
+    },
+    "ki_arbeit": {
+      "stufe": "tägliches_Werkzeug",
+      "text": "Cursor, Claude Code und Bedrock als fester Teil der täglichen Arbeit",
+      "quelle": "https://vivecti-group.softgarden.io/job/67916202",
+      "datum": "2026-12-26"
+    },
+    "remote": {
+      "stufe": "voll",
+      "text": "100 % Homeoffice oder Büro",
+      "quelle": "https://vivecti-group.softgarden.io/job/67916202",
+      "datum": "2026-12-26"
+    },
+    "ablauf": null
+  },
+  "passt_fuer": "Backend-Entwickler mit C# und .NET, die neue Software für das Gesundheitswesen bauen wollen",
+  "passt_nicht_fuer": "Leute, die KI selbst zum Produkt machen wollen",
+  "stimmen": null
+}
